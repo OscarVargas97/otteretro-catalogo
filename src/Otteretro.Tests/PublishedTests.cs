@@ -43,7 +43,7 @@ public class PublishedTests
         using (var c = f.Db.Open()) c.Execute("""
             INSERT INTO catalog.version_code (version_id, code) VALUES (20, 'SLUS-20963');
             INSERT INTO catalog.version (id, game_id, platform, kind) VALUES (22, 10, 'pc', 'original');
-            INSERT INTO catalog.steam_app (app_id, version_id, run) VALUES (2552430, 22, 'FFX.exe');
+            INSERT INTO catalog.steam_app (app_id, version_id) VALUES (2552430, 22);
             """);
         var before = Written(f);
         var gz = f.Tmp["ida.db.gz"];

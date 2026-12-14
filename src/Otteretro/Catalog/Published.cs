@@ -31,7 +31,7 @@ public record PublishedStep(int Position, long GameId, long? RecommendedVersionI
 public record PublishedRoute(long Id, string Kind, string? Rationale, string? Sources, bool Approved, List<PublishedStep> Steps);
 public record PublishedSaga(long Id, string Name, string? IgdbKind, long? IgdbId, bool Iconic, List<PublishedField> Fields, List<PublishedGame> Games, List<PublishedRoute> Routes);
 public record PublishedLooseGames(List<PublishedGame> Games);
-public record PublishedSteamApp(long AppId, long VersionId, string? Run);
+public record PublishedSteamApp(long AppId, long VersionId);
 public record PublishedConsole(string Id, string Name, string? Company, string? EmulationStatus, List<long> IgdbPlatforms);
 /// <param name="Kind">saga, game o version.</param>
 /// <param name="NewId">Con qué se reemplazó; null si se quitó sin reemplazo.</param>
@@ -56,9 +56,6 @@ public static partial class Published
         Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
         DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
     };
-
-    public static bool ValidRun(string run) =>
-        run.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) && !run.Contains("..") && !run.Contains(':') && run[0] is not ('/' or '\\');
 
     internal static void Save(string path, object value)
     {
@@ -118,8 +115,8 @@ public static partial class Published
         Save(Path.Combine(folder, ReplacedFile), c.Query<(string Kind, long OldId, long? NewId)>("SELECT kind, old_id AS OldId, new_id AS NewId FROM replaced ORDER BY kind, old_id")
             .Select(r => new PublishedReplacement(r.Kind, r.OldId, r.NewId)).ToList());
         // #231: solo si hay algo que decir más allá del `steam_app_id` de cada versión.
-        var steam = c.Query<(long AppId, long VersionId, string? Run)>("SELECT app_id, version_id, run FROM steam_app WHERE version_id IN (SELECT id FROM version) ORDER BY app_id, version_id")
-            .Select(a => new PublishedSteamApp(a.AppId, a.VersionId, a.Run)).ToList();
+        var steam = c.Query<(long AppId, long VersionId)>("SELECT app_id, version_id FROM steam_app WHERE version_id IN (SELECT id FROM version) ORDER BY app_id, version_id")
+            .Select(a => new PublishedSteamApp(a.AppId, a.VersionId)).ToList();
         if (steam.Count > 0) Save(Path.Combine(folder, SteamFile), steam);
         else File.Delete(Path.Combine(folder, SteamFile));
         // #95: las recetas de «Emuladores», tal como se guardaron (las traídas de main conservan sus bytes).
@@ -222,9 +219,6 @@ public static partial class Published
         foreach (var a in all.SteamApps)
         {
             if (!pcVersions.Contains(a.VersionId)) errors.Add($"El id de Steam {a.AppId} apunta a una versión de PC que no existe: {a.VersionId}.");
-            // La app ejecuta `run`: solo un .exe dentro de la carpeta del juego.
-            if (a.Run is { } run && !ValidRun(run))
-                errors.Add($"El ejecutable del id de Steam {a.AppId} no es un .exe dentro del juego: {run}.");
         }
         // Una receta de port apunta a su port por el enlace (#149): el enlace no se repite y su consola da la carpeta de la receta.
         var portLinks = games.SelectMany(g => g.Ports ?? []).GroupBy(p => Ports.Key(p.Link)).ToList();
@@ -342,7 +336,7 @@ public static partial class Published
                             c.Execute("INSERT INTO catalog.route_step (route_id, position, game_id, recommended_version_id, reason) VALUES (@RouteId, @Position, @GameId, @RecommendedVersionId, @Reason)",
                                 new { RouteId = r.Id, step.Position, step.GameId, step.RecommendedVersionId, step.Reason }, t);
                     }
-                foreach (var a in all.SteamApps) c.Execute("INSERT INTO catalog.steam_app (app_id, version_id, run) VALUES (@AppId, @VersionId, @Run)", a, t);
+                foreach (var a in all.SteamApps) c.Execute("INSERT INTO catalog.steam_app (app_id, version_id) VALUES (@AppId, @VersionId)", a, t);
                 foreach (var r in all.Replaced) c.Execute("INSERT INTO catalog.replaced (kind, old_id, new_id) VALUES (@Kind, @OldId, @NewId)", r, t);
                 foreach (var r in ReadRecipes(folder))
                 {

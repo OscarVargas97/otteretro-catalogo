@@ -17,7 +17,9 @@ public class SteamAppsTests
         {
             var url = request.RequestUri!.ToString();
             var body = request.Content is null ? "" : await request.Content.ReadAsStringAsync(ct);
-            var json = url == Igdb.TokenUrl ? """{ "access_token": "token", "expires_in": 3600 }"""
+            var json = body.Contains("bundles != null") ? """[ { "id": 4, "bundles": [3] }, { "id": 5, "bundles": [3] } ]"""
+                : body.Contains("version_parent = (") ? """[ { "id": 2, "version_parent": 1 } ]"""
+                : url == Igdb.TokenUrl ? """{ "access_token": "token", "expires_in": 3600 }"""
                 : url.EndsWith("/external_games") ? """[ { "uid": "100", "game": 2 }, { "uid": "200", "game": 3 } ]"""
                 : body.Contains("bundles = (3)") ? $"[{Game(4, "Primero")},{Game(5, "Segundo")}]"
                 : body.Contains("id = (2)") ? $"[{Game(2, "Crisis Maximum", parent: 1)}]"
@@ -38,21 +40,39 @@ public class SteamAppsTests
         {
             using var c = f.Db.Open();
             return c.Query<string>("""
-                SELECT a.app_id || ' ' || g.igdb_id || ' ' || IFNULL(a.run, '-') FROM steam_app a
+                SELECT a.app_id || ' ' || g.igdb_id FROM steam_app a
                 JOIN version v ON v.id = a.version_id JOIN game g ON g.id = v.game_id ORDER BY 1
                 """).ToList();
         }
 
         Assert.Equal("done", (await f.Run(SteamApps.Enqueue(f.Db, [100, 200]))).Status);
-        Assert.Equal(["100 1 -", "200 4 -", "200 5 -"], Mapped());
+        Assert.Equal(["100 1", "200 4", "200 5"], Mapped());
 
-        // Volver a resolver no duplica y conserva el ejecutable puesto a mano.
-        using (var c = f.Db.Open()) c.Execute("UPDATE steam_app SET run = 'uno.exe' WHERE version_id = (SELECT v.id FROM version v JOIN game g ON g.id = v.game_id WHERE g.igdb_id = 4)");
+        // Volver a resolver no duplica.
         Assert.Equal("done", (await f.Run(SteamApps.Enqueue(f.Db, [100, 200]))).Status);
-        Assert.Equal(["100 1 -", "200 4 uno.exe", "200 5 -"], Mapped());
+        Assert.Equal(["100 1", "200 4", "200 5"], Mapped());
     }
 
-    /// <summary>#233: publicar Steam lleva el juego nuevo, sin las otras ediciones ni juegos sin publicar; y el .exe se valida.</summary>
+    /// <summary>#235: sin ids, parte del catálogo: la edición lleva a su juego y la colección a los que trae, sin importar nada.</summary>
+    [Fact]
+    public async Task WithoutIdsItLinksTheWholeCatalog()
+    {
+        await using var f = new Fixture([("igdb.clientId", "id"), ("igdb.clientSecret", "secreto")]);
+        using (var c = f.Db.Open())
+            c.Execute("""
+                INSERT INTO game (id, name_es, igdb_id) VALUES (1, 'Crisis', 1), (4, 'Primero', 4), (5, 'Segundo', 5);
+                INSERT INTO version (id, game_id, platform, kind) VALUES (10, 1, 'pc', 'original'), (40, 4, 'pc', 'original'), (50, 5, 'pc', 'original');
+                """);
+
+        Assert.Equal("done", (await f.Run(SteamApps.Enqueue(f.Db, []))).Status);
+
+        using var after = f.Db.Open();
+        Assert.Equal(["100 10", "200 40", "200 50"], after.Query<string>("SELECT app_id || ' ' || version_id FROM steam_app ORDER BY 1"));
+        Assert.Equal(3, after.ExecuteScalar<long>("SELECT count(*) FROM game"));
+        Assert.Equal(2, SteamApps.Count(f.Db));
+    }
+
+    /// <summary>#233: publicar Steam lleva el juego nuevo, sin las otras ediciones ni juegos sin publicar.</summary>
     [Fact]
     public async Task PublishingSteamCarriesOnlyWhatMainLacks()
     {
@@ -82,11 +102,5 @@ public class SteamAppsTests
         Assert.Contains("\"Publicado\"", games);
         Assert.DoesNotContain("pendiente", games);
         Assert.DoesNotContain("Editado", games);
-
-        Assert.True(SteamApps.SetRun(f.Db, 80, 20, " juego.exe "));
-        Assert.False(SteamApps.SetRun(f.Db, 80, 20, "..\\fuera.exe"));
-        Assert.Equal("juego.exe", SteamApps.List(f.Db).Single(l => l.AppId == 80).Run);
-        SteamApps.Remove(f.Db, 80, 20);
-        Assert.Single(SteamApps.List(f.Db));
     }
 }

@@ -7,8 +7,8 @@ using Otteretro.Data;
 namespace Otteretro.Catalog;
 
 /// <summary>
-/// Resuelve ids de Steam con IGDB (#231): una edición apunta a su juego original, una colección a cada juego que trae, y lo que
-/// falte en el catálogo se importa. Los ejecutables de una colección (`run`) no los sabe IGDB y se conservan.
+/// Qué juegos hay detrás de cada id de Steam, según IGDB (#231, #235): una edición apunta a su juego original y una colección a cada
+/// juego que trae. Sin ids, recorre todo el catálogo y no importa nada; con ids, además trae los juegos que falten.
 /// </summary>
 public static class SteamApps
 {
@@ -17,32 +17,12 @@ public static class SteamApps
 
     public record Job(long[] Ids);
     record External(string? Uid, long Game);
+    record Related(long Id, long[]? Bundles, long? VersionParent);
 
-    /// <summary>Lo enlazado, para la pantalla (#233).</summary>
-    public record SteamLink(long AppId, long VersionId, long GameId, string Game, string Platform, string? Run);
-
-    public static List<SteamLink> List(Database db)
+    public static int Count(Database db)
     {
         using var c = db.Open();
-        return c.Query<(long AppId, long VersionId, long GameId, string Game, string Platform, string? Run)>("""
-            SELECT a.app_id, a.version_id, g.id, g.name_es, v.platform, a.run FROM steam_app a
-            JOIN version v ON v.id = a.version_id JOIN game g ON g.id = v.game_id ORDER BY a.app_id, g.name_es
-            """).Select(r => new SteamLink(r.AppId, r.VersionId, r.GameId, r.Game, r.Platform, r.Run)).ToList();
-    }
-
-    /// <summary>El .exe de un juego dentro de una colección; vacío lo quita. False si no vale o no existe ese enlace.</summary>
-    public static bool SetRun(Database db, long appId, long versionId, string? run)
-    {
-        run = string.IsNullOrWhiteSpace(run) ? null : run.Trim();
-        if (run is not null && !Published.ValidRun(run)) return false;
-        using var c = db.Open();
-        return c.Execute("UPDATE steam_app SET run = @run WHERE app_id = @appId AND version_id = @versionId", new { appId, versionId, run }) > 0;
-    }
-
-    public static void Remove(Database db, long appId, long versionId)
-    {
-        using var c = db.Open();
-        c.Execute("DELETE FROM steam_app WHERE app_id = @appId AND version_id = @versionId", new { appId, versionId });
+        return c.ExecuteScalar<int>("SELECT count(DISTINCT app_id) FROM steam_app");
     }
 
     public static long Enqueue(Database db, long[] ids) =>
@@ -52,6 +32,11 @@ public static class SteamApps
     {
         var job = JsonSerializer.Deserialize<Job>(run.Data!, JsonSerializerOptions.Web)!;
         var igdb = IgdbImport.Client(run);
+        if (job.Ids.Length == 0)
+        {
+            await All(run, igdb, ct);
+            return;
+        }
         var externals = new List<External>();
         foreach (var chunk in job.Ids.Chunk(100))
             externals.AddRange(await igdb.Query<External>("external_games",
@@ -87,6 +72,66 @@ public static class SteamApps
         IgdbImport.QueueFollowUps(run.Db); // las portadas y códigos de lo nuevo
     }
 
+    /// <summary>#235: parte de los juegos del catálogo y pregunta qué ids de Steam los traen (ellos, sus ediciones y sus colecciones).</summary>
+    static async Task All(TaskRun run, Igdb igdb, CancellationToken ct)
+    {
+        Dictionary<long, long> games; // id de IGDB → juego del catálogo
+        using (var c = run.Db.Open())
+            games = c.Query<(long Igdb, long Game)>("SELECT igdb_id, id FROM game WHERE igdb_id IS NOT NULL UNION ALL SELECT igdb_id, game_id FROM version WHERE igdb_id IS NOT NULL")
+                .GroupBy(g => g.Igdb).ToDictionary(g => g.Key, g => g.First().Game);
+
+        async Task<List<T>> Pages<T>(string endpoint, string query)
+        {
+            var all = new List<T>();
+            while (true)
+            {
+                var page = await igdb.Query<T>(endpoint, $"{query} sort id asc; limit 500; offset {all.Count};", ct);
+                all.AddRange(page);
+                if (page.Length < 500) return all;
+            }
+        }
+
+        var direct = new Dictionary<long, long>(games); // id de IGDB (juego o edición) → juego del catálogo
+        var bundles = new Dictionary<long, HashSet<long>>(); // id de IGDB de una colección → juegos del catálogo que trae
+        var ids = games.Keys.Order().ToArray();
+        var done = 0;
+        foreach (var chunk in ids.Chunk(500))
+        {
+            var list = string.Join(',', chunk);
+            foreach (var g in await Pages<Related>("games", $"fields bundles; where id = ({list}) & bundles != null;"))
+                foreach (var bundle in g.Bundles ?? [])
+                    (bundles.TryGetValue(bundle, out var members) ? members : bundles[bundle] = []).Add(games[g.Id]);
+            foreach (var g in await Pages<Related>("games", $"fields version_parent; where version_parent = ({list});"))
+                if (g.VersionParent is { } parent && games.TryGetValue(parent, out var game)) direct.TryAdd(g.Id, game);
+            done += chunk.Length;
+            run.Report(done * 80 / ids.Length, ApiError.Of("tasks.igdb.steamAll", ("done", done.ToString()), ("total", ids.Length.ToString())));
+        }
+
+        var found = new List<External>();
+        foreach (var chunk in direct.Keys.Union(bundles.Keys).Order().Chunk(500))
+            found.AddRange(await Pages<External>("external_games", $"fields uid, game; where external_game_source = 1 & game = ({string.Join(',', chunk)});"));
+
+        using var db = run.Db.Open();
+        using var t = db.BeginTransaction();
+        var pc = db.Query<(long Id, long GameId, long? SteamAppId)>("SELECT id, game_id, steam_app_id FROM version WHERE platform IN ('pc', 'pcvr') ORDER BY platform, kind <> 'original', id", transaction: t)
+            .ToLookup(v => v.GameId);
+        foreach (var app in found.Where(e => long.TryParse(e.Uid, out _)).GroupBy(e => long.Parse(e.Uid!)))
+        {
+            // Una colección manda sobre lo suelto; dos juegos sueltos con el mismo id son un error de IGDB: queda el primero.
+            var members = app.SelectMany(e => bundles.GetValueOrDefault(e.Game) ?? []).Distinct().ToList();
+            var targets = members.Count > 0 ? members
+                : app.Where(e => direct.ContainsKey(e.Game)).OrderBy(e => e.Game).Select(e => direct[e.Game]).Take(1).ToList();
+            // Lo que ya dice el `steam_app_id` de una versión no se repite.
+            if (targets.Count == 1 && pc[targets[0]].Any(v => v.SteamAppId == app.Key)) continue;
+            var versions = targets.Where(g => pc[g].Any()).Select(g => pc[g].First().Id).ToList();
+            if (versions.Count == 0) continue;
+            db.Execute("DELETE FROM steam_app WHERE app_id = @appId AND version_id NOT IN @versions", new { appId = app.Key, versions }, t);
+            foreach (var version in versions)
+                db.Execute("INSERT OR IGNORE INTO steam_app (app_id, version_id) VALUES (@appId, @version)", new { appId = app.Key, version }, t);
+        }
+        t.Commit();
+    }
+
     static void Save(Database db, long appId, List<IgdbGame> targets)
     {
         using var c = db.Open();
@@ -105,7 +150,7 @@ public static class SteamApps
             c.Execute("INSERT OR IGNORE INTO steam_app (app_id, version_id) VALUES (@appId, @version)", new { appId, version }, t);
         }
         // Sin nada que enlazar se deja lo que había.
-        if (versions.Count > 0) c.Execute("DELETE FROM steam_app WHERE app_id = @appId AND run IS NULL AND version_id NOT IN @versions", new { appId, versions }, t);
+        if (versions.Count > 0) c.Execute("DELETE FROM steam_app WHERE app_id = @appId AND version_id NOT IN @versions", new { appId, versions }, t);
         t.Commit();
     }
 }
