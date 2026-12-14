@@ -1,14 +1,11 @@
 {
   "steamApps": {
     "title": "Juegos de Steam",
-    "help": "Qué juegos del catálogo hay detrás de cada ID de Steam. En una colección, cada juego necesita su ejecutable.",
-    "ids": "IDs de Steam",
-    "find": "Buscar en IGDB",
-    "queued": "Búsqueda en cola; míralo en Tareas.",
-    "empty": "Todavía no hay nada enlazado.",
-    "run": "Ejecutable de {game}",
-    "save": "Guardar",
-    "remove": "Quitar"
+    "help": "Qué ediciones y colecciones de Steam traen juegos del catálogo. Se actualiza solo con IGDB.",
+    "count": "{count, plural, one {# ID enlazado} other {# IDs enlazados}}",
+    "ids": "IDs que falten (opcional)",
+    "find": "Actualizar desde IGDB",
+    "queued": "En cola; míralo en Tareas."
   },
   "languageName": "Español",
   "tabs": {
@@ -683,6 +680,7 @@
         "pcBySaga": "PC tiene demasiados juegos para cargarlos de una vez: se cargan por saga.",
         "unknownPlatform": "«{platform}» no es una de las consolas del catálogo.",
         "steam": "{done} de {total} juegos de Steam",
+        "steamAll": "Enlaces de Steam: {done} de {total} juegos revisados",
         "popular": "PC populares: {done} de {total} juegos",
         "refresh": "Al día: {done} de {total} consolas ({platform})",
         "popularity": "Popularidad: {done} de {total} juegos"
@@ -908,7 +906,6 @@
       "emptyRoute": "La ruta necesita al menos un paso.",
       "sameGame": "Elige otro juego para fusionar."
     },
-    "steam": { "badRun": "El ejecutable tiene que ser un .exe dentro de la carpeta del juego." },
     "publish": {
       "noKey": "Falta la clave de GitHub: pégala en Ajustes › Cuentas y claves.",
       "badToken": "GitHub no aceptó la clave: revisa que el token siga vigente.",

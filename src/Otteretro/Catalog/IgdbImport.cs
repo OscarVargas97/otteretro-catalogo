@@ -279,6 +279,7 @@ public static class IgdbImport
             return c.ExecuteScalar<long>("SELECT count(*) FROM task WHERE kind = @kind AND status IN ('queued', 'running')", new { kind }) > 0;
         }
         if (!Waiting("sgdb.images")) SteamGridDb.Enqueue(db);
+        if (!Waiting(SteamApps.Kind)) SteamApps.Enqueue(db, []);
         if (!Waiting("catalog.extra")) ExtraSources.Enqueue(db);
         // Los códigos de lo nuevo (#46): sin IA, con tablas públicas. Así la puesta al día los completa sola, sin apretar nada.
         if (!Waiting(GameCodes.Kind)) GameCodes.Enqueue(db);

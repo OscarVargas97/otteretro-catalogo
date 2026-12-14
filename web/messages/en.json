@@ -1,14 +1,11 @@
 {
   "steamApps": {
     "title": "Steam games",
-    "help": "Which catalog games are behind each Steam ID. In a collection, each game needs its own executable.",
-    "ids": "Steam IDs",
-    "find": "Search IGDB",
-    "queued": "Search queued; see Tasks.",
-    "empty": "Nothing linked yet.",
-    "run": "Executable of {game}",
-    "save": "Save",
-    "remove": "Remove"
+    "help": "Which Steam editions and collections contain catalog games. Updated automatically from IGDB.",
+    "count": "{count, plural, one {# linked ID} other {# linked IDs}}",
+    "ids": "Missing IDs (optional)",
+    "find": "Update from IGDB",
+    "queued": "Queued; see Tasks."
   },
   "languageName": "English",
   "tabs": {
@@ -683,6 +680,7 @@
         "pcBySaga": "PC has too many games to load at once: it is loaded by saga.",
         "unknownPlatform": "“{platform}” is not one of the catalog consoles.",
         "steam": "{done} of {total} Steam games",
+        "steamAll": "Steam links: {done} of {total} games checked",
         "popular": "Popular PC games: {done} of {total}",
         "refresh": "Up to date: {done} of {total} consoles ({platform})",
         "popularity": "Popularity: {done} of {total} games"
@@ -908,7 +906,6 @@
       "emptyRoute": "The route needs at least one step.",
       "sameGame": "Choose another game to merge."
     },
-    "steam": { "badRun": "The executable must be a .exe inside the game folder." },
     "publish": {
       "noKey": "The GitHub key is missing: paste it in Settings › Accounts and keys.",
       "badToken": "GitHub didn't accept the key: check the token is still valid.",
