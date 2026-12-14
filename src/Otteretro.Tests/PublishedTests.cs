@@ -240,6 +240,21 @@ public class PublishedTests
         return folder;
     }
 
+    /// <summary>#242: una saga quitada deja su registro en el archivo, y la base se compila igual.</summary>
+    [Fact]
+    public async Task ARemovedSagaDoesNotBreakTheBuild()
+    {
+        await using var f = new Fixture();
+        Fill(f);
+        var folder = Written(f);
+        var file = Path.Combine(folder, "reemplazados.json");
+        File.WriteAllText(file, File.ReadAllText(file).TrimEnd().TrimEnd(']') + """, { "kind": "saga", "oldId": 34, "newId": 33 } ]""");
+
+        Published.Compile(folder, f.Tmp["saga.db.gz"]);
+
+        Assert.True(File.Exists(f.Tmp["saga.db.gz"]));
+    }
+
     /// <summary>#31 (decisiones 260 y 262): lo que cambia entre dos versiones, por id, y el historial que lo acumula.</summary>
     [Fact]
     public async Task ChangesBetweenVersionsAreFoundByIdAndAccumulated()
