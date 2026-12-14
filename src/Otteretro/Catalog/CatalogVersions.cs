@@ -43,7 +43,7 @@ public sealed class CatalogVersions(Database db, GitHubPublisher github)
     /// <summary>Lo publicado (<see cref="InitialCatalog"/>.Shared sin `claude_fingerprint`, que no se publica), padres antes que hijos.</summary>
     static readonly string[] Tables = ["console", "console_platform", "saga", "game", "version", "steam_app", "version_criterion", "field_value", "route", "route_step", "image", "replaced", "version_code", "port", "recipe"];
     /// <summary>Columnas que lo publicado rellena con otra cosa: `port.game` es el nombre de la fuente acá y el del juego en lo compilado.</summary>
-    static readonly HashSet<string> Ignored = ["port.game"];
+    static readonly HashSet<string> Ignored = ["port.game", "port.compat_at", "port.manual"];
 
     /// <summary>Las versiones `catalogo-*` publicadas, la más nueva primero, con lo que trajo cada una.</summary>
     public async Task<List<CatalogRelease>> List(CancellationToken ct = default)
