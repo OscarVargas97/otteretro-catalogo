@@ -1,0 +1,23 @@
+{
+  "id": "longshot",
+  "name": "Longshot",
+  "kind": "port",
+  "folder": "Switch 2",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "port": "https://git.magicbean.dev/MagicBeanDev/Longshot",
+  "detect": "LongshotLauncher.exe",
+  "experimental": true,
+  "updates": {
+    "source": "forgejo",
+    "repo": "MagicBeanDev/LongshotLauncher",
+    "host": "git.magicbean.dev"
+  },
+  "asset": "^LongshotLauncher-v[0-9.]+-windows-x64-portable\\.zip$",
+  "assetLinux": "^LongshotLauncher-v[0-9.]+-x86_64\\.AppImage$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "nup"
+    ]
+  }
+}
