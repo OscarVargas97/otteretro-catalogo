@@ -1,0 +1,40 @@
+{
+  "id": "gr3nskydragon-mgba-ldn",
+  "name": "mGBA (Gr3nSkyDragon)",
+  "kind": "emulator",
+  "folder": "Game Boy Advance",
+  "detect": "mGBA.exe",
+  "version": {
+    "from": "date"
+  },
+  "consoles": [
+    "gb",
+    "gba"
+  ],
+  "license": "MPL-2.0",
+  "portable": [
+    {
+      "type": "file",
+      "path": "portable.ini",
+      "system": "windows"
+    }
+  ],
+  "config": [
+    "config.ini",
+    "qt.ini"
+  ],
+  "perGame": {
+    "config": "config.ini",
+    "apply": "section",
+    "args": [
+      "{rom}"
+    ]
+  },
+  "updates": {
+    "source": "github",
+    "repo": "Gr3nSkyDragon/mGBA_LDN"
+  },
+  "asset": "^mGBA-LDN-win64\\.zip$",
+  "experimental": true,
+  "forkOf": "mgba"
+}

@@ -19,7 +19,7 @@
       "originalName": "SoulCalibur II",
       "year": 2002,
       "igdbId": 1565,
-      "popularity": 194,
+      "popularity": 195,
       "iconic": true,
       "fields": [
         {
@@ -226,6 +226,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "119701",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Soul Edge",
           "source": "igdb",
@@ -263,12 +269,91 @@
           "kind": "original",
           "year": 1996,
           "igdbId": 305428,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Es el contenido base, con sus modos y personajes desbloqueables."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Responde de forma nativa, pero depende de mandos con cable y tarjeta de memoria física."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es la edición original de PlayStation."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Funciona como fue diseñado en su hardware, con baja resolución y cargas de disco."
+            }
+          ],
           "codes": [
             "SLPS-00545",
             "SLPS-00555",
             "SLPS-91168",
             "SLPS-91454"
+          ]
+        },
+        {
+          "id": 119701,
+          "platform": "ps3",
+          "kind": "original",
+          "year": 2011,
+          "igdbId": 305428,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No se conocen contenidos añadidos ni quitados respecto a PS1."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Ofrece mando inalámbrico y tarjetas de memoria virtuales, cómodo para jugar entre dos."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Conserva el juego original, aunque la emulación y el escalado pueden alterar levemente la imagen o la respuesta."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Se espera salida por HDMI con escalado y cargas iguales o algo mejores, sin mejoras nativas del juego."
+            }
+          ]
+        },
+        {
+          "id": 119702,
+          "platform": "psp",
+          "kind": "original",
+          "year": 2011,
+          "igdbId": 305428,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No se conocen contenidos añadidos ni quitados respecto a PS1."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Permite suspender la partida, pero los controles pequeños son incómodos para un juego de lucha."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Es el mismo juego emulado, en un formato portátil distinto al previsto."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "La pantalla pequeña disimula la baja resolución, aunque obliga a reescalar la imagen."
+            }
           ]
         }
       ],
@@ -284,7 +369,7 @@
       "originalName": "SoulCalibur III",
       "year": 2005,
       "igdbId": 1566,
-      "popularity": 138,
+      "popularity": 139,
       "iconic": false,
       "fields": [
         {
@@ -880,7 +965,7 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/1c809dd57bf37a363547e9e40ff55b75.png",
+        "cover": "https://cdn2.steamgriddb.com/grid/b53c3bd2e7bedf79b0893fbbec22cadf.png",
         "hero": "https://cdn2.steamgriddb.com/hero/d04380774375cd34133c27a38af1454f.png",
         "logo": "https://cdn2.steamgriddb.com/logo/a7df54d31edd5b09273abf4306765f93.png"
       }
@@ -1003,92 +1088,78 @@
       ]
     },
     {
-      "id": 3889,
+      "id": 4181,
       "kind": "story",
-      "rationale": "La historia de la espada Soul Edge avanza de forma continua entre juegos. SoulCalibur VI la recuenta desde el principio, pero sigo el orden de publicación porque conserva el hilo. Dejo fuera Legends y Lost Swords por ser spin-offs menores. Sin fuentes web verificadas.",
-      "sources": "[]",
+      "rationale": "Cronología original de Soul Edge a V, con VI al final porque reinicia la línea temporal. Se omiten Legends (no canónico), Broken Destiny y Lost Swords (derivados fuera de la trama principal).",
+      "sources": "[{\"title\":\"Soulcalibur - Wikipedia\",\"url\":\"https://en.wikipedia.org/wiki/Soulcalibur\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 26188,
           "recommendedVersionId": 65420,
-          "reason": "Es el origen de la historia de Soul Edge."
+          "reason": "Inicio de la historia, a fines del siglo XVI; versión de PS1."
         },
         {
           "position": 2,
           "gameId": 48211,
           "recommendedVersionId": 114539,
-          "reason": "Continúa la historia con la forja de la espada Soul Calibur."
+          "reason": "Ocurre unos años después de Soul Edge; es la única versión listada."
         },
         {
           "position": 3,
           "gameId": 16810,
           "recommendedVersionId": 96368,
-          "reason": "Sigue la persecución de Soul Edge. Elijo el remaster HD por su mejor resolución."
+          "reason": "Sigue a SoulCalibur; el remaster HD es una opción cómoda."
         },
         {
           "position": 4,
           "gameId": 32557,
           "recommendedVersionId": 81315,
-          "reason": "Continúa la historia tras la segunda entrega. Elijo el original de PS2."
+          "reason": "Parte del desenlace de II."
         },
         {
           "position": 5,
           "gameId": 39517,
           "recommendedVersionId": 94227,
-          "reason": "Es el choque final por las espadas."
+          "reason": "Cierra el arco de 1590."
         },
         {
           "position": 6,
-          "gameId": 35131,
-          "recommendedVersionId": 85637,
-          "reason": "Es un juego de la era de IV con historia paralela. Elijo el original de PSP."
+          "gameId": 39631,
+          "recommendedVersionId": 94541,
+          "reason": "Transcurre 17 años después de IV."
         },
         {
           "position": 7,
-          "gameId": 39631,
-          "recommendedVersionId": 94541,
-          "reason": "Retoma la historia casi dos décadas después, con una nueva generación."
-        },
-        {
-          "position": 8,
           "gameId": 42475,
-          "recommendedVersionId": 101342,
-          "reason": "Reinicia y recuenta los hechos clave desde el inicio. Elijo PC por su mejor soporte actual."
+          "reason": "Reinicio que vuelve a contar la época de los primeros juegos."
         }
       ]
     },
     {
-      "id": 3890,
+      "id": 4182,
       "kind": "community",
-      "rationale": "La comunidad suele recomendar empezar por el moderno SoulCalibur VI, que además recuenta la historia, y luego los clásicos más queridos: II y el primer SoulCalibur. Se salta Legends, Lost Swords y la mayoría de spin-offs. No pude verificar fuentes web.",
-      "sources": "[]",
+      "rationale": "Empezar por VI, accesible para principiantes, y después volver a II y III, los favoritos de los veteranos. Se omiten los derivados; IV y V quedan fuera de esta ruta corta.",
+      "sources": "[{\"title\":\"Best Soul Calibur? - Steam Community\",\"url\":\"https://steamcommunity.com/app/544750/discussions/0/597412823492136702/\"},{\"title\":\"Is this game OK for a beginner? - Steam Community\",\"url\":\"https://steamcommunity.com/app/544750/discussions/0/1735468061770169536/\"},{\"title\":\"SoulCalibur VI Review Thread - ResetEra\",\"url\":\"https://www.resetera.com/threads/soulcalibur-vi-review-thread.75326/\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 42475,
-          "recommendedVersionId": 101342,
-          "reason": "Es el más actual, tiene la mejor jugabilidad y comunidad, y resume la historia."
+          "reason": "Buen punto de entrada, con tutorial en el modo Misión; sirve cualquier plataforma."
         },
         {
           "position": 2,
           "gameId": 16810,
-          "recommendedVersionId": 96368,
-          "reason": "Se considera uno de los mejores de la saga. El remaster HD es fácil de jugar hoy."
+          "recommendedVersionId": 44722,
+          "reason": "De los más citados como favoritos. Se sugiere GameCube, que incluye a Link; es una preferencia, no un consenso verificado en las fuentes."
         },
         {
           "position": 3,
-          "gameId": 48211,
-          "recommendedVersionId": 114539,
-          "reason": "Es el clásico que define la saga. Es la única versión disponible en la lista."
-        },
-        {
-          "position": 4,
-          "gameId": 39517,
-          "recommendedVersionId": 94227,
-          "reason": "Es un juego muy completo de la era HD, con muchos personajes y modos."
+          "gameId": 32557,
+          "recommendedVersionId": 81315,
+          "reason": "Muy valorado por su contenido para un jugador, aunque tiene algunos errores conocidos."
         }
       ]
     }

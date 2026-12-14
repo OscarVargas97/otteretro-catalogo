@@ -14,6 +14,94 @@
   ],
   "games": [
     {
+      "id": 27053,
+      "nameEs": "Prizma Puzzle Prime",
+      "originalName": "Prizma Puzzle Prime",
+      "year": 2023,
+      "igdbId": 234275,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "66483",
+          "source": "script",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Prizma Puzzle Prime",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Prizma Puzzle Prime",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Tile-based puzzle game with smooth and addictive gameplay, old-school isometric graphics and excellent music. The player's task is to connect nodes which have various functions.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Juego de rompecabezas basado en casillas, con una jugabilidad fluida y adictiva, gráficos isométricos de estilo clásico y una música excelente. La tarea del jugador es conectar nodos que tienen distintas funciones.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2023",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 66482,
+          "platform": "xseries",
+          "kind": "original",
+          "year": 2023,
+          "igdbId": 234275,
+          "criteria": []
+        },
+        {
+          "id": 66483,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2023,
+          "igdbId": 234275,
+          "steamAppId": 2226910,
+          "criteria": []
+        },
+        {
+          "id": 66484,
+          "platform": "xone",
+          "kind": "original",
+          "year": 2023,
+          "igdbId": 234275,
+          "criteria": []
+        },
+        {
+          "id": 66485,
+          "platform": "switch",
+          "kind": "original",
+          "year": 2023,
+          "igdbId": 234275,
+          "criteria": [],
+          "codes": [
+            "0100B1E01A810000"
+          ]
+        }
+      ],
+      "images": {
+        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co65wa.jpg"
+      }
+    },
+    {
       "id": 46308,
       "nameEs": "Prizma Puzzle Classic",
       "originalName": "Prizma Puzzle Classic",
@@ -80,7 +168,71 @@
       "images": {
         "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coccd9.jpg"
       }
+    },
+    {
+      "id": 50783,
+      "nameEs": "Prizma Puzzle Classic 2",
+      "originalName": "Prizma Puzzle Classic 2",
+      "year": 2026,
+      "igdbId": 402615,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Prizma Puzzle Classic 2",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Prizma Puzzle Classic 2",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2026",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 120123,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 402615,
+          "criteria": []
+        }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4116,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 27053,
+          "reason": "2023"
+        },
+        {
+          "position": 2,
+          "gameId": 46308,
+          "reason": "2025"
+        },
+        {
+          "position": 3,
+          "gameId": 50783,
+          "reason": "2026"
+        }
+      ]
+    }
+  ]
 }

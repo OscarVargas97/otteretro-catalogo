@@ -14,41 +14,47 @@
   ],
   "games": [
     {
-      "id": 24152,
-      "nameEs": "Gunship",
-      "originalName": "Gunship",
-      "year": 1996,
-      "igdbId": 20295,
-      "popularity": 1,
+      "id": 50604,
+      "nameEs": "Gunship 2000",
+      "originalName": "Gunship 2000",
+      "year": 1991,
+      "igdbId": 12129,
+      "popularity": 5,
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "119624",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
-          "value": "Gunship",
+          "value": "Gunship 2000",
           "source": "igdb",
           "manual": false
         },
         {
           "field": "original_name",
-          "value": "Gunship",
+          "value": "Gunship 2000",
           "source": "igdb",
           "manual": false
         },
         {
           "field": "summary",
-          "value": "Gunship is an 1996 PlayStation exclusive entry to the classic Gunship series, and is built upon the 1991 title Gunship 2000.",
+          "value": "Gunship 2000 is a helicopter simulation game. The game consists of a set of missions mostly search and destroy or survival style. The simulation engine is quite real and complex to understand but simulates almost all aspects of the war environment. Your main purpose is to destroy the primary and secondary targets. You are not rewarded for missing those objects, even if you manage to destroy everything else. The really successful pilots are rewarded for hitting the targets and getting back in less than thirty minutes.",
           "source": "igdb",
           "manual": false
         },
         {
           "field": "summary_es",
-          "value": "Gunship es una entrega exclusiva de PlayStation de 1996 de la clásica serie Gunship, y está basada en el título de 1991 Gunship 2000.",
+          "value": "Gunship 2000 es un juego de simulación de helicópteros. Consiste en un conjunto de misiones, en su mayoría de búsqueda y destrucción o de estilo supervivencia. El motor de simulación es bastante realista y complejo de entender, pero simula casi todos los aspectos del entorno bélico. Tu objetivo principal es destruir los objetivos primarios y secundarios. No se te recompensa por fallar en esos objetivos, aunque consigas destruir todo lo demás. Los pilotos realmente exitosos son recompensados por acertar en los objetivos y regresar en menos de treinta minutos.",
           "source": "claude",
           "manual": false
         },
         {
           "field": "year",
-          "value": "1996",
+          "value": "1991",
           "source": "igdb",
           "manual": false
         }
@@ -60,17 +66,122 @@
           "kind": "original",
           "year": 1996,
           "igdbId": 20295,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Es el contenido de referencia de PlayStation, publicado como Gunship."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "2",
+              "text": "Buen mando, pero sin ayudas modernas y con guardado en tarjeta física."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original en PlayStation."
+            },
+            {
+              "criterion": "technical",
+              "value": "2",
+              "text": "Baja resolución y carga desde disco."
+            }
+          ],
           "codes": [
             "SLES-00027",
             "SLPS-00495",
             "SLUS-00313"
           ]
+        },
+        {
+          "id": 119624,
+          "platform": "ps3",
+          "kind": "original",
+          "year": 2010,
+          "igdbId": 20295,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Se asume el mismo contenido de PS1, al tratarse de su reedición digital."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Mando con todos los botones y guardado en tarjeta virtual."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego de PS1 emulado, sin cambios de diseño conocidos."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Salida HDMI con escalado y suavizado opcional."
+            }
+          ]
+        },
+        {
+          "id": 119625,
+          "platform": "vita",
+          "kind": "original",
+          "year": 1996,
+          "igdbId": 20295,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Se asume el mismo contenido de PS1, al tratarse de su reedición digital."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Permite suspender, aunque L2 y R2 deben asignarse a controles táctiles."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego de PS1 emulado, sin cambios de diseño conocidos."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Emulación nítida en pantalla pequeña, sin mejoras de fondo."
+            }
+          ]
+        },
+        {
+          "id": 119626,
+          "platform": "psp",
+          "kind": "original",
+          "year": 2010,
+          "igdbId": 20295,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Se asume el mismo contenido de PS1, al tratarse de su reedición digital."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Portátil, pero la falta de botones complica un simulador."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego de PS1 emulado, sin cambios de diseño conocidos."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "La pantalla pequeña dificulta leer los instrumentos."
+            }
+          ]
         }
-      ],
-      "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/e6b8c0c02254f953c421e80c7d2be7a4.png"
-      }
+      ]
     }
   ],
   "routes": []

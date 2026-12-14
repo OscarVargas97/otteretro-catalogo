@@ -1,0 +1,16 @@
+{
+  "id": "openrac",
+  "name": "OpenRAC",
+  "kind": "port",
+  "folder": "PlayStation 2",
+  "game": "Ratchet & Clank",
+  "port": "https://github.com/OpenRAC/OpenRAC",
+  "detect": "OpenRAC.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "OpenRAC/OpenRAC"
+  },
+  "asset": "^OpenRAC\\.Launcher_[0-9.]+_x64-setup\\.exe$",
+  "assetLinux": "^OpenRAC\\.Launcher_[0-9.]+_amd64\\.AppImage$"
+}

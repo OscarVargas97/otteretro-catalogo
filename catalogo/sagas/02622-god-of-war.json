@@ -19,7 +19,7 @@
       "originalName": "God of War",
       "year": 2018,
       "igdbId": 19560,
-      "popularity": 3650,
+      "popularity": 3707,
       "iconic": true,
       "fields": [
         {
@@ -350,7 +350,7 @@
       "originalName": "God of War II",
       "year": 2007,
       "igdbId": 551,
-      "popularity": 1058,
+      "popularity": 1064,
       "iconic": true,
       "fields": [
         {
@@ -532,7 +532,7 @@
       "originalName": "God of War: Chains of Olympus",
       "year": 2008,
       "igdbId": 552,
-      "popularity": 332,
+      "popularity": 338,
       "iconic": false,
       "fields": [
         {
@@ -611,7 +611,7 @@
       "originalName": "God of War: Ghost of Sparta",
       "year": 2010,
       "igdbId": 550,
-      "popularity": 275,
+      "popularity": 281,
       "iconic": false,
       "fields": [
         {
@@ -704,7 +704,7 @@
       "originalName": "God of War III",
       "year": 2010,
       "igdbId": 499,
-      "popularity": 818,
+      "popularity": 822,
       "iconic": false,
       "fields": [
         {
@@ -950,6 +950,21 @@
           "added": "2026-11-05",
           "emulator": "RPCS3",
           "emulatorLevel": 1
+        },
+        {
+          "id": 1604,
+          "platform": "ps3",
+          "project": "Ascension-R",
+          "kind": "recomp",
+          "toolchain": "ps3recomp",
+          "status": "experimental",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/rigaz29/Ascension-R",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "RPCS3",
+          "emulatorLevel": 1
         }
       ]
     },
@@ -959,7 +974,7 @@
       "originalName": "God of War Ragnarök",
       "year": 2022,
       "igdbId": 112875,
-      "popularity": 1204,
+      "popularity": 1235,
       "iconic": true,
       "fields": [
         {
@@ -1105,6 +1120,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "113449",
+          "source": "script",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "God of War Sons of Sparta",
           "source": "igdb",
@@ -1139,6 +1160,14 @@
         {
           "id": 113449,
           "platform": "ps5",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 389443,
+          "criteria": []
+        },
+        {
+          "id": 119852,
+          "platform": "ps4",
           "kind": "original",
           "year": 2026,
           "igdbId": 389443,
@@ -1276,103 +1305,128 @@
       ]
     },
     {
-      "id": 3583,
+      "id": 4183,
       "kind": "story",
-      "rationale": "Orden cronológico interno: de la juventud de Kratos en Esparta a la saga nórdica. El God of War de 2005 no existe como juego propio en el catálogo (sus versiones están mezcladas en el de 2018), así que no aparece. Laufey queda fuera por no haber salido. Sin fuentes consultadas.",
-      "sources": "[]",
+      "rationale": "Cronología interna: era griega y luego nórdica. Revisar: la ficha 11591 mezcla God of War (2005) y God of War (2018), por eso aparece dos veces con versiones distintas. Laufey aún no ha salido y su posición es aproximada.",
+      "sources": "[{\"title\":\"God of War (franchise) - Wikipedia\",\"url\":\"https://en.wikipedia.org/wiki/God_of_War_(franchise)\"},{\"title\":\"God of War: Where to Start, Greek and Norse Order - ChronoCanon\",\"url\":\"https://chronocanon.com/franchise/god-of-war\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 47765,
           "recommendedVersionId": 113449,
-          "reason": "Es una precuela sobre el Kratos joven en Esparta, así que va primero. Solo existe en PS5."
+          "reason": "Kratos joven en el agogé; es lo más temprano. Versión de PS5."
         },
         {
           "position": 2,
           "gameId": 39672,
-          "reason": "Cuenta los primeros años de Kratos tras romper su pacto con Ares. Solo tiene versión de PS3."
+          "recommendedVersionId": 94662,
+          "reason": "Precuela: Kratos rompe su juramento a Ares. Solo existe en PS3."
         },
         {
           "position": 3,
           "gameId": 35117,
           "recommendedVersionId": 85800,
-          "reason": "Ocurre durante su servicio a los dioses. Recomiendo el remaster de PS3 por ser la versión más pulida."
+          "reason": "Kratos al servicio de los dioses, antes del primer juego. Remaster de PS3."
         },
         {
           "position": 4,
-          "gameId": 35161,
-          "recommendedVersionId": 85799,
-          "reason": "Sigue al primer God of War y conecta con su hermano Deimos. Recomiendo el remaster de PS3."
+          "gameId": 11591,
+          "recommendedVersionId": 81439,
+          "reason": "Es God of War (2005): Kratos derrota a Ares. Remaster de PS3."
         },
         {
           "position": 5,
-          "gameId": 32587,
-          "recommendedVersionId": 81441,
-          "reason": "Kratos ya es dios de la guerra y se enfrenta a los dioses. Recomiendo el remaster de PS3."
+          "gameId": 35161,
+          "recommendedVersionId": 85799,
+          "reason": "Entre el primero y el II: la búsqueda de Deimos. Remaster de PS3."
         },
         {
           "position": 6,
-          "gameId": 39566,
-          "recommendedVersionId": 94814,
-          "reason": "Cierra la etapa griega. Recomiendo el remaster de PS4, la versión más accesible."
+          "gameId": 32587,
+          "recommendedVersionId": 81441,
+          "reason": "La traición de Zeus. Remaster de PS3."
         },
         {
           "position": 7,
-          "gameId": 11591,
-          "recommendedVersionId": 27766,
-          "reason": "Reinicio nórdico con Kratos y Atreus. Recomiendo la versión de PS5 por rendimiento y calidad."
+          "gameId": 39566,
+          "recommendedVersionId": 94814,
+          "reason": "Cierra la saga griega. Remaster de PS4."
         },
         {
           "position": 8,
+          "gameId": 11591,
+          "recommendedVersionId": 27765,
+          "reason": "Es God of War (2018): comienza la era nórdica. Versión de PC."
+        },
+        {
+          "position": 9,
+          "gameId": 47953,
+          "recommendedVersionId": 113949,
+          "reason": "Aún no disponible (previsto para mayo de 2027). Su historia transcurre en paralelo a 2018 y Ragnarök."
+        },
+        {
+          "position": 10,
           "gameId": 43000,
-          "recommendedVersionId": 102260,
-          "reason": "Continúa directamente la historia de 2018. Recomiendo la versión de PS5."
+          "recommendedVersionId": 102259,
+          "reason": "Secuela directa de 2018. Versión de PC."
         }
       ]
     },
     {
-      "id": 3584,
+      "id": 4184,
       "kind": "community",
-      "rationale": "La comunidad suele jugar la etapa griega en orden de lanzamiento y luego la nórdica. Se omiten Ascension, que se considera el más flojo, y Sons of Sparta, que es un extra 2D. El original de 2005 no está como juego propio en el catálogo. Sin fuentes consultadas.",
-      "sources": "[]",
+      "rationale": "Empezar por 2018 y Ragnarök y luego volver a la saga griega por lanzamiento. Otras guías prefieren todo en orden de lanzamiento. Se omiten Sons of Sparta (derivado 2D) y Laufey (sin salir); la ficha 11591 cubre 2018 y 2005.",
+      "sources": "[{\"title\":\"How to Play the God of War Games in Order - 1AM Gamer\",\"url\":\"https://1amgamer.com/posts/god-of-war-games-play-order-chronological-release-guide\"},{\"title\":\"God of War: Where to Start, Greek and Norse Order - ChronoCanon\",\"url\":\"https://chronocanon.com/franchise/god-of-war\"},{\"title\":\"God of War (franchise) - Wikipedia\",\"url\":\"https://en.wikipedia.org/wiki/God_of_War_(franchise)\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
-          "gameId": 32587,
-          "recommendedVersionId": 81441,
-          "reason": "Es la entrada griega que sí está en el catálogo como juego propio, y se entiende sin el primero. Recomiendo el remaster de PS3."
+          "gameId": 11591,
+          "recommendedVersionId": 27765,
+          "reason": "God of War (2018): buen punto de entrada sin conocer la saga griega. La guía consultada recomienda PC."
         },
         {
           "position": 2,
-          "gameId": 35117,
-          "recommendedVersionId": 85800,
-          "reason": "Es una precuela corta y bien valorada. Recomiendo el remaster de PS3."
+          "gameId": 43000,
+          "recommendedVersionId": 102259,
+          "reason": "Continúa directamente 2018; incluye el epílogo Valhalla. Versión de PC."
         },
         {
           "position": 3,
-          "gameId": 35161,
-          "recommendedVersionId": 85799,
-          "reason": "Amplía la historia de Kratos y su familia. Recomiendo el remaster de PS3."
+          "gameId": 11591,
+          "recommendedVersionId": 81439,
+          "reason": "God of War (2005): inicio de la saga griega. El remaster de PS3 es más cómodo que el original de PS2."
         },
         {
           "position": 4,
-          "gameId": 39566,
-          "recommendedVersionId": 94814,
-          "reason": "Es el cierre de la trilogía griega. Recomiendo el remaster de PS4."
+          "gameId": 32587,
+          "recommendedVersionId": 81441,
+          "reason": "Secuela directa del primero. Remaster de PS3."
         },
         {
           "position": 5,
-          "gameId": 11591,
-          "recommendedVersionId": 27766,
-          "reason": "Es el mejor punto de entrada moderno y muy recomendado. Recomiendo la versión de PS5."
+          "gameId": 35117,
+          "recommendedVersionId": 85800,
+          "reason": "Precuela de PSP, por orden de lanzamiento. Remaster de PS3."
         },
         {
           "position": 6,
-          "gameId": 43000,
-          "recommendedVersionId": 102260,
-          "reason": "Cierra la historia nórdica y exige haber jugado el de 2018. Recomiendo la versión de PS5."
+          "gameId": 39566,
+          "recommendedVersionId": 94814,
+          "reason": "Final de la historia griega. Remaster de PS4, jugable en PS5."
+        },
+        {
+          "position": 7,
+          "gameId": 35161,
+          "recommendedVersionId": 85799,
+          "reason": "Amplía el pasado de Kratos. Remaster de PS3."
+        },
+        {
+          "position": 8,
+          "gameId": 39672,
+          "recommendedVersionId": 94662,
+          "reason": "Precuela para completistas, al final. Solo en PS3."
         }
       ]
     }

@@ -1,0 +1,40 @@
+{
+  "id": "spuds0588-mgba-splitscreen",
+  "name": "mGBA (Spuds0588)",
+  "kind": "emulator",
+  "folder": "Game Boy Advance",
+  "detect": "mGBA.exe",
+  "version": {
+    "from": "date"
+  },
+  "consoles": [
+    "gb",
+    "gba"
+  ],
+  "license": "MPL-2.0",
+  "portable": [
+    {
+      "type": "file",
+      "path": "portable.ini",
+      "system": "windows"
+    }
+  ],
+  "config": [
+    "config.ini",
+    "qt.ini"
+  ],
+  "perGame": {
+    "config": "config.ini",
+    "apply": "section",
+    "args": [
+      "{rom}"
+    ]
+  },
+  "updates": {
+    "source": "github",
+    "repo": "Spuds0588/mgba-splitscreen"
+  },
+  "asset": "^mgba_splitscreen_libretro-windows-x86_64\\.zip$",
+  "experimental": true,
+  "forkOf": "mgba"
+}

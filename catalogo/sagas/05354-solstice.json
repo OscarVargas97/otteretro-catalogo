@@ -14,6 +14,62 @@
   ],
   "games": [
     {
+      "id": 657,
+      "nameEs": "Equinox",
+      "originalName": "Equinox",
+      "year": 1993,
+      "igdbId": 100180,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Equinox",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Equinox",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Equinox is the sequel to Solstice. It is presented in a 3D isometric view with colourful graphics. The game is based upon solving puzzles to progress to the next dungeon. In the game you play the son of the hero in the first game, Shadax. Shadax has been kidnapped by an evil witch and it is up to you to rescue him.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Equinox es la secuela de Solstice. Se presenta en una vista isométrica 3D con gráficos coloridos. El juego se basa en resolver acertijos para avanzar al siguiente calabozo. En el juego controlas al hijo del héroe del primer juego, Shadax. Shadax ha sido secuestrado por una bruja malvada, y depende de ti rescatarlo.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "1993",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 1301,
+          "platform": "snes",
+          "kind": "original",
+          "year": 1994,
+          "igdbId": 100180,
+          "criteria": []
+        }
+      ],
+      "images": {
+        "cover": "https://cdn2.steamgriddb.com/grid/5a88079cae10845c8e59b8b8f3bd98a6.png",
+        "hero": "https://cdn2.steamgriddb.com/hero/22c953ad834a468ab29e005f28db733c.jpg",
+        "logo": "https://cdn2.steamgriddb.com/logo/811e05e694d7c8fa0d584db91ca5fba9.png"
+      }
+    },
+    {
       "id": 43072,
       "nameEs": "Solstice: The Quest for the Staff of Demnos",
       "originalName": "Solstice: The Quest for the Staff of Demnos",
@@ -69,5 +125,25 @@
       }
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4115,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 43072,
+          "reason": "1990"
+        },
+        {
+          "position": 2,
+          "gameId": 657,
+          "reason": "1993"
+        }
+      ]
+    }
+  ]
 }

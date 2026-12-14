@@ -1,0 +1,21 @@
+{
+  "id": "crackdown-recomp",
+  "name": "crackdown-recomp",
+  "kind": "port",
+  "folder": "Xbox 360",
+  "game": "Crackdown",
+  "port": "https://github.com/pacific-city-recompiled/crackdown-recomp",
+  "detect": "CrackdownRecomp.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "pacific-city-recompiled/crackdown-recomp"
+  },
+  "asset": "^Crackdown-Windows-[0-9.]+\\.zip$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "iso"
+    ]
+  }
+}

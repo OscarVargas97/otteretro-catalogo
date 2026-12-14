@@ -23,6 +23,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "82768",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Death Crimson OX",
           "source": "igdb",
@@ -60,9 +66,62 @@
           "kind": "original",
           "year": 2003,
           "igdbId": 40106,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Es la edición OX+, con los extras de consola, y no encontré contenido que le falte frente a la otra."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Es compatible con GunCon 2, pero al ser japonesa puede resultar menos cómoda por el idioma y la región."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento japonés de Ecole Software, la desarrolladora del juego."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Al ser NTSC japonesa, evita la limitación de 50 Hz de la edición europea."
+            }
+          ],
           "codes": [
             "SLPM-62401"
+          ]
+        },
+        {
+          "id": 83052,
+          "platform": "ps2",
+          "kind": "original",
+          "year": 2005,
+          "igdbId": 43532,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Si es Guncom 2, no encontré diferencias de contenido documentadas frente a la japonesa."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Si es Guncom 2, ofrece menús en inglés, francés y alemán y admite G-Con 2 y G-Con 45."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Si es Guncom 2, es una adaptación europea con otro título y otra distribuidora."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Si es Guncom 2, funciona a 50 Hz, sin opción de 60 Hz ni escaneo progresivo."
+            }
+          ],
+          "codes": [
+            "SLES-52620"
           ]
         }
       ],

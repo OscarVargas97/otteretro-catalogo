@@ -200,22 +200,22 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Mismo contenido."
+              "text": "Mismo contenido que en PS1, incluido el multijugador para hasta cuatro personas."
             },
             {
               "criterion": "gameplay",
-              "value": "4",
-              "text": "Guardado cómodo y mando moderno."
+              "value": "5",
+              "text": "Suma mandos inalámbricos y memory cards virtuales, muy cómodos para jugar en grupo."
             },
             {
               "criterion": "original",
               "value": "4",
-              "text": "Emulado fielmente."
+              "text": "Reedición digital sin cambios de contenido, ejecutada por emulación."
             },
             {
               "criterion": "technical",
-              "value": "4",
-              "text": "Imagen más limpia."
+              "value": "5",
+              "text": "Es una emulación con salida HDMI y escalado, aunque sin rehacer los gráficos."
             }
           ]
         },
@@ -229,28 +229,57 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Contenido original."
+              "text": "Juego completo, con multijugador local para hasta cuatro personas."
             },
             {
               "criterion": "gameplay",
-              "value": "3",
-              "text": "Requiere PS1 y tarjeta de memoria."
+              "value": "4",
+              "text": "Ofrece controles nativos, pero requiere memory card física y multitap para cuatro personas."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Original."
+              "text": "Es el lanzamiento original."
             },
             {
               "criterion": "technical",
               "value": "3",
-              "text": "Resolución de PS1."
+              "text": "Funciona en hardware original, con salida analógica que se ve peor en televisores actuales."
             }
           ],
           "codes": [
             "SCPS-45197",
             "SLES-00333",
             "SLUS-00238"
+          ]
+        },
+        {
+          "id": 119601,
+          "platform": "psp",
+          "kind": "original",
+          "year": 2008,
+          "igdbId": 20406,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Mismo juego base, pero el multijugador que depende de varios mandos queda limitado."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Permite jugar en portátil y suspender la partida, aunque machacar botones en la consola es menos cómodo."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Mantiene el juego, pero cambia la experiencia de competir en grupo frente al televisor."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "La emulación se ve nítida en la pantalla pequeña, con los gráficos originales."
+            }
           ]
         }
       ],
@@ -367,53 +396,6 @@
       "images": {
         "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co4i7d.jpg"
       }
-    },
-    {
-      "id": 43679,
-      "nameEs": "Hyper Olympic",
-      "originalName": "Hyper Olympic",
-      "year": 1985,
-      "igdbId": 278484,
-      "popularity": 0,
-      "iconic": false,
-      "fields": [
-        {
-          "field": "name_es",
-          "value": "Hyper Olympic",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "original_name",
-          "value": "Hyper Olympic",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary",
-          "value": "The original Famicom version of Track & Field is very different from the version released internationally. It has less events and is programmed to use special controllers in a way to simulate the arcade game.",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary_es",
-          "value": "La versión original para Famicom de Track & Field es muy diferente de la versión lanzada internacionalmente. Tiene menos pruebas y está programada para usar controladores especiales que simulan el juego de recreativa.",
-          "source": "claude",
-          "manual": false
-        },
-        {
-          "field": "year",
-          "value": "1985",
-          "source": "igdb",
-          "manual": false
-        }
-      ],
-      "versions": [],
-      "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/75f3c27cc0df33f2e4b762cc7a1bc7f2.png",
-        "hero": "https://cdn2.steamgriddb.com/hero/a226a3f37e7769f9fc64ae3b701854cf.png",
-        "logo": "https://cdn2.steamgriddb.com/logo/b42a32350172cd36370226a103aae213.png"
-      }
     }
   ],
   "routes": [
@@ -432,11 +414,6 @@
         {
           "position": 2,
           "gameId": 7156,
-          "reason": "1985"
-        },
-        {
-          "position": 3,
-          "gameId": 43679,
           "reason": "1985"
         },
         {

@@ -14,6 +14,60 @@
   ],
   "games": [
     {
+      "id": 5053,
+      "nameEs": "Jump Trials Supreme",
+      "originalName": "Jump Trials Supreme",
+      "year": 2013,
+      "igdbId": 85220,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Jump Trials Supreme",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Jump Trials Supreme",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Run and jump as fast as you can across obstacle courses in a desperate race to reach the goal in 10 seconds!",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "¡Corre y salta lo más rápido que puedas por circuitos de obstáculos en una desesperada carrera para llegar a la meta en 10 segundos!",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2013",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 10254,
+          "platform": "3ds",
+          "kind": "original",
+          "year": 2013,
+          "igdbId": 85220,
+          "criteria": []
+        }
+      ],
+      "images": {
+        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co6cgo.jpg"
+      }
+    },
+    {
       "id": 18226,
       "nameEs": "Jump Trials Extreme",
       "originalName": "Jump Trials Extreme",
@@ -66,7 +120,83 @@
       "images": {
         "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co7xr3.jpg"
       }
+    },
+    {
+      "id": 50463,
+      "nameEs": "Jump Trials",
+      "originalName": "Jump Trials",
+      "year": 2010,
+      "igdbId": 85218,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Jump Trials",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Jump Trials",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Jump Trials is the American title of “Shunkan Jump Kentei”, a Japanese DSiWare game released by G-Style in Japan.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Jump Trials es el título estadounidense de «Shunkan Jump Kentei», un juego japonés de DSiWare publicado en Japón por G-Style.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2010",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 118957,
+          "platform": "ds",
+          "kind": "original",
+          "year": 2010,
+          "igdbId": 85218,
+          "criteria": []
+        }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4105,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 50463,
+          "reason": "2010"
+        },
+        {
+          "position": 2,
+          "gameId": 18226,
+          "reason": "2012"
+        },
+        {
+          "position": 3,
+          "gameId": 5053,
+          "reason": "2013"
+        }
+      ]
+    }
+  ]
 }

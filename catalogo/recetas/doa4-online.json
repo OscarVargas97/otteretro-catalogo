@@ -1,0 +1,22 @@
+{
+  "id": "doa4-online",
+  "name": "doa4-online",
+  "kind": "port",
+  "folder": "Xbox 360",
+  "game": "Dead or Alive 4",
+  "port": "https://github.com/dwreckgg/doa4-online",
+  "detect": "doa4-online.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "dwreckgg/doa4-online"
+  },
+  "asset": "^DOA4-alpha-v[0-9.]+-Windows-x64\\.zip$",
+  "assetLinux": "^DOA4-alpha-v[0-9.]+-Linux-x64\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "iso"
+    ]
+  }
+}

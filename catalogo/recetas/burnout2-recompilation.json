@@ -1,0 +1,23 @@
+{
+  "id": "burnout2-recompilation",
+  "name": "burnout2-recompilation",
+  "kind": "port",
+  "folder": "Xbox",
+  "game": "Burnout 2: Point of Impact",
+  "port": "https://github.com/timftw21/burnout2-recompilation",
+  "detect": "burnout2-recompilation.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "timftw21/burnout2-recompilation"
+  },
+  "asset": "^Burnout2-Setup\\.exe$",
+  "assetLinux": "^Burnout2-x86_64\\.AppImage$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "iso",
+      "xiso"
+    ]
+  }
+}

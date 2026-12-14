@@ -1,0 +1,23 @@
+{
+  "id": "ctr-rs",
+  "name": "ctr-rs",
+  "kind": "port",
+  "folder": "PlayStation",
+  "game": "Crash Team Racing",
+  "port": "https://github.com/elipp/ctr-rs",
+  "detect": "ctr-rs.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "elipp/ctr-rs"
+  },
+  "asset": "^ctr-rs-x86_64-pc-windows-msvc\\.zip$",
+  "assetLinux": "^ctr-rs-x86_64-unknown-linux-gnu\\.AppImage$",
+  "gameFile": {
+    "deliver": "copy",
+    "copyTo": "assets/ctr-u.bin",
+    "formats": [
+      "bin"
+    ]
+  }
+}

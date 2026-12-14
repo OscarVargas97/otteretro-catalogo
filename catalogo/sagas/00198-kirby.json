@@ -20,7 +20,7 @@
       "year": 1997,
       "igdbId": 3720,
       "popularity": 69,
-      "iconic": true,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -929,7 +929,7 @@
       "year": 2000,
       "igdbId": 2713,
       "popularity": 123,
-      "iconic": true,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -1089,7 +1089,7 @@
       "originalName": "Kirby & the Amazing Mirror",
       "year": 2004,
       "igdbId": 3721,
-      "popularity": 110,
+      "popularity": 112,
       "iconic": false,
       "fields": [
         {
@@ -1350,7 +1350,7 @@
       "originalName": "Kirby: Squeak Squad",
       "year": 2006,
       "igdbId": 3723,
-      "popularity": 70,
+      "popularity": 71,
       "iconic": false,
       "fields": [
         {
@@ -1466,7 +1466,7 @@
       "originalName": "Kirby Super Star Ultra",
       "year": 2008,
       "igdbId": 2647,
-      "popularity": 93,
+      "popularity": 94,
       "iconic": true,
       "fields": [
         {
@@ -1527,7 +1527,7 @@
       "originalName": "Kirby Mass Attack",
       "year": 2011,
       "igdbId": 3724,
-      "popularity": 35,
+      "popularity": 36,
       "iconic": false,
       "fields": [
         {
@@ -2350,7 +2350,7 @@
       "originalName": "Kirby: Triple Deluxe",
       "year": 2014,
       "igdbId": 5440,
-      "popularity": 76,
+      "popularity": 77,
       "iconic": false,
       "fields": [
         {
@@ -2410,8 +2410,8 @@
       "originalName": "Kirby: Planet Robobot",
       "year": 2016,
       "igdbId": 18221,
-      "popularity": 68,
-      "iconic": false,
+      "popularity": 69,
+      "iconic": true,
       "fields": [
         {
           "field": "name_es",
@@ -2754,8 +2754,8 @@
       "originalName": "Kirby's Epic Yarn",
       "year": 2010,
       "igdbId": 2184,
-      "popularity": 86,
-      "iconic": true,
+      "popularity": 88,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -2906,6 +2906,21 @@
           "added": "2026-11-06",
           "emulator": "Dolphin",
           "emulatorLevel": 3
+        },
+        {
+          "id": 1620,
+          "platform": "wii",
+          "project": "kirby-epic-yarn-recomp",
+          "kind": "recomp",
+          "toolchain": "Wiicompiled",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/RivierGrullon/kirby-epic-yarn-recomp",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Dolphin",
+          "emulatorLevel": 3
         }
       ]
     },
@@ -2971,8 +2986,8 @@
       "originalName": "Kirby's Adventure",
       "year": 1993,
       "igdbId": 3717,
-      "popularity": 203,
-      "iconic": false,
+      "popularity": 204,
+      "iconic": true,
       "fields": [
         {
           "field": "best_version",
@@ -3199,8 +3214,8 @@
       "originalName": "Kirby's Return to Dream Land",
       "year": 2011,
       "igdbId": 3725,
-      "popularity": 78,
-      "iconic": true,
+      "popularity": 79,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -3399,7 +3414,7 @@
       "originalName": "Kirby Star Allies",
       "year": 2018,
       "igdbId": 37137,
-      "popularity": 91,
+      "popularity": 93,
       "iconic": false,
       "fields": [
         {
@@ -3594,7 +3609,7 @@
       "year": 2003,
       "igdbId": 2777,
       "popularity": 83,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "name_es",
@@ -3822,7 +3837,7 @@
       "originalName": "Kirby and the Forgotten Land",
       "year": 2022,
       "igdbId": 172427,
-      "popularity": 108,
+      "popularity": 112,
       "iconic": true,
       "fields": [
         {
@@ -3864,6 +3879,35 @@
       ],
       "versions": [
         {
+          "id": 12839,
+          "platform": "gb",
+          "kind": "original",
+          "year": 2022,
+          "igdbId": 208400,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "1",
+              "text": "No consta que exista una versión de Game Boy; revisar la entrada."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "1",
+              "text": "No evaluable: la versión parece un error del catálogo."
+            },
+            {
+              "criterion": "original",
+              "value": "1",
+              "text": "No evaluable: el original es el de Switch."
+            },
+            {
+              "criterion": "technical",
+              "value": "1",
+              "text": "No evaluable: sin datos de esta versión."
+            }
+          ]
+        },
+        {
           "id": 53695,
           "platform": "switch",
           "kind": "original",
@@ -3872,23 +3916,23 @@
           "criteria": [
             {
               "criterion": "content",
-              "value": "3",
-              "text": "Juego base."
+              "value": "4",
+              "text": "El juego completo, sin la campaña adicional."
             },
             {
               "criterion": "gameplay",
               "value": "4",
-              "text": "Control pulido."
+              "text": "Controles cómodos y guardado automático."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Es el original."
+              "text": "Es el lanzamiento original."
             },
             {
               "criterion": "technical",
               "value": "3",
-              "text": "Resolución dinámica en Switch."
+              "text": "Funciona bien, a 30 cuadros y menor resolución."
             }
           ],
           "codes": [
@@ -3905,22 +3949,22 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Incluye contenido nuevo de la edición."
+              "text": "Incluye el juego base y Star-Crossed World."
             },
             {
               "criterion": "gameplay",
               "value": "5",
-              "text": "Mismo control con mejoras."
+              "text": "Mismos controles con una respuesta más fluida."
             },
             {
               "criterion": "original",
               "value": "4",
-              "text": "Fiel con añadidos."
+              "text": "Conserva el juego original y le suma contenido nuevo."
             },
             {
               "criterion": "technical",
               "value": "5",
-              "text": "Mayor resolución y fluidez."
+              "text": "Mayor resolución y 60 cuadros."
             }
           ]
         }
@@ -3929,7 +3973,22 @@
         "cover": "https://cdn2.steamgriddb.com/grid/fd5b431d065e37e793b3d8219735f3be.png",
         "hero": "https://cdn2.steamgriddb.com/hero/b7246659746fe82a1a79316361167d8f.png",
         "logo": "https://cdn2.steamgriddb.com/logo/107dd95cbdbd492c7f55e7128eaebce5.png"
-      }
+      },
+      "ports": [
+        {
+          "id": 1619,
+          "platform": "switch",
+          "project": "kirby-forgotten-land-recompiled",
+          "kind": "recomp",
+          "status": "experimental",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/scarxity/kirby-forgotten-land-recompiled",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Ryubing"
+        }
+      ]
     },
     {
       "id": 22979,
@@ -4229,152 +4288,126 @@
       ]
     },
     {
-      "id": 158,
+      "id": 4135,
       "kind": "story",
-      "rationale": "Kirby no tiene una historia continua: cada juego es independiente. Se repite el orden de lanzamiento.",
-      "sources": "[]",
+      "rationale": "Kirby no tiene una cronología única, solo conexiones sueltas, así que se repite el orden de lanzamiento. Solo entregas principales; se omiten spin-offs y minijuegos.",
+      "sources": "[{\"title\":\"WiKirby: Canon\",\"url\":\"https://www.wikirby.com/wiki/Canon\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 4044,
-          "recommendedVersionId": 7972,
-          "reason": "Inicio de la saga."
+          "reason": "Debut de la saga."
         },
         {
           "position": 2,
           "gameId": 7654,
-          "recommendedVersionId": 14097,
-          "reason": "Primera aventura de copiar habilidades."
+          "reason": "Introduce la habilidad de copiar."
         },
         {
           "position": 3,
           "gameId": 4062,
-          "recommendedVersionId": 8014,
-          "reason": "Secuela directa en Game Boy."
+          "reason": "Secuela portátil."
         },
         {
           "position": 4,
           "gameId": 473,
-          "recommendedVersionId": 733,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Cierra la línea Dream Land."
         },
         {
           "position": 5,
           "gameId": 1320,
-          "recommendedVersionId": 2471,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Salto a Nintendo 64."
         },
         {
           "position": 6,
           "gameId": 1735,
-          "recommendedVersionId": 3403,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Entrega de Game Boy Advance."
         },
         {
           "position": 7,
-          "gameId": 3277,
-          "recommendedVersionId": 6416,
-          "reason": "Sigue el orden de lanzamiento."
+          "gameId": 3135,
+          "reason": "Entrega de DS."
         },
         {
           "position": 8,
-          "gameId": 5363,
-          "recommendedVersionId": 10751,
-          "reason": "Sigue el orden de lanzamiento."
+          "gameId": 3277,
+          "recommendedVersionId": 6416,
+          "reason": "Representa a Super Star en su versión ampliada; va por el año del remake."
         },
         {
           "position": 9,
           "gameId": 7691,
-          "recommendedVersionId": 14191,
-          "reason": "Sigue el orden de lanzamiento."
+          "recommendedVersionId": 60085,
+          "reason": "Deluxe es la versión más completa."
         },
         {
           "position": 10,
           "gameId": 4286,
-          "recommendedVersionId": 8495,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Entrega de 3DS."
         },
         {
           "position": 11,
           "gameId": 4383,
-          "recommendedVersionId": 8759,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Sigue a Triple Deluxe."
         },
         {
           "position": 12,
           "gameId": 10136,
-          "recommendedVersionId": 22906,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Primera entrega principal en Switch."
         },
         {
           "position": 13,
           "gameId": 21720,
           "recommendedVersionId": 53695,
-          "reason": "Sigue el orden de lanzamiento."
+          "reason": "Primera principal en 3D."
         }
       ]
     },
     {
-      "id": 159,
+      "id": 4136,
       "kind": "community",
-      "rationale": "Selección de los juegos más queridos, sin orden obligatorio. Se omiten los primeros y los spin-offs menores. Ruta basada en conocimiento general: no pude consultar fuentes.",
-      "sources": "[]",
+      "rationale": "Se puede empezar por cualquiera: aquí van primero los modernos más accesibles y luego los clásicos apreciados. Se omiten spin-offs.",
+      "sources": "[{\"title\":\"Punished Backlog: Nintendo franchise starter guide\",\"url\":\"https://punishedbacklog.com/nintendo-franchise-starter-guide/\"},{\"title\":\"FAQ de r/Kirby para nuevos (solo visto como resumen de b\\u00FAsqueda)\",\"url\":\"https://axebps-redlib.hf.space/r/Kirby/wiki/noob\"},{\"title\":\"NPR: recomendaciones con Kirby and the Forgotten Land (solo visto como resumen de b\\u00FAsqueda)\",\"url\":\"https://www.npr.org/transcripts/1114613257\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
-          "gameId": 7654,
-          "recommendedVersionId": 3212,
-          "reason": "Clásico que fija la fórmula; el remake de GBA luce mejor."
+          "gameId": 21720,
+          "recommendedVersionId": 53695,
+          "reason": "Destacado como entrada accesible para nuevos jugadores."
         },
         {
           "position": 2,
-          "gameId": 3277,
-          "recommendedVersionId": 6416,
-          "reason": "Muy recomendado por la comunidad; Ultra es la versión más completa."
+          "gameId": 7691,
+          "recommendedVersionId": 60085,
+          "reason": "Recomendado para empezar; Deluxe muestra la fórmula 2D clásica."
         },
         {
           "position": 3,
-          "gameId": 1320,
-          "recommendedVersionId": 2471,
-          "reason": "Querido por la comunidad por sus combinaciones de poderes."
+          "gameId": 4383,
+          "reason": "Buen paso siguiente en 2D; es una sugerencia con poco respaldo en fuentes."
         },
         {
           "position": 4,
-          "gameId": 1735,
-          "recommendedVersionId": 3403,
-          "reason": "Mundo explorable, muy apreciado."
+          "gameId": 4286,
+          "reason": "La FAQ de r/Kirby lo cita por su jugabilidad tipo Super Star."
         },
         {
           "position": 5,
-          "gameId": 7691,
-          "recommendedVersionId": 60085,
-          "reason": "Buen cooperativo; la versión de Switch es la más accesible."
+          "gameId": 3277,
+          "recommendedVersionId": 6416,
+          "reason": "Versión ampliada de Super Star, referencia de esa jugabilidad."
         },
         {
           "position": 6,
-          "gameId": 4286,
-          "recommendedVersionId": 8495,
-          "reason": "Plataformas clásico y pulido."
+          "gameId": 7654,
+          "reason": "Clásico sugerido como primer juego."
         },
         {
           "position": 7,
-          "gameId": 4383,
-          "recommendedVersionId": 8759,
-          "reason": "Uno de los más elogiados de la saga."
-        },
-        {
-          "position": 8,
-          "gameId": 10136,
-          "recommendedVersionId": 22906,
-          "reason": "Ideal para jugar con amigos."
-        },
-        {
-          "position": 9,
-          "gameId": 21720,
-          "recommendedVersionId": 53695,
-          "reason": "El más reciente y ambicioso; punto de partida válido para empezar hoy."
+          "gameId": 4062,
+          "reason": "Otro clásico sugerido por la FAQ."
         }
       ]
     }

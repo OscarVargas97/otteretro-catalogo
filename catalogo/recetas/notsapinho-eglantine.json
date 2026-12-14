@@ -1,0 +1,57 @@
+{
+  "id": "notsapinho-eglantine",
+  "name": "Eglantine (notsapinho)",
+  "kind": "emulator",
+  "folder": "Switch 2",
+  "detect": "eglantine.exe",
+  "version": {
+    "from": "date"
+  },
+  "consoles": [
+    "switch2"
+  ],
+  "experimental": true,
+  "devOnly": true,
+  "portable": [
+    {
+      "type": "folder",
+      "path": "user"
+    }
+  ],
+  "config": [
+    "user/config"
+  ],
+  "content": [
+    "user/nand"
+  ],
+  "perGame": {
+    "args": [
+      "-g",
+      "{rom}"
+    ]
+  },
+  "updates": {
+    "source": "github",
+    "repo": "notsapinho/Eglantine"
+  },
+  "asset": "^eglantine-windows-x86_64\\.zip$",
+  "formats": [
+    "nsp",
+    "xci",
+    "nca",
+    "nro"
+  ],
+  "forkOf": "eglantine",
+  "recommendedFor": [
+    {
+      "game": "Mario Kart World",
+      "gameId": 50172,
+      "source": "https://github.com/notsapinho/Eglantine"
+    },
+    {
+      "game": "Pokémon Pokopia",
+      "gameId": 50205,
+      "source": "https://github.com/notsapinho/Eglantine"
+    }
+  ]
+}

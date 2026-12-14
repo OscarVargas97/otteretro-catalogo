@@ -248,7 +248,117 @@
         "cover": "https://cdn2.steamgriddb.com/grid/61f58ff858b3cfa2ccc49c2bb5a694cd.png",
         "logo": "https://cdn2.steamgriddb.com/logo/1e100442f232395796cea7e0d1ac3448.png"
       }
+    },
+    {
+      "id": 50563,
+      "nameEs": "LarsGadiel",
+      "originalName": "LarsGadiel",
+      "year": 2026,
+      "igdbId": 407730,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "119433",
+          "source": "script",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "LarsGadiel",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "LarsGadiel",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "LarsGadiel is a classic NES-style Metroidvania and the prequel to Xenon Valkyrie.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "LarsGadiel es un Metroidvania clásico al estilo de NES y la precuela de Xenon Valkyrie.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2026",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 119432,
+          "platform": "ps4",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 407730,
+          "criteria": []
+        },
+        {
+          "id": 119433,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 407730,
+          "steamAppId": 4341810,
+          "criteria": []
+        },
+        {
+          "id": 119434,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 407730,
+          "criteria": []
+        },
+        {
+          "id": 119435,
+          "platform": "xone",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 407730,
+          "criteria": []
+        },
+        {
+          "id": 119436,
+          "platform": "switch",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 407730,
+          "criteria": []
+        }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4102,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 10727,
+          "reason": "2017"
+        },
+        {
+          "position": 2,
+          "gameId": 50563,
+          "reason": "2026"
+        }
+      ]
+    }
+  ]
 }

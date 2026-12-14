@@ -1,0 +1,27 @@
+{
+  "id": "hydr0fx-melonds-multiplayer",
+  "name": "melonDS (hydr0fx)",
+  "kind": "emulator",
+  "folder": "Nintendo DS",
+  "detect": "melonDS.exe",
+  "version": {
+    "from": "date"
+  },
+  "consoles": [
+    "ds"
+  ],
+  "license": "GPL-3.0-only",
+  "perGame": {
+    "apply": "swap",
+    "args": [
+      "{rom}"
+    ]
+  },
+  "updates": {
+    "source": "github",
+    "repo": "hydr0fx/melonDS-Multiplayer"
+  },
+  "asset": "^melonDS-Multiplayer-Windows\\.zip$",
+  "experimental": true,
+  "forkOf": "melonds"
+}

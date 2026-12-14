@@ -79,6 +79,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "48384",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Wii Fit",
           "source": "igdb",
@@ -116,7 +122,28 @@
           "kind": "original",
           "year": 2007,
           "igdbId": 2186,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye las actividades originales de Wii Fit."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Se juega con la Balance Board; sin diferencias conocidas."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original de 2007."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Sin diferencias técnicas conocidas."
+            }
+          ],
           "codes": [
             "RVL-DFNJ-JPN",
             "RVL-RFNE-USA",
@@ -127,62 +154,35 @@
             "RVL-RFNP-EUR-1",
             "RVL-RFNW-TWN"
           ]
-        }
-      ],
-      "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/59f9df2dd0511acce5f12ad3b10f5296.png",
-        "hero": "https://cdn2.steamgriddb.com/hero/b74263b0cc9f64d58cb69d9da376d14f.png",
-        "logo": "https://cdn2.steamgriddb.com/logo/a724b9124acc7b5058ed75a31a9c2919.png"
-      }
-    },
-    {
-      "id": 19484,
-      "nameEs": "Wii Fit Plus",
-      "originalName": "Wii Fit Plus",
-      "year": 2009,
-      "igdbId": 2187,
-      "popularity": 36,
-      "iconic": false,
-      "fields": [
-        {
-          "field": "name_es",
-          "value": "Wii Fit Plus",
-          "source": "igdb",
-          "manual": false
         },
-        {
-          "field": "original_name",
-          "value": "Wii Fit Plus",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary",
-          "value": "Wii Fit Plus provides all of the original activities in Wii Fit in addition to fifteen Balance/Aerobics games (in a separate category called \"Training Plus\") and six Yoga and Strength-Training exercises unique to the game.",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary_es",
-          "value": "Wii Fit Plus incluye todas las actividades originales de Wii Fit, además de quince juegos de equilibrio y aeróbicos (en una categoría aparte llamada «Training Plus») y seis ejercicios de yoga y de entrenamiento de fuerza exclusivos del juego.",
-          "source": "claude",
-          "manual": false
-        },
-        {
-          "field": "year",
-          "value": "2009",
-          "source": "igdb",
-          "manual": false
-        }
-      ],
-      "versions": [
         {
           "id": 48510,
           "platform": "wii",
           "kind": "original",
           "year": 2009,
           "igdbId": 2187,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No encontré contenido añadido ni quitado."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Sin diferencias de jugabilidad documentadas."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Lanzamiento posterior, posiblemente regional (sin confirmar)."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Sin diferencias técnicas documentadas."
+            }
+          ],
           "codes": [
             "RVL-RFPE-USA-B0",
             "RVL-RFPJ-JPN-B0",
@@ -194,9 +194,9 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/3f3f44c37125aedae2eeef09c2b8e480.png",
-        "hero": "https://cdn2.steamgriddb.com/hero/c97e7a5153badb6576d8939469f58336.png",
-        "logo": "https://cdn2.steamgriddb.com/logo/c02f9de3c2f3040751818aacc7f60b74.png"
+        "cover": "https://cdn2.steamgriddb.com/grid/59f9df2dd0511acce5f12ad3b10f5296.png",
+        "hero": "https://cdn2.steamgriddb.com/hero/b74263b0cc9f64d58cb69d9da376d14f.png",
+        "logo": "https://cdn2.steamgriddb.com/logo/a724b9124acc7b5058ed75a31a9c2919.png"
       }
     }
   ],
@@ -212,11 +212,6 @@
           "position": 1,
           "gameId": 19418,
           "reason": "2007"
-        },
-        {
-          "position": 2,
-          "gameId": 19484,
-          "reason": "2009"
         },
         {
           "position": 3,

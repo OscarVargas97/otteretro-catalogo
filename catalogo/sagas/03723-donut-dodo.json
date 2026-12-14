@@ -24,6 +24,12 @@
       "fields": [
         {
           "field": "best_version",
+          "value": "119119",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "best_version",
           "value": "55179",
           "source": "script",
           "manual": false
@@ -67,7 +73,28 @@
           "year": 2022,
           "igdbId": 188771,
           "steamAppId": 1779560,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Tiene el juego base con logros; el modo sin fin se anunció, pero no confirmé que ya esté en Steam."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Controles precisos y opciones de accesibilidad, aunque las tablas en línea tuvieron interrupciones en 2025."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es la versión de estreno de 2022."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "El parche 1.39 mejoró las resoluciones y limitó el juego a 60 cuadros por segundo."
+            }
+          ]
         },
         {
           "id": 55180,
@@ -75,9 +102,88 @@
           "kind": "original",
           "year": 2022,
           "igdbId": 188771,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Ofrece los cinco niveles y la fase extra, sin confirmación de los modos nuevos."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Permite jugar en portátil y guardar en la nube."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Mantiene el diseño arcade del original."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "No hallé pruebas de rendimiento; su estilo de píxeles exige poco al equipo."
+            }
+          ],
           "codes": [
             "010017901913A000"
+          ]
+        },
+        {
+          "id": 119119,
+          "platform": "xseries",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 188771,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye cuatro modos, entre ellos Endless Delights y Sugar Rush."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Suma logros, guardado en la nube, funciones de accesibilidad y progreso compartido con PC."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Conserva la base arcade y añade modos posteriores al estreno."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "La tienda indica 4K, 60 cuadros por segundo o más y optimización para Series X|S."
+            }
+          ]
+        },
+        {
+          "id": 119120,
+          "platform": "xone",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 188771,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Comparte el lanzamiento y los modos anunciados para Xbox."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Ofrece las mismas funciones de guardado y Play Anywhere."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Conserva la base arcade y añade modos posteriores al estreno."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "No hallé pruebas en Xbox One; se estima algo por debajo de Series X|S."
+            }
           ]
         }
       ],

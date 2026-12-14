@@ -12,5 +12,18 @@
     "repo": "Wyrelade/DW2-PC"
   },
   "asset": "^DW2-PC-windows-x64\\.zip$",
-  "assetLinux": "^DW2-PC-linux-x64\\.zip$"
+  "assetLinux": "^DW2-PC-linux-x64\\.zip$",
+  "gameFile": {
+    "deliver": "arg",
+    "args": [
+      "--disc",
+      "{rom}"
+    ],
+    "formats": [
+      "bin",
+      "cue",
+      "img",
+      "iso"
+    ]
+  }
 }

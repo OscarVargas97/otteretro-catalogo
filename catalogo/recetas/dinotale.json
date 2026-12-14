@@ -12,5 +12,19 @@
     "repo": "wootbeer/dinotale"
   },
   "asset": "^DinoTale-[0-9.]+-windows\\.zip$",
-  "assetLinux": "^DinoTale-[0-9.]+-linux\\.tar\\.gz$"
+  "assetLinux": "^DinoTale-[0-9.]+-linux\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "arg",
+    "args": [
+      "--rom",
+      "{rom}"
+    ],
+    "formats": [
+      "z64",
+      "n64",
+      "v64",
+      "zip",
+      "7z"
+    ]
+  }
 }

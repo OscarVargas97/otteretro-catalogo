@@ -70,22 +70,22 @@
             {
               "criterion": "content",
               "value": "2",
-              "text": "Port con recortes."
+              "text": "Port de SNES con diálogos, objetos y detalles recortados o simplificados."
             },
             {
               "criterion": "gameplay",
               "value": "2",
-              "text": "Interfaz adaptada a mando, menos precisa."
+              "text": "Interfaz adaptada al mando, más lenta e incómoda que el ratón del PC."
             },
             {
               "criterion": "original",
               "value": "2",
-              "text": "Cambios notables."
+              "text": "Se aleja del diseño original por los recortes y cambios de interfaz."
             },
             {
               "criterion": "technical",
-              "value": "2",
-              "text": "Rendimiento limitado de SNES."
+              "value": "3",
+              "text": "Corre estable en consola, pero con gráficos y sonido reducidos y cargas lentas."
             }
           ]
         },
@@ -100,22 +100,22 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Juego completo."
+              "text": "Juego completo con todos los diálogos, objetos y misiones originales."
             },
             {
               "criterion": "gameplay",
-              "value": "4",
-              "text": "Teclado y ratón con guardado libre."
+              "value": "5",
+              "text": "Ratón y atajos de teclado ágiles, y se puede guardar cuando se quiera."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Es el original."
+              "text": "Es el juego original sin cambios."
             },
             {
               "criterion": "technical",
               "value": "4",
-              "text": "Estable con DOSBox."
+              "text": "Corre bien vía DOSBox en equipos modernos, con gráficos VGA originales."
             }
           ]
         },
@@ -125,7 +125,28 @@
           "kind": "original",
           "year": 1994,
           "igdbId": 428724,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "2",
+              "text": "Mismo port de SNES, con contenido recortado frente al original."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "2",
+              "text": "Control con mando poco ágil, aunque permite jugar en sofá."
+            },
+            {
+              "criterion": "original",
+              "value": "2",
+              "text": "Adaptación con cambios y censura menor respecto al original."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Rendimiento similar al otro port de SNES, sin mejoras notables."
+            }
+          ]
         }
       ],
       "images": {
@@ -210,7 +231,7 @@
       "originalName": "Ultima VII: The Black Gate",
       "year": 1992,
       "igdbId": 6165,
-      "popularity": 37,
+      "popularity": 38,
       "iconic": false,
       "fields": [
         {
@@ -266,7 +287,7 @@
       "originalName": "Ultima: Runes of Virtue",
       "year": 1991,
       "igdbId": 48920,
-      "popularity": 3,
+      "popularity": 4,
       "iconic": false,
       "fields": [
         {
@@ -383,6 +404,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "102035",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Ultima III: Exodus",
           "source": "igdb",
@@ -420,11 +447,64 @@
           "kind": "original",
           "year": 1989,
           "igdbId": 48049,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Conserva la aventura principal, con cambios de adaptación en algunos sistemas."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Sus menús y el mando son más accesibles que los comandos de teclado."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Es una adaptación que cambia la presentación y algunas mecánicas, como la progresión de los enemigos."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Ofrece gráficos más coloridos y música, sin configuración adicional en la consola original."
+            }
+          ]
+        },
+        {
+          "id": 118842,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2011,
+          "igdbId": 2867,
+          "steamAppId": 3067500,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Mantiene la aventura completa tal como salió en PC."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Depende de comandos de teclado y requiere consultar el manual."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es la más cercana al diseño original del autor."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Sin parches de aficionados tiene gráficos muy limitados y carece de música."
+            }
+          ]
         }
       ],
       "images": {
-        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2zqf.jpg"
+        "cover": "https://cdn2.steamgriddb.com/grid/f8f94146db556d7954afdefbae5acaa8.png",
+        "hero": "https://cdn2.steamgriddb.com/hero/7af3fa3c4e60c26789fddcddff83cb7b.jpg",
+        "logo": "https://cdn2.steamgriddb.com/logo/9084df79b057a0c74bb6b6619c9857e6.png"
       }
     },
     {

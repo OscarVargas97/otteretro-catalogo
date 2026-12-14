@@ -82,7 +82,101 @@
         "hero": "https://cdn2.steamgriddb.com/hero/e6ce24b04e4a46633d409debb0720914.png",
         "logo": "https://cdn2.steamgriddb.com/logo/12c5fc6bed446ac2f4ae7114587ee9a6.png"
       }
+    },
+    {
+      "id": 50790,
+      "nameEs": "Crossfire",
+      "originalName": "Crossfire",
+      "year": 2027,
+      "igdbId": 404692,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "120145",
+          "source": "script",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Crossfire",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Crossfire",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Crossfire is a cinematic, single-player action-adventure with grounded, tactical combat. Play as Layla, forced to fight beside opposing operator Cross. Master Adaptive Cover: use terrain to hide, move and flank soldiers who remember how to fight but not who they are.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Crossfire es un videojuego de acción y aventura cinematográfico para un solo jugador, con combate táctico y realista. Juegas como Layla, obligada a luchar junto al operativo rival Cross. Domina la Cobertura Adaptativa: usa el terreno para ocultarte, moverte y flanquear a soldados que recuerdan cómo combatir, pero no quiénes son.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2027",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 120144,
+          "platform": "xseries",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 404692,
+          "criteria": []
+        },
+        {
+          "id": 120145,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 404692,
+          "steamAppId": 4687500,
+          "criteria": []
+        },
+        {
+          "id": 120146,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 404692,
+          "criteria": []
+        }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4117,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 49355,
+          "reason": "2022"
+        },
+        {
+          "position": 2,
+          "gameId": 50790,
+          "reason": "2027"
+        }
+      ]
+    }
+  ]
 }

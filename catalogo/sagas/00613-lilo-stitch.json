@@ -19,7 +19,7 @@
       "originalName": "Disney's Lilo & Stitch",
       "year": 2002,
       "igdbId": 25912,
-      "popularity": 8,
+      "popularity": 9,
       "iconic": false,
       "fields": [
         {
@@ -190,6 +190,12 @@
       "fields": [
         {
           "field": "best_version",
+          "value": "119620",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "best_version",
           "value": "61670",
           "source": "script",
           "manual": false
@@ -232,7 +238,28 @@
           "kind": "original",
           "year": 2002,
           "igdbId": 23792,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No encontré diferencias documentadas de niveles o modos frente a las demás versiones."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "En equipos actuales puede exigir parches y configurar los controles."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original para Windows de 2002."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Permite más resolución y pantalla ancha con un parche de la comunidad, aunque se han reportado cierres en los videos."
+            }
+          ]
         },
         {
           "id": 61671,
@@ -240,10 +267,89 @@
           "kind": "original",
           "year": 2002,
           "igdbId": 23792,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No encontré diferencias documentadas de niveles o modos frente a las demás versiones."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Requiere la consola, el disco y una tarjeta de memoria para guardar."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original de PlayStation de 2002."
+            },
+            {
+              "criterion": "technical",
+              "value": "2",
+              "text": "Tiene la resolución y los tiempos de carga propios de la PS1."
+            }
+          ],
           "codes": [
             "SCES-03871",
             "SCES-03871-P"
+          ]
+        },
+        {
+          "id": 119620,
+          "platform": "ps3",
+          "kind": "original",
+          "year": 2009,
+          "igdbId": 23792,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Es el clásico de PS1 emulado, sin extras conocidos."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Ofrece mando inalámbrico y tarjetas de memoria virtuales en el televisor."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Conserva el juego de PS1 mediante emulación."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "La emulación permite salida HD con suavizado, sin mejorar los gráficos de base."
+            }
+          ]
+        },
+        {
+          "id": 119621,
+          "platform": "psp",
+          "kind": "original",
+          "year": 2009,
+          "igdbId": 23792,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Es el clásico de PS1 emulado, sin extras conocidos."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Es portátil y permite suspender la partida, pero tiene menos botones y un solo control analógico."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Mantiene el juego de PS1, aunque la pantalla panorámica y los controles cambian un poco la experiencia."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Se ve nítido en pantalla pequeña, sin mejoras sobre el juego de PS1."
+            }
           ]
         }
       ],

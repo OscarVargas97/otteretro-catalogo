@@ -3,7 +3,7 @@
   "name": "The Simpsons",
   "igdbKind": "franchise",
   "igdbId": 2214,
-  "iconic": false,
+  "iconic": true,
   "fields": [
     {
       "field": "name",
@@ -24,7 +24,7 @@
       "fields": [
         {
           "field": "best_version",
-          "value": "144",
+          "value": "826",
           "source": "script",
           "manual": false
         },
@@ -734,9 +734,15 @@
       "originalName": "The Simpsons: Hit & Run",
       "year": 2003,
       "igdbId": 2844,
-      "popularity": 336,
-      "iconic": false,
+      "popularity": 338,
+      "iconic": true,
       "fields": [
+        {
+          "field": "best_version",
+          "value": "43728",
+          "source": "claude",
+          "manual": false
+        },
         {
           "field": "best_version",
           "value": "43728",
@@ -781,7 +787,28 @@
           "kind": "original",
           "year": 2003,
           "igdbId": 2844,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye el juego completo de 2003."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Buen control con mando, pero con el diseño y el guardado de su época."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego tal como se publicó en 2003."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Es la opción de consola original más sólida, aunque limitada a definición estándar."
+            }
+          ]
         },
         {
           "id": 43727,
@@ -789,7 +816,28 @@
           "kind": "original",
           "year": 2003,
           "igdbId": 2844,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye el juego completo de 2003."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Se juega bien, aunque el mando de GameCube tiene una disposición peculiar."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego tal como se publicó en 2003."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Rendimiento correcto en definición estándar."
+            }
+          ],
           "codes": [
             "DL-DOL-GHQE-USA",
             "DL-DOL-GHQP-EUR"
@@ -801,7 +849,28 @@
           "kind": "original",
           "year": 2003,
           "igdbId": 2844,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Juego completo, con la posibilidad de añadir mods no oficiales."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Con mods mejora el control y la comodidad, pero requiere configurarlo."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Sin mods es el juego de 2003."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Permite más resolución y correcciones de la comunidad, aunque puede requerir ajustes en equipos actuales."
+            }
+          ]
         },
         {
           "id": 43729,
@@ -809,13 +878,151 @@
           "kind": "original",
           "year": 2003,
           "igdbId": 2844,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye el juego completo de 2003."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Control cómodo, pero sin mejoras modernas."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego tal como se publicó en 2003."
+            },
+            {
+              "criterion": "technical",
+              "value": "2",
+              "text": "Es la opción más modesta en imagen y cargas."
+            }
+          ],
           "codes": [
             "SLES-51897",
             "SLES-51897-P",
             "SLES-51897-P-ANZ",
             "SLUS-20624",
             "SLUS-20624GH"
+          ]
+        },
+        {
+          "id": 118933,
+          "platform": "xseries",
+          "kind": "remake",
+          "year": 2027,
+          "igdbId": 434477,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Aún sin salir y sin detalles completos de contenido (puntuación provisional)."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Promete controles y jugabilidad modernizados (provisional)."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Moderniza la presentación y el manejo del original (provisional)."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Promete gráficos reconstruidos, sin datos de rendimiento (provisional)."
+            }
+          ]
+        },
+        {
+          "id": 118934,
+          "platform": "switch2",
+          "kind": "remake",
+          "year": 2027,
+          "igdbId": 434477,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Aún sin salir y sin detalles completos de contenido (puntuación provisional)."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Promete controles y jugabilidad modernizados (provisional)."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Moderniza la presentación y el manejo del original (provisional)."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Se espera algo por debajo de PS5, Series y PC por el hardware (provisional)."
+            }
+          ]
+        },
+        {
+          "id": 118935,
+          "platform": "pc",
+          "kind": "remake",
+          "year": 2027,
+          "igdbId": 434477,
+          "steamAppId": 4231510,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Aún sin salir y sin detalles completos de contenido (puntuación provisional)."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Promete controles y jugabilidad modernizados (provisional)."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Moderniza la presentación y el manejo del original (provisional)."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Promete gráficos reconstruidos, pero falta conocer requisitos y rendimiento (provisional)."
+            }
+          ]
+        },
+        {
+          "id": 118936,
+          "platform": "ps5",
+          "kind": "remake",
+          "year": 2027,
+          "igdbId": 434477,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Aún sin salir y sin detalles completos de contenido (puntuación provisional)."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Promete controles y jugabilidad modernizados (provisional)."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Moderniza la presentación y el manejo del original (provisional)."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Promete gráficos reconstruidos, sin datos de rendimiento (provisional)."
+            }
           ]
         }
       ],
@@ -1116,7 +1323,7 @@
       "year": 1991,
       "igdbId": 2826,
       "popularity": 72,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "best_version",

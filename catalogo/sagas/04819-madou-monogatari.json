@@ -412,11 +412,121 @@
         "hero": "https://cdn2.steamgriddb.com/hero/4c1d160c669f361c1e48dac11891ff84.png",
         "logo": "https://cdn2.steamgriddb.com/logo/3310199d4a42bc84d71ce62d2d260379.png"
       }
+    },
+    {
+      "id": 50554,
+      "nameEs": "Carbuncle Pi",
+      "originalName": "Carbuncle Pi",
+      "year": 1991,
+      "igdbId": 400985,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "91136",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Carbuncle Pi",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Carbuncle Pi",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Carbuncle Pi is a puzzle game developed and originally published by Compile for the MSX2 computers in April 1991. It was available as part of the Disk 1 on Disc Station #24 disk-mag. The game features Carbuncle and Arle Nadja from the Madou Monogatari series. Carbuncle needs to collect all red gems (rubies) and deliver them for Arle through multiple mazes.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Carbuncle Pi es un juego de puzles desarrollado y publicado originalmente por Compile para las computadoras MSX2 en abril de 1991. Estuvo disponible como parte del Disco 1 de la revista en disco Disc Station #24. El juego presenta a Carbuncle y a Arle Nadja, de la serie Madou Monogatari. Carbuncle debe recolectar todas las gemas rojas (rubíes) y entregárselas a Arle a través de varios laberintos.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "1991",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 91136,
+          "platform": "switch",
+          "kind": "original",
+          "year": 2025,
+          "igdbId": 385115,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye una galería para consultar el manual original, pero no tiene selección de escenas."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Se juega en TV o portátil; la línea EGGCONSOLE suele añadir guardado rápido, aunque no lo confirmé para este título."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego original de MSX2 emulado, sin cambios de diseño conocidos."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Emulación de un juego sencillo, sin problemas conocidos en las fuentes consultadas."
+            }
+          ],
+          "codes": [
+            "01000160262F0000"
+          ]
+        },
+        {
+          "id": 119351,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2023,
+          "igdbId": 400985,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "4",
+              "text": "Ofrece el juego original de MSX2 mediante Project EGG; no encontré extras adicionales documentados."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Depende del emulador de Project EGG en PC, con teclado o mando configurado; no confirmé sus funciones de ayuda."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego original de MSX2 emulado, sin cambios de diseño conocidos."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Emulación de un juego sencillo, sin problemas conocidos en las fuentes consultadas."
+            }
+          ]
+        }
+      ]
     }
   ],
   "routes": [
     {
-      "id": 1992,
+      "id": 4083,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -429,11 +539,16 @@
         },
         {
           "position": 2,
+          "gameId": 50554,
+          "reason": "1991"
+        },
+        {
+          "position": 3,
           "gameId": 40996,
           "reason": "2013"
         },
         {
-          "position": 3,
+          "position": 4,
           "gameId": 29039,
           "reason": "2024"
         }

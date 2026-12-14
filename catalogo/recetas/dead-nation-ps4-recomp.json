@@ -1,0 +1,19 @@
+{
+  "id": "dead-nation-ps4-recomp",
+  "name": "dead-nation-ps4-recomp",
+  "kind": "port",
+  "folder": "PlayStation 4",
+  "game": "Dead Nation",
+  "port": "https://github.com/rcostanza/dead-nation-ps4-recomp",
+  "detect": "deadnation.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "rcostanza/dead-nation-ps4-recomp"
+  },
+  "asset": "^deadnation-pc-v[0-9.]+-2026-11-17-windows-x64\\.zip$",
+  "assetLinux": "^deadnation-pc-v[0-9.]+-2026-11-17-linux-x64\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "manual"
+  }
+}
