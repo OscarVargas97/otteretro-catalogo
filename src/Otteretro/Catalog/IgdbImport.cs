@@ -49,7 +49,7 @@ public static class IgdbImport
     /// <summary>Para las pruebas: el manejador HTTP falso de IGDB y Twitch.</summary>
     public static HttpMessageHandler? Handler { get; set; }
 
-    static Igdb Client(TaskRun run) => new(new ApiClient(run.Db, Handler), run.Credentials, Handler);
+    internal static Igdb Client(TaskRun run) => new(new ApiClient(run.Db, Handler), run.Credentials, Handler);
 
     public static async Task Saga(TaskRun run, CancellationToken ct)
     {
@@ -270,7 +270,7 @@ public static class IgdbImport
     record SteamLink(long Game, string Uid);
 
     /// <summary>Al terminar una carga: las portadas y los códigos de lo nuevo, y lo que completan Wikidata y RAWG (si no están ya esperando).</summary>
-    static void QueueFollowUps(Database db)
+    internal static void QueueFollowUps(Database db)
     {
         bool Waiting(string kind)
         {

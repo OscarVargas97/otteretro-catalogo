@@ -180,7 +180,7 @@ public static class CliMode
             case ["catalogo", "deshacer", var learning] when long.TryParse(learning, out var id):
                 return WithData(output, db => output.WriteLine(Claude.CatalogCleanup.Undo(db, id)
                     ? $"Cambio {id} deshecho." : $"No hay un cambio {id} sin deshacer."));
-            case ["catalogo", "cargar", .. var options] when options is [] or ["--consola", _] or ["--saga", _, ..] or ["--pc-populares"]:
+            case ["catalogo", "cargar", .. var options] when options is [] or ["--consola", _] or ["--saga", _, ..] or ["--pc-populares"] or ["--steam", _, ..]:
                 return Enqueue(output, db => EnqueueLoad(db, options));
             case ["servidor"]:
                 Serve(output);
@@ -201,6 +201,7 @@ public static class CliMode
         if (options is ["--consola", var platform]) return [Catalog.IgdbImport.EnqueuePlatform(db, platform.ToLowerInvariant())];
         if (options is ["--saga", .. var words]) return [Catalog.IgdbImport.EnqueueSaga(db, string.Join(' ', words))];
         if (options is ["--pc-populares"]) return [Catalog.IgdbImport.EnqueuePopular(db)];
+        if (options is ["--steam", .. var apps]) return [Catalog.SteamApps.Enqueue(db, [.. apps.Select(long.Parse)])];
         using var c = db.Open();
         var consoles = Dapper.SqlMapper.Query<string>(c, "SELECT id FROM console WHERE id NOT IN ('pc', 'pcvr') ORDER BY rowid").ToList();
         return [.. consoles.Select(p => Catalog.IgdbImport.EnqueuePlatform(db, p)), Catalog.IgdbImport.EnqueuePopular(db)];

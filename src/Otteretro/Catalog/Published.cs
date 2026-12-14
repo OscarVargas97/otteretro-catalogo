@@ -31,6 +31,7 @@ public record PublishedStep(int Position, long GameId, long? RecommendedVersionI
 public record PublishedRoute(long Id, string Kind, string? Rationale, string? Sources, bool Approved, List<PublishedStep> Steps);
 public record PublishedSaga(long Id, string Name, string? IgdbKind, long? IgdbId, bool Iconic, List<PublishedField> Fields, List<PublishedGame> Games, List<PublishedRoute> Routes);
 public record PublishedLooseGames(List<PublishedGame> Games);
+public record PublishedSteamApp(long AppId, long VersionId, string? Run);
 public record PublishedConsole(string Id, string Name, string? Company, string? EmulationStatus, List<long> IgdbPlatforms);
 /// <param name="Kind">saga, game o version.</param>
 /// <param name="NewId">Con qué se reemplazó; null si se quitó sin reemplazo.</param>
@@ -45,7 +46,7 @@ public record PublishedManifest(string Sha256, int Sagas, int Games, int Version
 /// </summary>
 public static partial class Published
 {
-    const string SagasFolder = "sagas", LooseFolder = "sin-saga", ConsolesFile = "consolas.json", ReplacedFile = "reemplazados.json";
+    const string SagasFolder = "sagas", LooseFolder = "sin-saga", ConsolesFile = "consolas.json", ReplacedFile = "reemplazados.json", SteamFile = "steam.json";
     /// <summary>Los juegos sin saga son unos 30.000: de a mil por archivo, para que un cambio no sea un archivo gigante.</summary>
     const int LoosePerFile = 1000;
 
@@ -113,6 +114,11 @@ public static partial class Published
             .Select(k => new PublishedConsole(k.Id, k.Name, k.Company, k.Status, platforms[k.Id].ToList())).ToList());
         Save(Path.Combine(folder, ReplacedFile), c.Query<(string Kind, long OldId, long? NewId)>("SELECT kind, old_id AS OldId, new_id AS NewId FROM replaced ORDER BY kind, old_id")
             .Select(r => new PublishedReplacement(r.Kind, r.OldId, r.NewId)).ToList());
+        // #231: solo si hay algo que decir más allá del `steam_app_id` de cada versión.
+        var steam = c.Query<(long AppId, long VersionId, string? Run)>("SELECT app_id, version_id, run FROM steam_app WHERE version_id IN (SELECT id FROM version) ORDER BY app_id, version_id")
+            .Select(a => new PublishedSteamApp(a.AppId, a.VersionId, a.Run)).ToList();
+        if (steam.Count > 0) Save(Path.Combine(folder, SteamFile), steam);
+        else File.Delete(Path.Combine(folder, SteamFile));
         // #95: las recetas de «Emuladores», tal como se guardaron (las traídas de main conservan sus bytes).
         foreach (var (id, json) in c.Query<(string Id, string Json)>("SELECT id, json FROM recipe ORDER BY id"))
         {
@@ -136,14 +142,15 @@ public static partial class Published
         return SteamGridDb.Kinds.ToDictionary(k => k, k => images.Count(i => i == k));
     }
 
-    sealed record Everything(List<PublishedSaga> Sagas, List<PublishedGame> Loose, List<PublishedConsole> Consoles, List<PublishedReplacement> Replaced);
+    sealed record Everything(List<PublishedSaga> Sagas, List<PublishedGame> Loose, List<PublishedConsole> Consoles, List<PublishedReplacement> Replaced, List<PublishedSteamApp> SteamApps);
 
     static Everything Read(string folder)
     {
         var sagaFiles = Directory.Exists(Path.Combine(folder, SagasFolder)) ? Directory.GetFiles(Path.Combine(folder, SagasFolder), "*.json") : [];
         var looseFiles = Directory.Exists(Path.Combine(folder, LooseFolder)) ? Directory.GetFiles(Path.Combine(folder, LooseFolder), "*.json") : [];
         return new(sagaFiles.Select(Load<PublishedSaga>).ToList(), looseFiles.SelectMany(f => Load<PublishedLooseGames>(f).Games).ToList(),
-            Load<List<PublishedConsole>>(Path.Combine(folder, ConsolesFile)), Load<List<PublishedReplacement>>(Path.Combine(folder, ReplacedFile)));
+            Load<List<PublishedConsole>>(Path.Combine(folder, ConsolesFile)), Load<List<PublishedReplacement>>(Path.Combine(folder, ReplacedFile)),
+            File.Exists(Path.Combine(folder, SteamFile)) ? Load<List<PublishedSteamApp>>(Path.Combine(folder, SteamFile)) : []);
     }
 
     static readonly string[] VersionKinds = ["original", "remaster", "remake"];
@@ -208,6 +215,14 @@ public static partial class Published
             else if (known.Contains(r.OldId)) errors.Add($"{r.Kind} {r.OldId} figura como reemplazado, pero sigue en el catálogo.");
             else if (r.NewId is { } to && !known.Contains(to)) errors.Add($"{r.Kind} {r.OldId} se reemplaza por algo que no existe: {to}.");
         }
+        var pcVersions = versions.Where(v => v.Version.Platform is "pc" or "pcvr").Select(v => v.Version.Id).ToHashSet();
+        foreach (var a in all.SteamApps)
+        {
+            if (!pcVersions.Contains(a.VersionId)) errors.Add($"El id de Steam {a.AppId} apunta a una versión de PC que no existe: {a.VersionId}.");
+            // La app ejecuta `run`: solo un .exe dentro de la carpeta del juego.
+            if (a.Run is { } run && (!run.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) || run.Contains("..") || run.Contains(':') || run[0] is '/' or '\\'))
+                errors.Add($"El ejecutable del id de Steam {a.AppId} no es un .exe dentro del juego: {run}.");
+        }
         // Una receta de port apunta a su port por el enlace (#149): el enlace no se repite y su consola da la carpeta de la receta.
         var portLinks = games.SelectMany(g => g.Ports ?? []).GroupBy(p => Ports.Key(p.Link)).ToList();
         foreach (var g in portLinks.Where(g => g.Count() > 1)) errors.Add($"El enlace {g.First().Link} está en más de un port: {string.Join(", ", g.Select(p => p.Id))}.");
@@ -216,7 +231,7 @@ public static partial class Published
         return errors;
     }
 
-    static readonly string[] ContentTables = ["console", "console_platform", "saga", "game", "version", "version_criterion", "field_value", "route", "route_step", "image", "replaced", "version_code", "port", "recipe", "recipe_console"];
+    static readonly string[] ContentTables = ["console", "console_platform", "saga", "game", "version", "version_criterion", "field_value", "route", "route_step", "image", "replaced", "version_code", "port", "recipe", "recipe_console", "steam_app"];
 
     /// <summary>
     /// SHA-256 de todas las filas publicadas, tabla por tabla y ordenadas por todas sus columnas (#44). La base comprimida no sale igual byte a
@@ -324,6 +339,7 @@ public static partial class Published
                             c.Execute("INSERT INTO catalog.route_step (route_id, position, game_id, recommended_version_id, reason) VALUES (@RouteId, @Position, @GameId, @RecommendedVersionId, @Reason)",
                                 new { RouteId = r.Id, step.Position, step.GameId, step.RecommendedVersionId, step.Reason }, t);
                     }
+                foreach (var a in all.SteamApps) c.Execute("INSERT INTO catalog.steam_app (app_id, version_id, run) VALUES (@AppId, @VersionId, @Run)", a, t);
                 foreach (var r in all.Replaced) c.Execute("INSERT INTO catalog.replaced (kind, old_id, new_id) VALUES (@Kind, @OldId, @NewId)", r, t);
                 foreach (var r in ReadRecipes(folder))
                 {
