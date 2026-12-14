@@ -31,6 +31,7 @@ public sealed class TaskQueue(AppSession session, Events events, FolderMoveServi
         ["igdb.refresh"] = Catalog.IgdbImport.Refresh,
         ["igdb.popular"] = Catalog.IgdbImport.Popular,
         ["igdb.popularity"] = Catalog.IgdbImport.Popularity,
+        [Catalog.SteamApps.Kind] = Catalog.SteamApps.Run,
         ["sgdb.images"] = Catalog.SteamGridDb.Images,
         [Catalog.GameCodes.Kind] = Catalog.GameCodes.Fill,
         [Catalog.Ports.Kind] = Catalog.Ports.Refresh,
