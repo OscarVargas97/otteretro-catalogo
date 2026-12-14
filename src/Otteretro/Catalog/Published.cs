@@ -57,6 +57,9 @@ public static partial class Published
         DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
     };
 
+    public static bool ValidRun(string run) =>
+        run.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) && !run.Contains("..") && !run.Contains(':') && run[0] is not ('/' or '\\');
+
     internal static void Save(string path, object value)
     {
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
@@ -220,7 +223,7 @@ public static partial class Published
         {
             if (!pcVersions.Contains(a.VersionId)) errors.Add($"El id de Steam {a.AppId} apunta a una versión de PC que no existe: {a.VersionId}.");
             // La app ejecuta `run`: solo un .exe dentro de la carpeta del juego.
-            if (a.Run is { } run && (!run.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) || run.Contains("..") || run.Contains(':') || run[0] is '/' or '\\'))
+            if (a.Run is { } run && !ValidRun(run))
                 errors.Add($"El ejecutable del id de Steam {a.AppId} no es un .exe dentro del juego: {run}.");
         }
         // Una receta de port apunta a su port por el enlace (#149): el enlace no se repite y su consola da la carpeta de la receta.

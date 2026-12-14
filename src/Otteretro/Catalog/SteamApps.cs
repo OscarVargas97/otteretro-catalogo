@@ -18,6 +18,33 @@ public static class SteamApps
     public record Job(long[] Ids);
     record External(string? Uid, long Game);
 
+    /// <summary>Lo enlazado, para la pantalla (#233).</summary>
+    public record SteamLink(long AppId, long VersionId, long GameId, string Game, string Platform, string? Run);
+
+    public static List<SteamLink> List(Database db)
+    {
+        using var c = db.Open();
+        return c.Query<(long AppId, long VersionId, long GameId, string Game, string Platform, string? Run)>("""
+            SELECT a.app_id, a.version_id, g.id, g.name_es, v.platform, a.run FROM steam_app a
+            JOIN version v ON v.id = a.version_id JOIN game g ON g.id = v.game_id ORDER BY a.app_id, g.name_es
+            """).Select(r => new SteamLink(r.AppId, r.VersionId, r.GameId, r.Game, r.Platform, r.Run)).ToList();
+    }
+
+    /// <summary>El .exe de un juego dentro de una colección; vacío lo quita. False si no vale o no existe ese enlace.</summary>
+    public static bool SetRun(Database db, long appId, long versionId, string? run)
+    {
+        run = string.IsNullOrWhiteSpace(run) ? null : run.Trim();
+        if (run is not null && !Published.ValidRun(run)) return false;
+        using var c = db.Open();
+        return c.Execute("UPDATE steam_app SET run = @run WHERE app_id = @appId AND version_id = @versionId", new { appId, versionId, run }) > 0;
+    }
+
+    public static void Remove(Database db, long appId, long versionId)
+    {
+        using var c = db.Open();
+        c.Execute("DELETE FROM steam_app WHERE app_id = @appId AND version_id = @versionId", new { appId, versionId });
+    }
+
     public static long Enqueue(Database db, long[] ids) =>
         TaskQueue.Enqueue(db, Kind, JsonSerializer.Serialize(new Job(ids), JsonSerializerOptions.Web));
 

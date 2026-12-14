@@ -1,4 +1,15 @@
 {
+  "steamApps": {
+    "title": "Steam games",
+    "help": "Which catalog games are behind each Steam ID. In a collection, each game needs its own executable.",
+    "ids": "Steam IDs",
+    "find": "Search IGDB",
+    "queued": "Search queued; see Tasks.",
+    "empty": "Nothing linked yet.",
+    "run": "Executable of {game}",
+    "save": "Save",
+    "remove": "Remove"
+  },
   "languageName": "English",
   "tabs": {
     "more": "More"
@@ -897,6 +908,7 @@
       "emptyRoute": "The route needs at least one step.",
       "sameGame": "Choose another game to merge."
     },
+    "steam": { "badRun": "The executable must be a .exe inside the game folder." },
     "publish": {
       "noKey": "The GitHub key is missing: paste it in Settings › Accounts and keys.",
       "badToken": "GitHub didn't accept the key: check the token is still valid.",
