@@ -337,7 +337,7 @@ public static partial class Published
                                 new { RouteId = r.Id, step.Position, step.GameId, step.RecommendedVersionId, step.Reason }, t);
                     }
                 foreach (var a in all.SteamApps) c.Execute("INSERT INTO catalog.steam_app (app_id, version_id) VALUES (@AppId, @VersionId)", a, t);
-                foreach (var r in all.Replaced) c.Execute("INSERT INTO catalog.replaced (kind, old_id, new_id) VALUES (@Kind, @OldId, @NewId)", r, t);
+                foreach (var r in all.Replaced.Where(r => r.Kind != "saga")) c.Execute("INSERT INTO catalog.replaced (kind, old_id, new_id) VALUES (@Kind, @OldId, @NewId)", r, t);
                 foreach (var r in ReadRecipes(folder))
                 {
                     c.Execute("INSERT INTO catalog.recipe (id, kind, json) VALUES (@Id, @Kind, @Json)", r, t);
