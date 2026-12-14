@@ -1,0 +1,25 @@
+{
+  "id": "ageofcalamityrecomp",
+  "name": "AgeOfCalamityRecomp",
+  "kind": "port",
+  "folder": "Switch",
+  "game": "Hyrule Warriors: La era del cataclismo",
+  "port": "https://github.com/eliasm4r/AgeOfCalamityRecomp",
+  "detect": "AgeOfCalamityRecomp.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "eliasm4r/AgeOfCalamityRecomp"
+  },
+  "asset": "^AgeOfCalamityRecomp-v[0-9.]+-alpha-Windows-x64\\.zip$",
+  "assetLinux": "^AgeOfCalamityRecomp-v[0-9.]+-alpha-Linux-x64\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "nsp",
+      "xci",
+      "nsz",
+      "xcz"
+    ]
+  }
+}

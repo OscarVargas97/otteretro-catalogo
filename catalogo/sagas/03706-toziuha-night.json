@@ -24,6 +24,12 @@
       "fields": [
         {
           "field": "best_version",
+          "value": "119115",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "best_version",
           "value": "54168",
           "source": "script",
           "manual": false
@@ -67,7 +73,28 @@
           "year": 2024,
           "igdbId": 177207,
           "steamAppId": 2112750,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Juego base; no pude confirmar que incluya a Atreu."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Admite mando y teclado; no hallé diferencias claras de calidad de vida."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original del autor."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Recibe parches; no hay mediciones comparativas publicadas que haya encontrado."
+            }
+          ]
         },
         {
           "id": 54169,
@@ -75,9 +102,59 @@
           "kind": "original",
           "year": 2025,
           "igdbId": 177207,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Juego base con actualizaciones; no pude confirmar que incluya a Atreu."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Permite jugar en portátil, con controles equivalentes."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Adaptación posterior del mismo juego."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Tuvo parches por cierres; se estima algo por debajo por ser el hardware más modesto."
+            }
+          ],
           "codes": [
             "010029001C71A000"
+          ]
+        },
+        {
+          "id": 119115,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 177207,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Definitive Edition con el DLC de Atreu según PlayStation Store."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Controles de mando estándar, sin mejoras específicas confirmadas."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Mantiene el juego original y le suma contenido."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Se espera un buen rendimiento, pero no hay análisis técnico que lo confirme."
+            }
           ]
         }
       ],

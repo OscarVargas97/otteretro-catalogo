@@ -68,7 +68,7 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/7ac7994a511970cc95099974ebdb4fb3.png"
+        "cover": "https://cdn2.steamgriddb.com/grid/f570a92b46fc9f7d32f5ab490a367042.png"
       }
     },
     {
@@ -125,7 +125,7 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/c9b396bdcaaaa2a9193f2acd132ceaa0.png",
+        "cover": "https://cdn2.steamgriddb.com/grid/d636b20e31a47ebd9718533c36741624.png",
         "logo": "https://cdn2.steamgriddb.com/logo/84bd597bc91e0160592a066a015b5242.png"
       }
     },
@@ -268,6 +268,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "119592",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Muppet RaceMania",
           "source": "igdb",
@@ -305,7 +311,28 @@
           "kind": "original",
           "year": 2000,
           "igdbId": 3259,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Es el juego completo original, con multijugador en la misma pantalla."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Buen control con mando, pero requiere consola antigua y tarjeta de memoria física."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es la obra tal como se publicó en 2000."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Resolución original y carga desde disco, con salida de video analógica."
+            }
+          ],
           "codes": [
             "SCES-02008",
             "SCES-02483",
@@ -313,6 +340,64 @@
             "SCES-02485",
             "SCES-02486",
             "SLUS-01237"
+          ]
+        },
+        {
+          "id": 119592,
+          "platform": "ps3",
+          "kind": "original",
+          "year": 2011,
+          "igdbId": 3259,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No se conocen contenidos añadidos ni quitados respecto a PS1."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Mandos inalámbricos y tarjetas de memoria virtuales facilitan jugar y guardar."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Conserva el juego original, con pequeñas diferencias de imagen por la emulación."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "La emulación permite escalado y suavizado por HDMI, sin mejorar los cuadros por segundo del juego."
+            }
+          ]
+        },
+        {
+          "id": 119593,
+          "platform": "psp",
+          "kind": "original",
+          "year": 2011,
+          "igdbId": 3259,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "4",
+              "text": "Tiene el mismo juego, pero el multijugador es menos práctico en una portátil."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Permite suspender la partida y jugar en cualquier lugar, pero tiene menos botones que un mando de PS1."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "La pantalla panorámica pequeña y los controles adaptados cambian la experiencia prevista."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Carga digital y buena imagen en pantalla pequeña, con posible reescalado imperfecto."
+            }
           ]
         }
       ],

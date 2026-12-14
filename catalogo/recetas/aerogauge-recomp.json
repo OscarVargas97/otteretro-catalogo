@@ -12,5 +12,16 @@
     "repo": "alondero/aerogauge-recomp"
   },
   "asset": "^aerogauge-recomp-windows-x64\\.zip$",
-  "assetLinux": "^aerogauge-recomp-linux-x64\\.zip$"
+  "assetLinux": "^aerogauge-recomp-linux-x64\\.zip$",
+  "gameFile": {
+    "deliver": "arg",
+    "args": [
+      "{rom}"
+    ],
+    "formats": [
+      "z64",
+      "n64",
+      "v64"
+    ]
+  }
 }

@@ -12,5 +12,15 @@
     "repo": "DahSidiAbdallah/ConkerBFDReloaded"
   },
   "asset": "^ConkerBFDReloaded-v[0-9.]+-Windows\\.zip$",
-  "assetLinux": "^ConkerBFDReloaded-v[0-9.]+-Linux\\.tar\\.gz$"
+  "assetLinux": "^ConkerBFDReloaded-v[0-9.]+-Linux\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "arg",
+    "args": [
+      "--rom",
+      "{rom}"
+    ],
+    "formats": [
+      "z64"
+    ]
+  }
 }

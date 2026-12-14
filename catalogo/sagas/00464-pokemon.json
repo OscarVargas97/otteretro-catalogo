@@ -23,6 +23,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "2139",
+          "source": "script",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Pocket Monsters Stadium",
           "source": "igdb",
@@ -61,6 +67,23 @@
           "year": 1998,
           "igdbId": 47734,
           "criteria": []
+        },
+        {
+          "id": 2282,
+          "platform": "n64",
+          "kind": "original",
+          "year": 1999,
+          "igdbId": 2289,
+          "criteria": [],
+          "codes": [
+            "CPSJ",
+            "NPOD",
+            "NPOE",
+            "NPOF",
+            "NPOI",
+            "NPOP",
+            "NPOS"
+          ]
         }
       ],
       "images": {
@@ -77,6 +100,20 @@
           "fullyPlayable": false,
           "abandoned": false,
           "link": "https://github.com/mstan/PocketMonstersStadiumRecomp",
+          "source": "recompendium",
+          "added": "2026-11-05",
+          "emulator": "ares / simple64"
+        },
+        {
+          "id": 990,
+          "platform": "n64",
+          "project": "PokemonStadiumRecomp",
+          "kind": "recomp",
+          "toolchain": "N64Recomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": true,
+          "link": "https://github.com/mstan/PokemonStadiumRecomp",
           "source": "recompendium",
           "added": "2026-11-05",
           "emulator": "ares / simple64"
@@ -323,87 +360,6 @@
       ]
     },
     {
-      "id": 1218,
-      "nameEs": "Pokémon Stadium",
-      "originalName": "Pokémon Stadium",
-      "year": 1999,
-      "igdbId": 2289,
-      "popularity": 296,
-      "iconic": true,
-      "fields": [
-        {
-          "field": "name_es",
-          "value": "Pokémon Stadium",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "original_name",
-          "value": "Pokémon Stadium",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary",
-          "value": "In the game's Stadium Mode, one player competes in 80 different battles, divided into four tournaments. Beat the Stadium Mode and you're in for a bonus battle against the ultimate Pokémon warrior, Mewtwo, as well as a secret mode that gives you 80 brand-new, and devilishly tough battles. There is virtually no way you can beat the secret mode without having trained your own, elite Pokémon. One to four players compete against each other or the computer in a no-holds-barred battle with customizable rules. You can select rental Pokémon for these battles -- but that makes them much too predictable since their selection of techniques isn't determined by the trainer. You can also select quick and easy versus and random battles.",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary_es",
-          "value": "En el Modo Estadio del juego, un jugador compite en 80 batallas distintas, divididas en cuatro torneos. Si superas el Modo Estadio, te espera una batalla extra contra el guerrero Pokémon definitivo, Mewtwo, además de un modo secreto que te ofrece 80 batallas nuevas y endiabladamente difíciles. Prácticamente es imposible superar el modo secreto sin haber entrenado a tus propios Pokémon de élite. De uno a cuatro jugadores compiten entre sí o contra la computadora en una batalla sin límites con reglas personalizables. Para estas batallas puedes seleccionar Pokémon de alquiler, pero eso los hace demasiado predecibles, ya que su selección de movimientos no la determina el entrenador. También puedes elegir batallas versus y aleatorias rápidas y sencillas.",
-          "source": "claude",
-          "manual": false
-        },
-        {
-          "field": "year",
-          "value": "1999",
-          "source": "igdb",
-          "manual": false
-        }
-      ],
-      "versions": [
-        {
-          "id": 2282,
-          "platform": "n64",
-          "kind": "original",
-          "year": 1999,
-          "igdbId": 2289,
-          "criteria": [],
-          "codes": [
-            "CPSJ",
-            "NPOD",
-            "NPOE",
-            "NPOF",
-            "NPOI",
-            "NPOP",
-            "NPOS"
-          ]
-        }
-      ],
-      "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/d5d6f4f33df6216588dad86b825be352.png",
-        "hero": "https://cdn2.steamgriddb.com/hero/84b069ebd287d467cb7fd26e53c6a0c9.png",
-        "logo": "https://cdn2.steamgriddb.com/logo/4cc5400e63624c44fadeda99f57588a6.png"
-      },
-      "ports": [
-        {
-          "id": 990,
-          "platform": "n64",
-          "project": "PokemonStadiumRecomp",
-          "kind": "recomp",
-          "toolchain": "N64Recomp",
-          "status": "playable",
-          "fullyPlayable": false,
-          "abandoned": true,
-          "link": "https://github.com/mstan/PokemonStadiumRecomp",
-          "source": "recompendium",
-          "added": "2026-11-05",
-          "emulator": "ares / simple64"
-        }
-      ]
-    },
-    {
       "id": 1353,
       "nameEs": "Pokémon Puzzle League",
       "originalName": "Pokémon Puzzle League",
@@ -542,8 +498,8 @@
       "originalName": "Pokémon Stadium 2",
       "year": 2000,
       "igdbId": 2290,
-      "popularity": 182,
-      "iconic": true,
+      "popularity": 183,
+      "iconic": false,
       "fields": [
         {
           "field": "name_es",
@@ -607,7 +563,7 @@
       "originalName": "Pokémon Sapphire Version",
       "year": 2002,
       "igdbId": 1515,
-      "popularity": 313,
+      "popularity": 315,
       "iconic": true,
       "fields": [
         {
@@ -658,22 +614,22 @@
             {
               "criterion": "content",
               "value": "3",
-              "text": "Contenido base."
+              "text": "Aventura original de Hoenn, sin el Episodio Delta."
             },
             {
               "criterion": "gameplay",
               "value": "3",
-              "text": "Sin mejoras modernas."
+              "text": "Sólida, pero depende de MO y tiene menos comodidades."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Original."
+              "text": "Es el original."
             },
             {
               "criterion": "technical",
-              "value": "3",
-              "text": "Hardware antiguo."
+              "value": "4",
+              "text": "2D estable; los eventos de reloj fallan si se agota la pila."
             }
           ],
           "codes": [
@@ -690,22 +646,51 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Episodio Delta y mega evoluciones."
+              "text": "Añade el Episodio Delta, megaevoluciones y exploración aérea."
             },
             {
               "criterion": "gameplay",
               "value": "5",
-              "text": "Mejores interfaz y guardado."
+              "text": "Repartir experiencia, DexNav y mejor navegación."
             },
             {
               "criterion": "original",
               "value": "3",
-              "text": "Cambios importantes."
+              "text": "Respeta la historia, pero cambia bastante el diseño."
             },
             {
               "criterion": "technical",
               "value": "4",
-              "text": "3D, algunas caídas."
+              "text": "3D completo, con caídas de cuadros en algunos combates."
+            }
+          ]
+        },
+        {
+          "id": 13591,
+          "platform": "gb",
+          "kind": "original",
+          "year": 2003,
+          "igdbId": 342998,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "1",
+              "text": "No conozco un Sapphire oficial de Game Boy; revisa este registro."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "1",
+              "text": "No es recomendable sin verificar qué es."
+            },
+            {
+              "criterion": "original",
+              "value": "1",
+              "text": "No consta que sea una versión del autor."
+            },
+            {
+              "criterion": "technical",
+              "value": "1",
+              "text": "Podría ser una copia no oficial o un error del catálogo."
             }
           ]
         }
@@ -722,7 +707,7 @@
       "originalName": "Pokémon Ruby Version",
       "year": 2002,
       "igdbId": 1557,
-      "popularity": 367,
+      "popularity": 370,
       "iconic": true,
       "fields": [
         {
@@ -981,7 +966,7 @@
       "year": 2005,
       "igdbId": 2319,
       "popularity": 113,
-      "iconic": true,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -1141,7 +1126,7 @@
       "originalName": "Pokémon Dash",
       "year": 2004,
       "igdbId": 18594,
-      "popularity": 29,
+      "popularity": 30,
       "iconic": false,
       "fields": [
         {
@@ -1261,7 +1246,7 @@
       "year": 2005,
       "igdbId": 2320,
       "popularity": 88,
-      "iconic": true,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -1498,7 +1483,7 @@
       "originalName": "Pokémon Pearl Version",
       "year": 2006,
       "igdbId": 1518,
-      "popularity": 226,
+      "popularity": 229,
       "iconic": true,
       "fields": [
         {
@@ -1613,7 +1598,7 @@
       "originalName": "Pokémon Diamond Version",
       "year": 2006,
       "igdbId": 1560,
-      "popularity": 338,
+      "popularity": 341,
       "iconic": true,
       "fields": [
         {
@@ -1754,7 +1739,7 @@
       "originalName": "Pokémon Mystery Dungeon: Explorers of Time",
       "year": 2007,
       "igdbId": 2321,
-      "popularity": 61,
+      "popularity": 63,
       "iconic": false,
       "fields": [
         {
@@ -2192,7 +2177,7 @@
       "originalName": "Pokémon Black Version",
       "year": 2010,
       "igdbId": 1521,
-      "popularity": 376,
+      "popularity": 378,
       "iconic": true,
       "fields": [
         {
@@ -2251,7 +2236,7 @@
       "originalName": "Pokémon White Version",
       "year": 2010,
       "igdbId": 1522,
-      "popularity": 285,
+      "popularity": 289,
       "iconic": true,
       "fields": [
         {
@@ -2370,7 +2355,7 @@
       "year": 2012,
       "igdbId": 2288,
       "popularity": 61,
-      "iconic": true,
+      "iconic": false,
       "fields": [
         {
           "field": "name_es",
@@ -2429,7 +2414,7 @@
       "originalName": "Pokémon Black Version 2",
       "year": 2012,
       "igdbId": 8284,
-      "popularity": 203,
+      "popularity": 205,
       "iconic": false,
       "fields": [
         {
@@ -2488,7 +2473,7 @@
       "originalName": "Pokémon White Version 2",
       "year": 2012,
       "igdbId": 8353,
-      "popularity": 182,
+      "popularity": 184,
       "iconic": false,
       "fields": [
         {
@@ -2548,7 +2533,7 @@
       "originalName": "Pokémon Red Version",
       "year": 1996,
       "igdbId": 1561,
-      "popularity": 608,
+      "popularity": 610,
       "iconic": true,
       "fields": [
         {
@@ -2892,12 +2877,12 @@
       "originalName": "Pokémon Blue Version",
       "year": 1996,
       "igdbId": 1511,
-      "popularity": 494,
+      "popularity": 496,
       "iconic": true,
       "fields": [
         {
           "field": "best_version",
-          "value": "3378",
+          "value": "3379",
           "source": "claude",
           "manual": false
         },
@@ -2943,22 +2928,22 @@
             {
               "criterion": "content",
               "value": "4",
-              "text": "Islas Sevii y más extras."
+              "text": "Añade las Islas Sete y más Pokémon, con eventos difíciles de obtener hoy."
             },
             {
               "criterion": "gameplay",
               "value": "4",
-              "text": "Mejor interfaz."
+              "text": "Controles y menús modernizados, con correr y ayudas."
             },
             {
               "criterion": "original",
-              "value": "4",
-              "text": "Remake fiel."
+              "value": "3",
+              "text": "Es un remake fiel en historia, pero cambia mecánicas."
             },
             {
               "criterion": "technical",
               "value": "4",
-              "text": "Más estable."
+              "text": "Color, mejor sonido y menos errores."
             }
           ]
         },
@@ -2971,23 +2956,23 @@
           "criteria": [
             {
               "criterion": "content",
-              "value": "3",
-              "text": "Posible relanzamiento en Switch, sin datos claros."
+              "value": "5",
+              "text": "Contenido de GBA con boletos de eventos accesibles y conexión con HOME."
             },
             {
               "criterion": "gameplay",
-              "value": "3",
-              "text": "Probables mejoras de guardado."
+              "value": "5",
+              "text": "Juego en televisor o portátil e intercambio local."
             },
             {
               "criterion": "original",
-              "value": "4",
-              "text": "Se asume fiel."
+              "value": "3",
+              "text": "Es el remake de GBA, casi sin cambios."
             },
             {
               "criterion": "technical",
-              "value": "3",
-              "text": "Sin datos."
+              "value": "5",
+              "text": "Imagen limpia en Switch y Switch 2."
             }
           ]
         },
@@ -3000,23 +2985,23 @@
           "criteria": [
             {
               "criterion": "content",
-              "value": "3",
-              "text": "Original con intercambio en 3DS."
+              "value": "2",
+              "text": "Juego original con intercambio inalámbrico."
             },
             {
               "criterion": "gameplay",
-              "value": "3",
-              "text": "Guardado rápido."
+              "value": "2",
+              "text": "Permite pausar con la consola, pero mantiene menús antiguos; la eShop de 3DS ya cerró."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Muy fiel."
+              "text": "Reproduce el original."
             },
             {
               "criterion": "technical",
               "value": "3",
-              "text": "Emulado, correcto."
+              "text": "Emulación estable en 3DS."
             }
           ]
         },
@@ -3029,23 +3014,81 @@
           "criteria": [
             {
               "criterion": "content",
-              "value": "3",
-              "text": "Solo 151 Pokémon."
+              "value": "2",
+              "text": "Contenido original de primera generación."
             },
             {
               "criterion": "gameplay",
-              "value": "2",
-              "text": "Sin mejoras modernas."
+              "value": "1",
+              "text": "Menús lentos, inventario limitado y un solo guardado."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Original."
+              "text": "Es el original."
             },
             {
               "criterion": "technical",
               "value": "2",
-              "text": "Hardware antiguo, errores."
+              "text": "Conserva los errores conocidos y el hardware de Game Boy."
+            }
+          ]
+        },
+        {
+          "id": 118873,
+          "platform": "3ds",
+          "kind": "original",
+          "year": 2016,
+          "igdbId": 424846,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "2",
+              "text": "Otro registro de la consola virtual, sin extras identificados."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "2",
+              "text": "Igual que la consola virtual de 3DS."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Reproduce el original."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Emulación estable."
+            }
+          ]
+        },
+        {
+          "id": 118874,
+          "platform": "gb",
+          "kind": "original",
+          "year": 1996,
+          "igdbId": 424846,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "2",
+              "text": "Segundo registro de 1996, posiblemente otra región o edición."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "1",
+              "text": "Tiene las mismas limitaciones de Game Boy."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es un lanzamiento original."
+            },
+            {
+              "criterion": "technical",
+              "value": "2",
+              "text": "Mismo nivel técnico de la época."
             }
           ]
         }
@@ -3373,7 +3416,7 @@
       "originalName": "Pokémon Gold Version",
       "year": 1999,
       "igdbId": 1558,
-      "popularity": 405,
+      "popularity": 406,
       "iconic": true,
       "fields": [
         {
@@ -3514,7 +3557,7 @@
       "originalName": "Pokémon Rumble Blast",
       "year": 2011,
       "igdbId": 4561,
-      "popularity": 22,
+      "popularity": 23,
       "iconic": false,
       "fields": [
         {
@@ -3633,8 +3676,8 @@
       "originalName": "Pokémon X",
       "year": 2013,
       "igdbId": 2286,
-      "popularity": 319,
-      "iconic": true,
+      "popularity": 322,
+      "iconic": false,
       "fields": [
         {
           "field": "name_es",
@@ -3692,8 +3735,8 @@
       "originalName": "Pokémon Y",
       "year": 2013,
       "igdbId": 2287,
-      "popularity": 336,
-      "iconic": true,
+      "popularity": 338,
+      "iconic": false,
       "fields": [
         {
           "field": "name_es",
@@ -3805,7 +3848,7 @@
       "originalName": "Pokémon Shuffle",
       "year": 2015,
       "igdbId": 8592,
-      "popularity": 62,
+      "popularity": 63,
       "iconic": false,
       "fields": [
         {
@@ -4036,7 +4079,7 @@
       "originalName": "Pokémon Moon",
       "year": 2016,
       "igdbId": 18099,
-      "popularity": 257,
+      "popularity": 258,
       "iconic": false,
       "fields": [
         {
@@ -4148,7 +4191,7 @@
       "originalName": "Pokémon Sun",
       "year": 2016,
       "igdbId": 18100,
-      "popularity": 264,
+      "popularity": 266,
       "iconic": false,
       "fields": [
         {
@@ -5277,7 +5320,7 @@
       "originalName": "Pokémon Sword",
       "year": 2019,
       "igdbId": 37382,
-      "popularity": 322,
+      "popularity": 323,
       "iconic": false,
       "fields": [
         {
@@ -5395,7 +5438,7 @@
       "originalName": "Pokémon Shield",
       "year": 2019,
       "igdbId": 115653,
-      "popularity": 238,
+      "popularity": 242,
       "iconic": false,
       "fields": [
         {
@@ -5625,7 +5668,7 @@
       "originalName": "Pokémon Unite",
       "year": 2021,
       "igdbId": 135381,
-      "popularity": 103,
+      "popularity": 107,
       "iconic": false,
       "fields": [
         {
@@ -5743,8 +5786,8 @@
       "originalName": "Pokémon Legends: Arceus",
       "year": 2022,
       "igdbId": 144054,
-      "popularity": 228,
-      "iconic": true,
+      "popularity": 230,
+      "iconic": false,
       "fields": [
         {
           "field": "name_es",
@@ -6006,6 +6049,20 @@
           "link": "https://github.com/TeamOrre/xd-decomp",
           "source": "recompendium",
           "added": "2026-11-06",
+          "emulator": "Dolphin",
+          "emulatorLevel": 2
+        },
+        {
+          "id": 1570,
+          "platform": "gc",
+          "project": "Pokemon-XD-PC-Port",
+          "kind": "decomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+          "source": "recompendium",
+          "added": "2026-12-14",
           "emulator": "Dolphin",
           "emulatorLevel": 2
         }
@@ -6272,7 +6329,7 @@
       "originalName": "Pokémon Rumble",
       "year": 2009,
       "igdbId": 4562,
-      "popularity": 25,
+      "popularity": 26,
       "iconic": false,
       "fields": [
         {
@@ -6506,8 +6563,8 @@
       "originalName": "Pokémon Violet",
       "year": 2022,
       "igdbId": 191930,
-      "popularity": 129,
-      "iconic": true,
+      "popularity": 135,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -6621,8 +6678,8 @@
       "originalName": "Pokémon Scarlet",
       "year": 2022,
       "igdbId": 191931,
-      "popularity": 106,
-      "iconic": true,
+      "popularity": 108,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -6736,7 +6793,7 @@
       "originalName": "Pokémon Legends: Z-A",
       "year": 2025,
       "igdbId": 288327,
-      "popularity": 76,
+      "popularity": 78,
       "iconic": false,
       "fields": [
         {
@@ -6883,7 +6940,7 @@
       "originalName": "Pokémon Champions",
       "year": 2026,
       "igdbId": 333568,
-      "popularity": 23,
+      "popularity": 25,
       "iconic": false,
       "fields": [
         {
@@ -7056,7 +7113,7 @@
       "originalName": "Pokémon Pokopia",
       "year": 2026,
       "igdbId": 366893,
-      "popularity": 30,
+      "popularity": 34,
       "iconic": false,
       "fields": [
         {
@@ -7131,7 +7188,8 @@
           "abandoned": false,
           "link": "https://github.com/xFractals/pokopia-native",
           "source": "recompendium",
-          "added": "2026-11-05"
+          "added": "2026-11-05",
+          "delisted": true
         },
         {
           "id": 984,
@@ -7158,7 +7216,8 @@
           "abandoned": false,
           "link": "https://github.com/featureJosh/Recompia",
           "source": "recompendium",
-          "added": "2026-11-10"
+          "added": "2026-11-10",
+          "delisted": true
         },
         {
           "id": 1512,
@@ -7172,12 +7231,37 @@
           "link": "https://github.com/drakolordx7/switch2-recomp",
           "source": "recompendium",
           "added": "2026-11-10"
+        },
+        {
+          "id": 1569,
+          "platform": "switch2",
+          "project": "pokopia-native",
+          "kind": "native-layer",
+          "status": "experimental",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/azmasm/pokopia-native",
+          "source": "recompendium",
+          "added": "2026-12-14"
+        },
+        {
+          "id": 1636,
+          "platform": "switch2",
+          "project": "Recompia",
+          "kind": "recomp",
+          "toolchain": "nxrecomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/Dittobyte/Recompia",
+          "source": "recompendium",
+          "added": "2026-12-14"
         }
       ]
     },
     {
       "id": 50230,
-      "nameEs": "Pokémon Waves",
+      "nameEs": "Pokémon Oleaje",
       "originalName": "Pokémon Waves",
       "year": 2027,
       "igdbId": 393104,
@@ -7186,7 +7270,7 @@
       "fields": [
         {
           "field": "name_es",
-          "value": "Pokémon Waves",
+          "value": "Pokémon Oleaje",
           "source": "igdb",
           "manual": false
         },
@@ -7234,7 +7318,7 @@
     },
     {
       "id": 50231,
-      "nameEs": "Pokémon Winds",
+      "nameEs": "Pokémon Viento",
       "originalName": "Pokémon Winds",
       "year": 2027,
       "igdbId": 393105,
@@ -7243,7 +7327,7 @@
       "fields": [
         {
           "field": "name_es",
-          "value": "Pokémon Winds",
+          "value": "Pokémon Viento",
           "source": "igdb",
           "manual": false
         },
@@ -7327,11 +7411,6 @@
         {
           "position": 6,
           "gameId": 1207,
-          "reason": "1999"
-        },
-        {
-          "position": 7,
-          "gameId": 1218,
           "reason": "1999"
         },
         {
@@ -7717,138 +7796,153 @@
       ]
     },
     {
-      "id": 3531,
+      "id": 4123,
       "kind": "story",
-      "rationale": "Salvo la unión entre Rojo/Azul y Oro/Plata, las regiones tienen historias independientes, así que uso el orden de lanzamiento de los juegos principales (una versión por pareja). Excluyo spin-offs.",
-      "sources": "[]",
+      "rationale": "Cronología aproximada de los juegos principales, sin versión oficial completa; se omiten spin-offs. La posición de Espada y de Escarlata es incierta.",
+      "sources": "[{\"title\":\"Den of Geek: Pok\\u00E9mon Timeline\",\"url\":\"https://www.denofgeek.com/games/pokemon-timeline-chronological-order-lore-explained/\"},{\"title\":\"Nintendo Wire: Pok\\u00E9mon Legends: Z-A timeline placement\",\"url\":\"https://nintendowire.com/news/2025/10/14/pokemon-legends-z-as-timeline-placement-has-been-confirmed/\"},{\"title\":\"Bulbapedia: Pok\\u00E9mon Legends: Z-A\",\"url\":\"https://bulbapedia.bulbagarden.net/wiki/Pok\\u00E9mon_Legends:_Z-A\"}]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 15380,
+          "reason": "Ambientado en el pasado remoto de Sinnoh."
+        },
+        {
+          "position": 2,
+          "gameId": 4068,
+          "recommendedVersionId": 3380,
+          "reason": "Kanto, inicio de la era moderna; el remake de GBA."
+        },
+        {
+          "position": 3,
+          "gameId": 1625,
+          "recommendedVersionId": 3743,
+          "reason": "Hoenn, simultáneo a Kanto; remake de 3DS."
+        },
+        {
+          "position": 4,
+          "gameId": 4081,
+          "recommendedVersionId": 6633,
+          "reason": "Johto, unos tres años después; remake HeartGold."
+        },
+        {
+          "position": 5,
+          "gameId": 3126,
+          "recommendedVersionId": 6103,
+          "reason": "Sinnoh, simultáneo a Johto; original de DS."
+        },
+        {
+          "position": 6,
+          "gameId": 3453,
+          "recommendedVersionId": 6773,
+          "reason": "Teselia, algo más tarde."
+        },
+        {
+          "position": 7,
+          "gameId": 3507,
+          "recommendedVersionId": 6910,
+          "reason": "Secuela directa, dos años después de Negro."
+        },
+        {
+          "position": 8,
+          "gameId": 4269,
+          "recommendedVersionId": 8458,
+          "reason": "Kalos, en la época de Negro 2."
+        },
+        {
+          "position": 9,
+          "gameId": 4399,
+          "reason": "Alola, después de X."
+        },
+        {
+          "position": 10,
+          "gameId": 29558,
+          "reason": "Cinco años después de X e Y."
+        },
+        {
+          "position": 11,
+          "gameId": 10184,
+          "recommendedVersionId": 23074,
+          "reason": "Galar; su lugar exacto no está definido."
+        },
+        {
+          "position": 12,
+          "gameId": 22253,
+          "reason": "Paldea; se coloca al final por convención."
+        }
+      ]
+    },
+    {
+      "id": 4124,
+      "kind": "community",
+      "rationale": "Empezar por Rojo Fuego, el inicio más recomendado, seguir por los remakes y juegos de DS mejor valorados y terminar en los modernos. Se omiten spin-offs; el orden tras el primer juego es una propuesta.",
+      "sources": "[{\"title\":\"TheGamer: Best Pok\\u00E9mon Games For Series Newcomers\",\"url\":\"https://www.thegamer.com/pokemon-games-beginners/\"},{\"title\":\"CBR: Which Pok\\u00E9mon game is the best to start with?\",\"url\":\"https://www.cbr.com/pokemon-best-game-to-start/\"},{\"title\":\"Pok\\u00E9mon DS Games You Should Play First (2026)\",\"url\":\"https://pokedsarchive.blogspot.com/2026/03/pokemon-ds-games-you-should-play-first.html\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 4068,
           "recommendedVersionId": 3380,
-          "reason": "Inicio de la serie; FireRed es el remake con mejor jugabilidad."
+          "reason": "Rojo Fuego equilibra la mecánica clásica con mejoras."
         },
         {
           "position": 2,
           "gameId": 4081,
           "recommendedVersionId": 6633,
-          "reason": "Continuación directa de Kanto; HeartGold es el remake recomendado."
+          "reason": "HeartGold, muy recomendado por su cantidad de contenido."
         },
         {
           "position": 3,
           "gameId": 1625,
           "recommendedVersionId": 3743,
-          "reason": "Hoenn; el remake de 3DS es más accesible."
+          "reason": "Hoenn con las comodidades del remake."
         },
         {
           "position": 4,
           "gameId": 3126,
-          "recommendedVersionId": 7034,
-          "reason": "Sinnoh; versión de Switch por disponibilidad."
+          "recommendedVersionId": 6103,
+          "reason": "Sinnoh; el original se valora como buen punto de entrada."
         },
         {
           "position": 5,
           "gameId": 3453,
           "recommendedVersionId": 6773,
-          "reason": "Teselia."
+          "reason": "Historia propia de Teselia."
         },
         {
           "position": 6,
           "gameId": 3507,
           "recommendedVersionId": 6910,
-          "reason": "Secuela directa de Negro/Blanco."
+          "reason": "Continúa Negro, así que va justo después."
         },
         {
           "position": 7,
           "gameId": 4269,
           "recommendedVersionId": 8458,
-          "reason": "Kalos."
+          "reason": "Paso a 3D."
         },
         {
           "position": 8,
-          "gameId": 4399,
-          "recommendedVersionId": 8797,
-          "reason": "Alola."
+          "gameId": 10184,
+          "recommendedVersionId": 23074,
+          "reason": "Entrada moderna y sencilla."
         },
         {
           "position": 9,
-          "gameId": 10184,
-          "recommendedVersionId": 23074,
-          "reason": "Galar."
+          "gameId": 15380,
+          "reason": "Se aprecia más al conocer Sinnoh."
         },
         {
           "position": 10,
-          "gameId": 15380,
-          "reason": "Precuela ambientada en Hisui."
+          "gameId": 22253,
+          "recommendedVersionId": 55300,
+          "reason": "Mundo abierto; se prefiere la versión de Switch 2."
         },
         {
           "position": 11,
-          "gameId": 22253,
-          "recommendedVersionId": 55301,
-          "reason": "Paldea."
-        },
-        {
-          "position": 12,
           "gameId": 29558,
           "recommendedVersionId": 73686,
-          "reason": "Lumiose, entrega más reciente."
-        }
-      ]
-    },
-    {
-      "id": 3532,
-      "kind": "community",
-      "rationale": "La comunidad suele recomendar los remakes de 3DS/DS y los títulos más pulidos, ya que no hay un orden obligatorio. Omito spin-offs y juegos de una pareja.",
-      "sources": "[]",
-      "approved": true,
-      "steps": [
-        {
-          "position": 1,
-          "gameId": 4081,
-          "recommendedVersionId": 6633,
-          "reason": "HeartGold/SoulSilver es la ruta más recomendada para empezar."
-        },
-        {
-          "position": 2,
-          "gameId": 3507,
-          "recommendedVersionId": 6910,
-          "reason": "Negro 2/Blanco 2 es muy valorado por su historia y contenido."
-        },
-        {
-          "position": 3,
-          "gameId": 1625,
-          "recommendedVersionId": 3743,
-          "reason": "Rubí Omega/Zafiro Alfa es un remake accesible."
-        },
-        {
-          "position": 4,
-          "gameId": 4269,
-          "recommendedVersionId": 8458,
-          "reason": "Versión 3DS, fácil para nuevos jugadores."
-        },
-        {
-          "position": 5,
-          "gameId": 15380,
-          "reason": "Formato más abierto que da frescura a la serie."
-        },
-        {
-          "position": 6,
-          "gameId": 10184,
-          "recommendedVersionId": 23074,
-          "reason": "Fácil de aprender y con buen contenido posterior."
-        },
-        {
-          "position": 7,
-          "gameId": 22253,
-          "recommendedVersionId": 55300,
-          "reason": "Mundo abierto; la versión Switch 2 mejora el rendimiento."
-        },
-        {
-          "position": 8,
-          "gameId": 29558,
-          "recommendedVersionId": 73686,
-          "reason": "Entrega más reciente, en Switch 2."
+          "reason": "Conviene jugarlo después de X; versión de Switch 2."
         }
       ]
     }

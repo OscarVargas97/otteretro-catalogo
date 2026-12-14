@@ -3,7 +3,7 @@
   "name": "Prison Architect",
   "igdbKind": "collection",
   "igdbId": 6230,
-  "iconic": false,
+  "iconic": true,
   "fields": [
     {
       "field": "name",
@@ -20,7 +20,7 @@
       "year": 2015,
       "igdbId": 1338,
       "popularity": 210,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "best_version",
@@ -328,7 +328,101 @@
         "hero": "https://cdn2.steamgriddb.com/hero/5f15805708a114ef82febede1e7419ac.jpg",
         "logo": "https://cdn2.steamgriddb.com/logo/2a3fe3f53ab7bdf0d6c519f6b34c9898.png"
       }
+    },
+    {
+      "id": 50750,
+      "nameEs": "Prison Architect 2",
+      "originalName": "Prison Architect 2",
+      "year": 2027,
+      "igdbId": 282913,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "120021",
+          "source": "script",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Prison Architect 2",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Prison Architect 2",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Welcome Architects! Design and develop your own personalized penitentiary in Prison Architect 2. The classic prison-builder has broken out into 3D, and it's up to you to contain it!",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "¡Bienvenidos, arquitectos! Diseña y desarrolla tu propio penal personalizado en Prison Architect 2. El clásico constructor de prisiones se ha fugado al mundo 3D, ¡y te toca a ti contenerlo!",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2027",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 120020,
+          "platform": "xseries",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 282913,
+          "criteria": []
+        },
+        {
+          "id": 120021,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 282913,
+          "steamAppId": 1257610,
+          "criteria": []
+        },
+        {
+          "id": 120022,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 282913,
+          "criteria": []
+        }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4101,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 8750,
+          "reason": "2015"
+        },
+        {
+          "position": 2,
+          "gameId": 50750,
+          "reason": "2027"
+        }
+      ]
+    }
+  ]
 }

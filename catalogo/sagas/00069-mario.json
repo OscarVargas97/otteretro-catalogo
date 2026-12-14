@@ -733,7 +733,7 @@
       "originalName": "Mario Golf",
       "year": 1999,
       "igdbId": 3401,
-      "popularity": 64,
+      "popularity": 65,
       "iconic": true,
       "fields": [
         {
@@ -1104,7 +1104,7 @@
       "originalName": "Mario Tennis",
       "year": 2000,
       "igdbId": 3406,
-      "popularity": 134,
+      "popularity": 135,
       "iconic": true,
       "fields": [
         {
@@ -1307,7 +1307,7 @@
       "originalName": "Paper Mario",
       "year": 2000,
       "igdbId": 3340,
-      "popularity": 281,
+      "popularity": 282,
       "iconic": true,
       "fields": [
         {
@@ -1910,7 +1910,7 @@
       "originalName": "Mario & Luigi: Superstar Saga",
       "year": 2003,
       "igdbId": 3351,
-      "popularity": 201,
+      "popularity": 204,
       "iconic": true,
       "fields": [
         {
@@ -2570,7 +2570,7 @@
       "originalName": "Mario & Luigi: Partners in Time",
       "year": 2005,
       "igdbId": 3364,
-      "popularity": 133,
+      "popularity": 135,
       "iconic": false,
       "fields": [
         {
@@ -2804,7 +2804,7 @@
       "originalName": "Mario & Luigi: Bowser's Inside Story",
       "year": 2009,
       "igdbId": 3363,
-      "popularity": 154,
+      "popularity": 156,
       "iconic": true,
       "fields": [
         {
@@ -3042,7 +3042,7 @@
       "originalName": "NES Open Tournament Golf",
       "year": 1991,
       "igdbId": 3400,
-      "popularity": 20,
+      "popularity": 21,
       "iconic": false,
       "fields": [
         {
@@ -3212,7 +3212,7 @@
       "originalName": "Paper Mario: Sticker Star",
       "year": 2012,
       "igdbId": 3350,
-      "popularity": 70,
+      "popularity": 71,
       "iconic": false,
       "fields": [
         {
@@ -3273,7 +3273,7 @@
       "originalName": "Mario & Luigi: Dream Team",
       "year": 2013,
       "igdbId": 3365,
-      "popularity": 89,
+      "popularity": 90,
       "iconic": false,
       "fields": [
         {
@@ -3850,7 +3850,7 @@
       "originalName": "Super Mario Maker",
       "year": 2015,
       "igdbId": 7339,
-      "popularity": 215,
+      "popularity": 217,
       "iconic": true,
       "fields": [
         {
@@ -4024,7 +4024,7 @@
       "originalName": "Mario's Picross",
       "year": 1995,
       "igdbId": 71976,
-      "popularity": 24,
+      "popularity": 23,
       "iconic": false,
       "fields": [
         {
@@ -5030,7 +5030,7 @@
       "originalName": "Super Paper Mario",
       "year": 2007,
       "igdbId": 2191,
-      "popularity": 197,
+      "popularity": 200,
       "iconic": true,
       "fields": [
         {
@@ -5297,7 +5297,7 @@
       "originalName": "New Super Mario Bros. Wii",
       "year": 2009,
       "igdbId": 2178,
-      "popularity": 352,
+      "popularity": 356,
       "iconic": true,
       "fields": [
         {
@@ -5423,7 +5423,8 @@
           "source": "recompendium",
           "added": "2026-11-05",
           "emulator": "Dolphin",
-          "emulatorLevel": 3
+          "emulatorLevel": 3,
+          "delisted": true
         },
         {
           "id": 1409,
@@ -5438,6 +5439,21 @@
           "added": "2026-11-06",
           "emulator": "Dolphin",
           "emulatorLevel": 3
+        },
+        {
+          "id": 1635,
+          "platform": "wii",
+          "project": "NSMB-Wii-Recompilation",
+          "kind": "recomp",
+          "toolchain": "Wiicompiled",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Dolphin",
+          "emulatorLevel": 3
         }
       ]
     },
@@ -5447,7 +5463,7 @@
       "originalName": "Mario Sports Mix",
       "year": 2010,
       "igdbId": 3989,
-      "popularity": 31,
+      "popularity": 32,
       "iconic": false,
       "fields": [
         {
@@ -5564,12 +5580,12 @@
       "originalName": "New Super Mario Bros. U",
       "year": 2012,
       "igdbId": 2171,
-      "popularity": 196,
+      "popularity": 197,
       "iconic": false,
       "fields": [
         {
           "field": "best_version",
-          "value": "29581",
+          "value": "29580",
           "source": "claude",
           "manual": false
         },
@@ -5614,23 +5630,23 @@
           "criteria": [
             {
               "criterion": "content",
-              "value": "3",
-              "text": "Juego base."
+              "value": "2",
+              "text": "Juego base, sin New Super Luigi U ni las novedades de Deluxe."
             },
             {
               "criterion": "gameplay",
               "value": "3",
-              "text": "Controles correctos en GamePad."
+              "text": "Buenos controles y modo con el GamePad."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Original."
+              "text": "Es el lanzamiento original."
             },
             {
               "criterion": "technical",
               "value": "3",
-              "text": "720p/1080p estable."
+              "text": "720p y 60 cuadros estables."
             }
           ]
         },
@@ -5638,28 +5654,28 @@
           "id": 28089,
           "platform": "wiiu",
           "kind": "original",
-          "year": 2015,
+          "year": 2013,
           "igdbId": 119120,
           "criteria": [
             {
               "criterion": "content",
               "value": "4",
-              "text": "Incluye New Super Luigi U."
+              "text": "Parece ser la edición con New Super Luigi U incluido."
             },
             {
               "criterion": "gameplay",
               "value": "3",
-              "text": "Igual que el original."
+              "text": "Se controla igual que el original."
             },
             {
               "criterion": "original",
               "value": "5",
-              "text": "Mismo juego con Luigi U."
+              "text": "Mantiene el diseño original y suma la expansión oficial."
             },
             {
               "criterion": "technical",
               "value": "3",
-              "text": "Igual a Wii U."
+              "text": "720p y 60 cuadros en Wii U."
             }
           ]
         },
@@ -5673,22 +5689,22 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Mismo contenido Deluxe."
+              "text": "Mismo contenido que Deluxe en Switch."
             },
             {
               "criterion": "gameplay",
               "value": "5",
-              "text": "Igual que en Switch."
+              "text": "Misma jugabilidad que Deluxe."
             },
             {
               "criterion": "original",
               "value": "4",
-              "text": "Igual que la Deluxe."
+              "text": "Tiene los mismos cambios que Deluxe."
             },
             {
               "criterion": "technical",
-              "value": "4",
-              "text": "Posible mejora menor en Switch 2."
+              "value": "5",
+              "text": "La actualización mejora la imagen en la pantalla de Switch 2 y en televisores de alta resolución."
             }
           ]
         },
@@ -5702,22 +5718,22 @@
             {
               "criterion": "content",
               "value": "5",
-              "text": "Deluxe con Toadette y Super Guía."
+              "text": "Deluxe incluye Luigi U, Toadette y Nabbit jugable."
             },
             {
               "criterion": "gameplay",
               "value": "5",
-              "text": "Portátil y mandos modernos."
+              "text": "Añade ayudas para principiantes y juego portátil."
             },
             {
               "criterion": "original",
               "value": "4",
-              "text": "Añade personajes nuevos."
+              "text": "Conserva los niveles, con cambios en personajes y ayudas."
             },
             {
               "criterion": "technical",
               "value": "4",
-              "text": "1080p en TV."
+              "text": "1080p en televisor y 60 cuadros."
             }
           ]
         }
@@ -5862,7 +5878,7 @@
       "originalName": "Super Mario 3D World",
       "year": 2013,
       "igdbId": 2180,
-      "popularity": 451,
+      "popularity": 454,
       "iconic": true,
       "fields": [
         {
@@ -6422,7 +6438,7 @@
       "originalName": "Mario + Rabbids Kingdom Battle",
       "year": 2017,
       "igdbId": 28414,
-      "popularity": 208,
+      "popularity": 209,
       "iconic": false,
       "fields": [
         {
@@ -6481,7 +6497,7 @@
       "originalName": "Super Mario Odyssey",
       "year": 2017,
       "igdbId": 26758,
-      "popularity": 1908,
+      "popularity": 1926,
       "iconic": true,
       "fields": [
         {
@@ -6674,6 +6690,32 @@
           "added": "2026-11-11",
           "emulator": "Ryubing",
           "emulatorLevel": 2
+        },
+        {
+          "id": 1660,
+          "platform": "switch",
+          "project": "OdysseyRecomp",
+          "kind": "recomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/rwwo8/OdysseyRecomp",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Ryubing"
+        },
+        {
+          "id": 1661,
+          "platform": "switch",
+          "project": "super-odyssey-pc-recomp",
+          "kind": "recomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Ryubing"
         }
       ]
     },
@@ -6796,7 +6838,7 @@
       "originalName": "Mario Tennis Aces",
       "year": 2018,
       "igdbId": 81145,
-      "popularity": 100,
+      "popularity": 101,
       "iconic": false,
       "fields": [
         {
@@ -6855,7 +6897,7 @@
       "originalName": "Super Mario Party",
       "year": 2018,
       "igdbId": 103339,
-      "popularity": 173,
+      "popularity": 178,
       "iconic": false,
       "fields": [
         {
@@ -6914,7 +6956,7 @@
       "originalName": "Super Mario Maker 2",
       "year": 2019,
       "igdbId": 115276,
-      "popularity": 217,
+      "popularity": 219,
       "iconic": true,
       "fields": [
         {
@@ -6994,6 +7036,19 @@
           "added": "2026-11-05",
           "emulator": "Ryubing",
           "emulatorLevel": 2
+        },
+        {
+          "id": 1659,
+          "platform": "switch",
+          "project": "smm2-dx",
+          "kind": "recomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/sometimes-steve/smm2-dx",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Ryubing"
         }
       ]
     },
@@ -7119,7 +7174,7 @@
       "originalName": "Paper Mario: The Origami King",
       "year": 2020,
       "igdbId": 133923,
-      "popularity": 78,
+      "popularity": 80,
       "iconic": false,
       "fields": [
         {
@@ -7312,7 +7367,7 @@
       "originalName": "Bowser's Fury",
       "year": 2021,
       "igdbId": 142909,
-      "popularity": 57,
+      "popularity": 60,
       "iconic": false,
       "fields": [
         {
@@ -7422,7 +7477,7 @@
       "originalName": "Mario Golf: Super Rush",
       "year": 2021,
       "igdbId": 143609,
-      "popularity": 24,
+      "popularity": 25,
       "iconic": false,
       "fields": [
         {
@@ -7481,7 +7536,7 @@
       "originalName": "Mario Party Superstars",
       "year": 2021,
       "igdbId": 152354,
-      "popularity": 72,
+      "popularity": 73,
       "iconic": false,
       "fields": [
         {
@@ -7660,7 +7715,7 @@
       "originalName": "Paper Mario: The Thousand-Year Door",
       "year": 2004,
       "igdbId": 3349,
-      "popularity": 568,
+      "popularity": 570,
       "iconic": true,
       "fields": [
         {
@@ -8268,7 +8323,7 @@
       "originalName": "Mario & Sonic at the Olympic Games",
       "year": 2007,
       "igdbId": 2706,
-      "popularity": 72,
+      "popularity": 73,
       "iconic": false,
       "fields": [
         {
@@ -8682,7 +8737,7 @@
       "originalName": "Super Mario Bros. Wonder",
       "year": 2023,
       "igdbId": 254339,
-      "popularity": 229,
+      "popularity": 236,
       "iconic": true,
       "fields": [
         {
@@ -8789,7 +8844,22 @@
         "cover": "https://cdn2.steamgriddb.com/grid/66da3b21fe18692332284c64e08b8e02.png",
         "hero": "https://cdn2.steamgriddb.com/hero/e1d25dd75bd7a2083c12ec1e53f450ce.png",
         "logo": "https://cdn2.steamgriddb.com/logo/7db313269c3ba8748e65b5f23d2492c7.png"
-      }
+      },
+      "ports": [
+        {
+          "id": 1658,
+          "platform": "switch",
+          "project": "SuperWonders",
+          "kind": "recomp",
+          "status": "experimental",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/vfjoo888/SuperWonders",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Ryubing"
+        }
+      ]
     },
     {
       "id": 28094,
@@ -8856,7 +8926,7 @@
       "originalName": "Super Mario Party Jamboree",
       "year": 2024,
       "igdbId": 306148,
-      "popularity": 33,
+      "popularity": 35,
       "iconic": false,
       "fields": [
         {
@@ -8971,7 +9041,7 @@
       "originalName": "Mario & Luigi: Brothership",
       "year": 2024,
       "igdbId": 306137,
-      "popularity": 23,
+      "popularity": 24,
       "iconic": false,
       "fields": [
         {
@@ -9022,7 +9092,22 @@
         "cover": "https://cdn2.steamgriddb.com/grid/a8014da38326897c2bb39e5b958f6a30.png",
         "hero": "https://cdn2.steamgriddb.com/hero/dc4c7c69ed2bd1931bc0b6096b051515.png",
         "logo": "https://cdn2.steamgriddb.com/logo/8122c65286e68217dc8653fa99edec2a.png"
-      }
+      },
+      "ports": [
+        {
+          "id": 1622,
+          "platform": "switch",
+          "project": "Brothership-Recomp",
+          "kind": "recomp",
+          "status": "complete",
+          "fullyPlayable": true,
+          "abandoned": false,
+          "link": "https://github.com/Coaltergeist/Brothership-Recomp",
+          "source": "recompendium",
+          "added": "2026-12-14",
+          "emulator": "Ryubing"
+        }
+      ]
     },
     {
       "id": 36167,

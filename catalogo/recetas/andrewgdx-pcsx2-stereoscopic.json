@@ -1,0 +1,42 @@
+{
+  "id": "andrewgdx-pcsx2-stereoscopic",
+  "name": "PCSX2 (AndrewGDX)",
+  "kind": "emulator",
+  "folder": "PlayStation 2",
+  "detect": "pcsx2-qt.exe",
+  "version": {
+    "from": "date"
+  },
+  "consoles": [
+    "ps2"
+  ],
+  "license": "GPL-3.0-only",
+  "portable": [
+    {
+      "type": "file",
+      "path": "portable.txt",
+      "system": "windows"
+    }
+  ],
+  "saves": [
+    "memcards"
+  ],
+  "config": [
+    "gamesettings",
+    "inputprofiles"
+  ],
+  "perGame": {
+    "config": "gamesettings/{serial}_{crc}.ini",
+    "apply": "file",
+    "mods": [
+      "patches/{serial}_{crc}.pnach"
+    ]
+  },
+  "updates": {
+    "source": "github",
+    "repo": "AndrewGDX/pcsx2-stereoscopic"
+  },
+  "asset": "^PCSX2-stereoscopic-windows-Qt-x64-avx2\\.zip$",
+  "experimental": true,
+  "forkOf": "pcsx2"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ppkkkkk-melonra",
+  "name": "melonDS (ppkkkkk)",
+  "kind": "emulator",
+  "folder": "Nintendo DS",
+  "detect": "melonDS.exe",
+  "version": {
+    "from": "date"
+  },
+  "consoles": [
+    "ds"
+  ],
+  "license": "GPL-3.0-only",
+  "perGame": {
+    "apply": "swap",
+    "args": [
+      "{rom}"
+    ]
+  },
+  "updates": {
+    "source": "github",
+    "repo": "ppkkkkk/melonRA"
+  },
+  "asset": "^melonRA-[0-9.]+-windows-x86_64\\.zip$",
+  "experimental": true,
+  "forkOf": "melonds"
+}

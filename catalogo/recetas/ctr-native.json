@@ -12,5 +12,12 @@
     "repo": "CTR-tools/ctr-native"
   },
   "asset": "^ctr-native-beta-7_1-windows-x86\\.zip$",
-  "assetLinux": "^ctr-native-beta-[0-9.]+-linux-x86\\.tar\\.gz$"
+  "assetLinux": "^ctr-native-beta-[0-9.]+-linux-x86\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "copy",
+    "copyTo": "assets/ctr-u.bin",
+    "formats": [
+      "bin"
+    ]
+  }
 }

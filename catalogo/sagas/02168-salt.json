@@ -19,7 +19,7 @@
       "originalName": "Salt and Sanctuary",
       "year": 2016,
       "igdbId": 7709,
-      "popularity": 131,
+      "popularity": 132,
       "iconic": false,
       "fields": [
         {
@@ -309,11 +309,93 @@
         "hero": "https://cdn2.steamgriddb.com/hero/ca35d9a03ac12db4c2f7f5c0044e9692.png",
         "logo": "https://cdn2.steamgriddb.com/logo/9bf9f8c9ba4fcc8ce20d109ed08859dd.png"
       }
+    },
+    {
+      "id": 50825,
+      "nameEs": "Salt and Sacrilege",
+      "originalName": "Salt and Sacrilege",
+      "year": 2027,
+      "igdbId": 434065,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "120215",
+          "source": "script",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Salt and Sacrilege",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Salt and Sacrilege",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "The Salt and Sanctuary series returns with Salt and Sacrilege: a parry-heavy 2D Soulslike that draws visual inspiration from the studio's original titles. Experience tight, visceral combat, a wide variety of character builds, and a vast, interconnected world.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "La serie Salt and Sanctuary regresa con Salt and Sacrilege: un Soulslike 2D con un fuerte énfasis en las paradas (parries), que toma su inspiración visual de los títulos originales del estudio. Ofrece un combate intenso y visceral, una gran variedad de builds de personaje y un mundo vasto e interconectado.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2027",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 120213,
+          "platform": "xseries",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 434065,
+          "criteria": []
+        },
+        {
+          "id": 120214,
+          "platform": "switch2",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 434065,
+          "criteria": []
+        },
+        {
+          "id": 120215,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 434065,
+          "steamAppId": 2784900,
+          "criteria": []
+        },
+        {
+          "id": 120216,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 434065,
+          "criteria": []
+        }
+      ]
     }
   ],
   "routes": [
     {
-      "id": 2542,
+      "id": 4088,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -328,6 +410,11 @@
           "position": 2,
           "gameId": 16320,
           "reason": "2022"
+        },
+        {
+          "position": 3,
+          "gameId": 50825,
+          "reason": "2027"
         }
       ]
     }

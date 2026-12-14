@@ -69,7 +69,81 @@
       "images": {
         "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/ztqpgyhkrppk3aqcwsxf.jpg"
       }
+    },
+    {
+      "id": 50456,
+      "nameEs": "Kaite Oboeru Doragana",
+      "originalName": "Kaite Oboeru Doragana",
+      "year": 2008,
+      "igdbId": 66034,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Kaite Oboeru Doragana",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Kaite Oboeru Doragana",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "An educational Nintendo DS game from Sega based on the franchise of Doraemon - a popular character in Japan. It teaches katakana and hiragana.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Un juego educativo para Nintendo DS de Sega basado en la franquicia de Doraemon, un personaje muy popular en Japón. Enseña los silabarios katakana y hiragana.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2008",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 118947,
+          "platform": "ds",
+          "kind": "original",
+          "year": 2008,
+          "igdbId": 66034,
+          "criteria": [],
+          "codes": [
+            "YHHJ"
+          ]
+        }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "id": 4099,
+      "kind": "release",
+      "rationale": "Orden de lanzamiento, por año.",
+      "sources": "[]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 1975,
+          "reason": "2002"
+        },
+        {
+          "position": 2,
+          "gameId": 50456,
+          "reason": "2008"
+        }
+      ]
+    }
+  ]
 }

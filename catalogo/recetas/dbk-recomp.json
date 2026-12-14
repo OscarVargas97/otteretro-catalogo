@@ -1,0 +1,22 @@
+{
+  "id": "dbk-recomp",
+  "name": "dbk-recomp",
+  "kind": "port",
+  "folder": "Switch 2",
+  "game": "Donkey Kong Bananza",
+  "port": "https://github.com/teasergames/dbk-recomp",
+  "detect": "dbk-recomp.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "teasergames/dbk-recomp"
+  },
+  "asset": "^DKB-Setup-[0-9.]+\\+39037e9-windows\\.zip$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "nup",
+      "nx"
+    ]
+  }
+}

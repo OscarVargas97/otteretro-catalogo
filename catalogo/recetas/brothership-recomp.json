@@ -1,0 +1,22 @@
+{
+  "id": "brothership-recomp",
+  "name": "Brothership-Recomp",
+  "kind": "port",
+  "folder": "Switch",
+  "game": "Mario & Luigi: Brothership",
+  "port": "https://github.com/Coaltergeist/Brothership-Recomp",
+  "detect": "BrothershipRecomp.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "Coaltergeist/Brothership-Recomp"
+  },
+  "asset": "^BrothershipRecomp-Windows\\.zip$",
+  "assetLinux": "^BrothershipRecomp-Linux\\.zip$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "nsp"
+    ]
+  }
+}

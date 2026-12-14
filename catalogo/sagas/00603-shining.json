@@ -754,7 +754,7 @@
       "id": 33780,
       "nameEs": "Shining Tears",
       "originalName": "Shining Tears",
-      "year": 2005,
+      "year": 2004,
       "igdbId": 43663,
       "popularity": 0,
       "iconic": false,
@@ -785,7 +785,7 @@
         },
         {
           "field": "year",
-          "value": "2005",
+          "value": "2004",
           "source": "igdb",
           "manual": false
         }
@@ -795,7 +795,7 @@
           "id": 83645,
           "platform": "ps2",
           "kind": "original",
-          "year": 2005,
+          "year": 2004,
           "igdbId": 43663,
           "criteria": [],
           "codes": [
@@ -1057,7 +1057,7 @@
       "year": 2014,
       "igdbId": 44561,
       "popularity": 0,
-      "iconic": true,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -1153,7 +1153,7 @@
   ],
   "routes": [
     {
-      "id": 330,
+      "id": 4052,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -1181,12 +1181,12 @@
         },
         {
           "position": 5,
-          "gameId": 33374,
-          "reason": "2005"
+          "gameId": 33780,
+          "reason": "2004"
         },
         {
           "position": 6,
-          "gameId": 33780,
+          "gameId": 33374,
           "reason": "2005"
         },
         {
@@ -1232,108 +1232,119 @@
       ]
     },
     {
-      "id": 3787,
+      "id": 4167,
       "kind": "story",
-      "rationale": "Shining no tiene una historia continua; cada subserie es independiente. Se repite el orden de lanzamiento.",
-      "sources": "[]",
-      "approved": true,
-      "steps": [
-        {
-          "position": 1,
-          "gameId": 19884,
-          "reason": "Primer juego de la saga."
-        },
-        {
-          "position": 2,
-          "gameId": 4440,
-          "reason": "Spin-off de Shining Force."
-        },
-        {
-          "position": 3,
-          "gameId": 1552,
-          "reason": "Inicio de Shining Soul."
-        },
-        {
-          "position": 4,
-          "gameId": 1681,
-          "reason": "Secuela de Shining Soul."
-        },
-        {
-          "position": 5,
-          "gameId": 33374,
-          "reason": "Shining Force Neo."
-        },
-        {
-          "position": 6,
-          "gameId": 33780,
-          "reason": "Shining Tears."
-        },
-        {
-          "position": 7,
-          "gameId": 33077,
-          "reason": "Shining Force EXA."
-        },
-        {
-          "position": 8,
-          "gameId": 34247,
-          "reason": "Shining Wind."
-        },
-        {
-          "position": 9,
-          "gameId": 3822,
-          "reason": "Shining Force Feather."
-        },
-        {
-          "position": 10,
-          "gameId": 35834,
-          "reason": "Shining Hearts."
-        },
-        {
-          "position": 11,
-          "gameId": 35881,
-          "reason": "Shining Blade."
-        },
-        {
-          "position": 12,
-          "gameId": 35917,
-          "reason": "Shining Ark."
-        },
-        {
-          "position": 13,
-          "gameId": 12165,
-          "reason": "Blade Arcus from Shining."
-        },
-        {
-          "position": 14,
-          "gameId": 40476,
-          "recommendedVersionId": 25361,
-          "reason": "Shining Resonance Refrain, la edición completa."
-        }
-      ]
-    },
-    {
-      "id": 3788,
-      "kind": "community",
-      "rationale": "Se recomiendan los juegos más valorados de cada época. Se omiten los spin-offs menores y los de PSP.",
-      "sources": "[]",
+      "rationale": "La saga no tiene una historia continua: cada juego es independiente, con enlaces puntuales (Wind es secuela directa de Tears). Se repite el orden de lanzamiento.",
+      "sources": "[{\"title\":\"Shining (video game series) - Wikipedia\",\"url\":\"https://en.wikipedia.org/wiki/Shining_(video_game_series)\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 19884,
           "recommendedVersionId": 49460,
-          "reason": "Un dungeon crawler clásico de Mega Drive; PC es fácil de conseguir."
+          "reason": "Primer lanzamiento. La versión de PC es accesible."
         },
         {
           "position": 2,
-          "gameId": 33077,
-          "reason": "Shining Force EXA es un buen RPG de acción de PS2."
+          "gameId": 4440,
+          "recommendedVersionId": 9136,
+          "reason": "1992. Reedición de 3DS."
         },
         {
           "position": 3,
+          "gameId": 1552,
+          "recommendedVersionId": 3139,
+          "reason": "2002. Original de GBA."
+        },
+        {
+          "position": 4,
+          "gameId": 1681,
+          "recommendedVersionId": 3326,
+          "reason": "2003. Original de GBA."
+        },
+        {
+          "position": 5,
+          "gameId": 33780,
+          "reason": "2004. Va antes de Wind."
+        },
+        {
+          "position": 6,
+          "gameId": 33374,
+          "reason": "2005."
+        },
+        {
+          "position": 7,
+          "gameId": 33077,
+          "reason": "2007."
+        },
+        {
+          "position": 8,
+          "gameId": 34247,
+          "reason": "2007. Secuela directa de Tears."
+        },
+        {
+          "position": 9,
+          "gameId": 3822,
+          "reason": "2009."
+        },
+        {
+          "position": 10,
+          "gameId": 35834,
+          "reason": "2010."
+        },
+        {
+          "position": 11,
+          "gameId": 35881,
+          "reason": "2012."
+        },
+        {
+          "position": 12,
+          "gameId": 35917,
+          "reason": "2013."
+        },
+        {
+          "position": 13,
+          "gameId": 12165,
+          "reason": "2014. Juego de lucha con personajes de la saga."
+        },
+        {
+          "position": 14,
           "gameId": 40476,
-          "recommendedVersionId": 25361,
-          "reason": "Resonance Refrain es el más pulido y el más recomendado de la saga."
+          "recommendedVersionId": 25359,
+          "reason": "2014. La remasterización Refrain es la versión más completa."
+        }
+      ]
+    },
+    {
+      "id": 4168,
+      "kind": "community",
+      "rationale": "Evidencia débil: las guías suelen recomendar Shining Force II o Resurrection of the Dark Dragon, que no están en el catálogo, y no hallé consenso de foros. Esta selección corta es una propuesta propia basada en esas fuentes.",
+      "sources": "[{\"title\":\"Shining Games in Order - The Game Extras\",\"url\":\"https://thegameextras.com/series/shining/\"},{\"title\":\"Shining (video game series) - Wikipedia\",\"url\":\"https://en.wikipedia.org/wiki/Shining_(video_game_series)\"},{\"title\":\"Every Shining Game, Ranked - Time Extension (solo extracto de b\\u00FAsqueda)\",\"url\":\"https://www.timeextension.com/guides/every-shining-game-ranked\"}]",
+      "approved": true,
+      "steps": [
+        {
+          "position": 1,
+          "gameId": 4440,
+          "recommendedVersionId": 9136,
+          "reason": "Táctico clásico, el estilo más conocido de la saga, y muy ligado a Shining Force II."
+        },
+        {
+          "position": 2,
+          "gameId": 19884,
+          "recommendedVersionId": 49460,
+          "reason": "Origen de la saga. Es un recorrido de mazmorras más básico, por eso no va primero."
+        },
+        {
+          "position": 3,
+          "gameId": 1681,
+          "recommendedVersionId": 3326,
+          "reason": "Buena puntuación entre las entradas de acción."
+        },
+        {
+          "position": 4,
+          "gameId": 40476,
+          "recommendedVersionId": 25359,
+          "reason": "Opción moderna, con la versión Refrain."
         }
       ]
     }

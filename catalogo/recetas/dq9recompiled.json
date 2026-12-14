@@ -1,0 +1,22 @@
+{
+  "id": "dq9recompiled",
+  "name": "DQ9Recompiled",
+  "kind": "port",
+  "folder": "Nintendo DS",
+  "game": "Dragon Quest IX: Centinelas del firmamento",
+  "port": "https://github.com/birabittoh/DQ9Recompiled",
+  "detect": "DQ9Recompiled.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "birabittoh/DQ9Recompiled"
+  },
+  "asset": "^DQ9Recompiled-v[0-9.]+-win-amd64\\.zip$",
+  "assetLinux": "^DQ9Recompiled-v[0-9.]+-linux-amd64\\.tar\\.gz$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "nds"
+    ]
+  }
+}

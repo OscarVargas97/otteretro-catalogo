@@ -287,7 +287,8 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/f2d9265a7d859cd9465e40cd07cfb017.png"
+        "cover": "https://cdn2.steamgriddb.com/grid/f2d9265a7d859cd9465e40cd07cfb017.png",
+        "logo": "https://cdn2.steamgriddb.com/logo/dfdd5f96b829304c7fd2b62e7de1f459.png"
       }
     },
     {
@@ -344,7 +345,8 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/6bcda83145474449a9ec37032cdb08fc.png"
+        "cover": "https://cdn2.steamgriddb.com/grid/6bcda83145474449a9ec37032cdb08fc.png",
+        "logo": "https://cdn2.steamgriddb.com/logo/72d27019554f8afd2774a350de647903.png"
       }
     },
     {
@@ -1952,11 +1954,106 @@
       "images": {
         "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co4uew.jpg"
       }
+    },
+    {
+      "id": 50445,
+      "nameEs": "Medarot Navi Kabuto/Kuwagata",
+      "originalName": "Medarot Navi Kabuto/Kuwagata",
+      "year": 2001,
+      "igdbId": 93932,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "118921",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Medarot Navi Kabuto/Kuwagata",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Medarot Navi Kabuto/Kuwagata",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2001",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 118920,
+          "platform": "wiiu",
+          "kind": "original",
+          "year": 2016,
+          "igdbId": 93932,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Es el mismo juego, pero la Consola Virtual de GBA en Wii U no admite funciones de cable link."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Añade puntos de restauración, reasignación de botones y juego en el GamePad."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Reproduce fielmente el juego, salvo por la conexión entre consolas y la forma de mostrarlo."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Es una emulación que se ve en TV o GamePad, sin mejoras de fondo conocidas."
+            }
+          ]
+        },
+        {
+          "id": 118921,
+          "platform": "gba",
+          "kind": "original",
+          "year": 2001,
+          "igdbId": 93932,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Permite usar las funciones de cable link entre consolas."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Es portátil y directo, pero depende del guardado propio del juego."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original de 2001."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Corre de forma nativa, sin las posibles diferencias de la emulación."
+            }
+          ]
+        }
+      ]
     }
   ],
   "routes": [
     {
-      "id": 211,
+      "id": 4057,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -2044,66 +2141,71 @@
         },
         {
           "position": 17,
+          "gameId": 50445,
+          "reason": "2001"
+        },
+        {
+          "position": 18,
           "gameId": 2491,
           "reason": "2002"
         },
         {
-          "position": 18,
+          "position": 19,
           "gameId": 2492,
           "reason": "2002"
         },
         {
-          "position": 19,
+          "position": 20,
           "gameId": 2264,
           "reason": "2004"
         },
         {
-          "position": 20,
+          "position": 21,
           "gameId": 2265,
           "reason": "2004"
         },
         {
-          "position": 21,
+          "position": 22,
           "gameId": 18584,
           "reason": "2010"
         },
         {
-          "position": 22,
+          "position": 23,
           "gameId": 4948,
           "reason": "2012"
         },
         {
-          "position": 23,
+          "position": 24,
           "gameId": 5427,
           "reason": "2012"
         },
         {
-          "position": 24,
+          "position": 25,
           "gameId": 5470,
           "reason": "2013"
         },
         {
-          "position": 25,
+          "position": 26,
           "gameId": 5493,
           "reason": "2014"
         },
         {
-          "position": 26,
+          "position": 27,
           "gameId": 5545,
           "reason": "2015"
         },
         {
-          "position": 27,
+          "position": 28,
           "gameId": 5546,
           "reason": "2015"
         },
         {
-          "position": 28,
+          "position": 29,
           "gameId": 5552,
           "reason": "2016"
         },
         {
-          "position": 29,
+          "position": 30,
           "gameId": 5553,
           "reason": "2016"
         }

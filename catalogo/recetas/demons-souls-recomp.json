@@ -1,0 +1,23 @@
+{
+  "id": "demons-souls-recomp",
+  "name": "demons-souls-recomp",
+  "kind": "port",
+  "folder": "PlayStation 3",
+  "game": "Demon's Souls",
+  "port": "https://github.com/timboat/demons-souls-recomp",
+  "detect": "DemonsSoulsLauncher.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "timboat/demons-souls-recomp"
+  },
+  "asset": "^DemonsSoulsRecomp-v[0-9.]+-Windows\\.zip$",
+  "assetLinux": "^DemonsSoulsRecomp-Setup-x86_64\\.AppImage$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "iso",
+      "zip"
+    ]
+  }
+}

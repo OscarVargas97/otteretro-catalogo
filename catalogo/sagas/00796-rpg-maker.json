@@ -456,7 +456,7 @@
       "year": 1997,
       "igdbId": 44972,
       "popularity": 0,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "name_es",
@@ -560,6 +560,60 @@
       ],
       "images": {
         "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coard1.jpg"
+      }
+    },
+    {
+      "id": 26314,
+      "nameEs": "Simulation RPG Tsukuuru",
+      "originalName": "Simulation RPG Tsukuuru",
+      "year": 1998,
+      "igdbId": 209973,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Simulation RPG Tsukuuru",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Simulation RPG Tsukuuru",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "RPG Maker, known in Japan as RPG Tsukuru, is the name of an expansive series of programs for the development of role-playing games (RPGs), first created by the Japanese group ASCII, then succeeded by Enterbrain. The Japanese name, Tsukuru, is a pun mixing the Japanese word tsukuru , which means \"make\" or \"create\", with tsuru, the Japanese transcription of the English word \"tool\".\n\nThe RPG Maker series has been released primarily in Japan, with later versions also released in China, Taiwan, South Korea, and North America.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "RPG Maker, conocido en Japón como RPG Tsukuru, es el nombre de una extensa serie de programas para el desarrollo de juegos de rol (RPG). Fue creado originalmente por el grupo japonés ASCII y después lo sucedió Enterbrain. El nombre japonés, Tsukuru, es un juego de palabras que mezcla el término japonés tsukuru, que significa «hacer» o «crear», con tsuru, la transcripción al japonés de la palabra inglesa «tool» (herramienta).\n\nLa serie RPG Maker se ha publicado principalmente en Japón. Las versiones posteriores también se lanzaron en China, Taiwán, Corea del Sur y Norteamérica.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "1998",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 65100,
+          "platform": "ps1",
+          "kind": "original",
+          "year": 1998,
+          "igdbId": 209973,
+          "criteria": []
+        }
+      ],
+      "images": {
+        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co4zpj.jpg"
       }
     },
     {
@@ -818,7 +872,7 @@
   ],
   "routes": [
     {
-      "id": 411,
+      "id": 4053,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -831,149 +885,158 @@
         },
         {
           "position": 2,
+          "gameId": 26314,
+          "reason": "1998"
+        },
+        {
+          "position": 3,
           "gameId": 6328,
           "reason": "2000"
         },
         {
-          "position": 3,
+          "position": 4,
           "gameId": 25226,
           "reason": "2000"
         },
         {
-          "position": 4,
+          "position": 5,
           "gameId": 33228,
           "reason": "2002"
         },
         {
-          "position": 5,
+          "position": 6,
           "gameId": 2122,
           "reason": "2003"
         },
         {
-          "position": 6,
+          "position": 7,
           "gameId": 33415,
           "reason": "2005"
         },
         {
-          "position": 7,
+          "position": 8,
           "gameId": 19248,
           "reason": "2010"
         },
         {
-          "position": 8,
+          "position": 9,
           "gameId": 17323,
           "reason": "2011"
         },
         {
-          "position": 9,
+          "position": 10,
           "gameId": 9014,
           "reason": "2015"
         },
         {
-          "position": 10,
+          "position": 11,
           "gameId": 4759,
           "reason": "2016"
         },
         {
-          "position": 11,
+          "position": 12,
           "gameId": 29969,
           "reason": "2024"
         }
       ]
     },
     {
-      "id": 3861,
+      "id": 4175,
       "kind": "story",
-      "rationale": "RPG Maker no tiene historia continua: cada entrega es una herramienta independiente. Se repite el orden de lanzamiento.",
-      "sources": "[]",
+      "rationale": "RPG Maker es una herramienta para crear juegos y no tiene una historia continua. Se repite el orden de lanzamiento.",
+      "sources": "[{\"title\":\"RPG Maker (Wikipedia)\",\"url\":\"https://en.wikipedia.org/wiki/RPG_Maker\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 24538,
           "recommendedVersionId": 62040,
-          "reason": "Primera entrega."
+          "reason": "Lanzamiento de 1997."
         },
         {
           "position": 2,
-          "gameId": 6328,
-          "recommendedVersionId": 12235,
-          "reason": "Versión portátil de Game Boy."
+          "gameId": 26314,
+          "recommendedVersionId": 65100,
+          "reason": "Lanzamiento de 1998."
         },
         {
           "position": 3,
-          "gameId": 25226,
-          "recommendedVersionId": 63239,
-          "reason": "Entrega de PS1."
+          "gameId": 6328,
+          "recommendedVersionId": 12235,
+          "reason": "Lanzamiento de 2000."
         },
         {
           "position": 4,
-          "gameId": 33228,
-          "recommendedVersionId": 82858,
-          "reason": "Entrega de PS2."
+          "gameId": 25226,
+          "recommendedVersionId": 63239,
+          "reason": "Lanzamiento de 2000."
         },
         {
           "position": 5,
-          "gameId": 2122,
-          "recommendedVersionId": 4048,
-          "reason": "Entrega de GBA."
+          "gameId": 33228,
+          "recommendedVersionId": 82858,
+          "reason": "Lanzamiento de 2002."
         },
         {
           "position": 6,
-          "gameId": 33415,
-          "recommendedVersionId": 83105,
-          "reason": "Entrega de PS2 (también hay versión PS3)."
+          "gameId": 2122,
+          "recommendedVersionId": 4048,
+          "reason": "Lanzamiento de 2003."
         },
         {
           "position": 7,
-          "gameId": 19248,
-          "recommendedVersionId": 47992,
-          "reason": "Entrega de DS."
+          "gameId": 33415,
+          "recommendedVersionId": 83105,
+          "reason": "Lanzamiento de 2005."
         },
         {
           "position": 8,
-          "gameId": 17323,
-          "recommendedVersionId": 45351,
-          "reason": "Ampliación de la entrega de DS."
+          "gameId": 19248,
+          "recommendedVersionId": 47992,
+          "reason": "Lanzamiento de 2010."
         },
         {
           "position": 9,
-          "gameId": 9014,
-          "recommendedVersionId": 18804,
-          "reason": "MV en PC, la versión más completa."
+          "gameId": 17323,
+          "recommendedVersionId": 45351,
+          "reason": "Lanzamiento de 2011."
         },
         {
           "position": 10,
-          "gameId": 4759,
-          "recommendedVersionId": 9663,
-          "reason": "Entrega de 3DS."
+          "gameId": 9014,
+          "recommendedVersionId": 18804,
+          "reason": "Lanzamiento de 2015; versión de PC."
         },
         {
           "position": 11,
+          "gameId": 4759,
+          "recommendedVersionId": 9663,
+          "reason": "Lanzamiento de 2016."
+        },
+        {
+          "position": 12,
           "gameId": 29969,
-          "recommendedVersionId": 74732,
-          "reason": "Entrega más reciente."
+          "reason": "Lanzamiento de 2024."
         }
       ]
     },
     {
-      "id": 3862,
+      "id": 4176,
       "kind": "community",
-      "rationale": "Las entregas antiguas de consola están limitadas y muchas solo salieron en Japón. Se sugiere empezar por MV en PC y dejar las demás fuera.",
-      "sources": "[]",
+      "rationale": "Para empezar hoy bastan las entregas modernas: MV en PC y, si se prefiere consola, With. Se omiten las antiguas, varias sin versión en inglés. En los foros se suele recomendar MZ, que no está en este catálogo.",
+      "sources": "[{\"title\":\"Steam: hilo sobre qu\\u00E9 RPG Maker elegir al empezar\",\"url\":\"https://steamcommunity.com/app/1096900/discussions/0/2953753908234186371\"},{\"title\":\"Digitally Downloaded: rese\\u00F1a de RPG Maker WITH\",\"url\":\"https://www.digitallydownloaded.net/2024/10/review-rpg-maker-with-nintendo-switch.html\"},{\"title\":\"RPG Maker (Wikipedia)\",\"url\":\"https://en.wikipedia.org/wiki/RPG_Maker\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 9014,
           "recommendedVersionId": 18804,
-          "reason": "Versión de PC: admite plugins, tiene más recursos y es la más usada."
+          "reason": "Es la opción de PC de la lista, con muchos plugins. La versión de PC es más capaz que las de consola."
         },
         {
           "position": 2,
           "gameId": 29969,
-          "recommendedVersionId": 74732,
-          "reason": "Opción moderna en consola si prefieres Switch."
+          "reason": "Opcional para consola: una reseña la considera el mejor ejemplo en consola para compartir juegos. Sirve cualquier plataforma según la que se tenga."
         }
       ]
     }

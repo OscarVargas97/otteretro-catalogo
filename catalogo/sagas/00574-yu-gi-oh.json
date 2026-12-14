@@ -81,7 +81,7 @@
       "year": 2001,
       "igdbId": 11672,
       "popularity": 19,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "name_es",
@@ -2368,7 +2368,7 @@
       "originalName": "Yu-Gi-Oh! Forbidden Memories",
       "year": 1999,
       "igdbId": 4108,
-      "popularity": 97,
+      "popularity": 98,
       "iconic": true,
       "fields": [
         {
@@ -2438,7 +2438,8 @@
           "link": "https://github.com/Unchiga/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
           "source": "recompendium",
           "added": "2026-11-05",
-          "emulator": "DuckStation"
+          "emulator": "DuckStation",
+          "delisted": true
         },
         {
           "id": 1304,
@@ -2452,6 +2453,19 @@
           "link": "https://github.com/Unchiga/YuGiOhForbiddenMemoriesRecomp",
           "source": "recompendium",
           "added": "2026-11-05",
+          "emulator": "DuckStation"
+        },
+        {
+          "id": 1577,
+          "platform": "ps1",
+          "project": "Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+          "kind": "decomp",
+          "status": "playable",
+          "fullyPlayable": false,
+          "abandoned": false,
+          "link": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+          "source": "recompendium",
+          "added": "2026-12-14",
           "emulator": "DuckStation"
         }
       ]
@@ -2507,7 +2521,7 @@
         }
       ],
       "images": {
-        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co5xnk.jpg"
+        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocwtw.jpg"
       }
     },
     {
@@ -2517,7 +2531,7 @@
       "year": 2001,
       "igdbId": 4630,
       "popularity": 30,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "name_es",
@@ -2820,6 +2834,12 @@
       "iconic": false,
       "fields": [
         {
+          "field": "best_version",
+          "value": "86371",
+          "source": "claude",
+          "manual": false
+        },
+        {
           "field": "name_es",
           "value": "Yu-Gi-Oh! GX Tag Force 3",
           "source": "igdb",
@@ -2857,9 +2877,124 @@
           "kind": "original",
           "year": 2008,
           "igdbId": 44494,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "3",
+              "text": "Contenido completo de 2008, con menos cartas y sin juego en línea."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Se puede jugar hoy, pero los menús y el ritmo muestran su edad."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el juego original."
+            },
+            {
+              "criterion": "technical",
+              "value": "2",
+              "text": "Resolución de PSP y tiempos de carga de la época."
+            }
+          ],
           "codes": [
             "ULES-01183"
+          ]
+        },
+        {
+          "id": 94054,
+          "platform": "switch2",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 417178,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Remake anunciado con más de 3800 cartas y duelos en línea."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Se esperan controles y comodidades actuales; aún no ha salido."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Remake que actualiza personajes y cartas."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Estimación: mejor imagen que en Switch, sin pruebas todavía."
+            }
+          ],
+          "codes": [
+            "0400B960276E2000"
+          ]
+        },
+        {
+          "id": 94055,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 417178,
+          "steamAppId": 4416300,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Remake anunciado con más de 3800 cartas y duelos en línea."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Se esperan controles y comodidades actuales; aún no ha salido."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Remake que actualiza personajes y cartas."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Estimación: la de mayor margen según el equipo, sin pruebas todavía."
+            }
+          ]
+        },
+        {
+          "id": 94056,
+          "platform": "switch",
+          "kind": "original",
+          "year": 2027,
+          "igdbId": 417178,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Remake anunciado con más de 3800 cartas y duelos en línea."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "Se esperan controles y comodidades actuales; aún no ha salido."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Remake que actualiza personajes y cartas."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Estimación: la más limitada de las tres nuevas, sin pruebas todavía."
+            }
+          ],
+          "codes": [
+            "0100F550276E0000"
           ]
         }
       ],
@@ -3104,153 +3239,6 @@
         "cover": "https://cdn2.steamgriddb.com/grid/df174fb4945207ca984d43dd9c1f4bd0.png",
         "hero": "https://cdn2.steamgriddb.com/hero/4d6d7868ba059092b1c7fb35b1c9b960.png",
         "logo": "https://cdn2.steamgriddb.com/logo/c1859757235b2d130fadaa37998e83c1.png"
-      }
-    },
-    {
-      "id": 39458,
-      "nameEs": "Yu-Gi-Oh! Tag Force GX",
-      "originalName": "Yu-Gi-Oh! Tag Force GX",
-      "year": 2027,
-      "igdbId": 417178,
-      "popularity": 0,
-      "iconic": false,
-      "fields": [
-        {
-          "field": "best_version",
-          "value": "94055",
-          "source": "claude",
-          "manual": false
-        },
-        {
-          "field": "name_es",
-          "value": "Yu-Gi-Oh! Tag Force GX",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "original_name",
-          "value": "Yu-Gi-Oh! Tag Force GX",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary",
-          "value": "Duel Alongside Your Partner and Forge Your Own Future!",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary_es",
-          "value": "¡Duela junto a tu compañero y forja tu propio futuro!",
-          "source": "claude",
-          "manual": false
-        },
-        {
-          "field": "year",
-          "value": "2027",
-          "source": "igdb",
-          "manual": false
-        }
-      ],
-      "versions": [
-        {
-          "id": 94054,
-          "platform": "switch2",
-          "kind": "original",
-          "year": 2027,
-          "igdbId": 417178,
-          "criteria": [
-            {
-              "criterion": "content",
-              "value": "4",
-              "text": "Contenido igual al de las otras."
-            },
-            {
-              "criterion": "gameplay",
-              "value": "4",
-              "text": "Cómodo, táctil y portátil."
-            },
-            {
-              "criterion": "original",
-              "value": "5",
-              "text": "Misma base."
-            },
-            {
-              "criterion": "technical",
-              "value": "4",
-              "text": "Hardware más potente que Switch."
-            }
-          ],
-          "codes": [
-            "0400B960276E2000"
-          ]
-        },
-        {
-          "id": 94055,
-          "platform": "pc",
-          "kind": "original",
-          "year": 2027,
-          "igdbId": 417178,
-          "steamAppId": 4416300,
-          "criteria": [
-            {
-              "criterion": "content",
-              "value": "4",
-              "text": "Contenido igual al de las otras."
-            },
-            {
-              "criterion": "gameplay",
-              "value": "5",
-              "text": "Ratón y teclado precisos."
-            },
-            {
-              "criterion": "original",
-              "value": "5",
-              "text": "Misma base."
-            },
-            {
-              "criterion": "technical",
-              "value": "5",
-              "text": "Mejor resolución y cargas."
-            }
-          ]
-        },
-        {
-          "id": 94056,
-          "platform": "switch",
-          "kind": "original",
-          "year": 2027,
-          "igdbId": 417178,
-          "criteria": [
-            {
-              "criterion": "content",
-              "value": "4",
-              "text": "Contenido igual al de las otras."
-            },
-            {
-              "criterion": "gameplay",
-              "value": "4",
-              "text": "Cómodo, táctil y portátil."
-            },
-            {
-              "criterion": "original",
-              "value": "5",
-              "text": "Misma base."
-            },
-            {
-              "criterion": "technical",
-              "value": "3",
-              "text": "Resolución más limitada."
-            }
-          ],
-          "codes": [
-            "0100F550276E0000"
-          ]
-        }
-      ],
-      "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/bd67fa39aac7fc2560a200326c876514.png",
-        "hero": "https://cdn2.steamgriddb.com/hero/6fe57cf5fc752aee2ca5f8c18b3d3de7.png"
       }
     },
     {
@@ -3716,116 +3704,162 @@
       ]
     },
     {
-      "id": 149,
+      "id": 4131,
       "kind": "story",
-      "rationale": "Los juegos no forman una historia continua. Cada uno adapta una serie distinta, así que repito el orden de lanzamiento.",
+      "rationale": "Los juegos no forman una historia continua, así que se repite el orden de lanzamiento. Es una selección con campaña, desde la era Duel Monsters hasta Rush Duel; quedan fuera spin-offs y simuladores.",
       "sources": "[]",
       "approved": true,
       "steps": [
         {
           "position": 1,
-          "gameId": 6258,
-          "recommendedVersionId": 12163,
-          "reason": "Inicio de la saga."
+          "gameId": 6042,
+          "reason": "Punto de partida de la era Duel Monsters en esta selección."
         },
         {
           "position": 2,
           "gameId": 23946,
-          "recommendedVersionId": 60565,
-          "reason": "Historia propia en el Antiguo Egipto."
+          "reason": "Se omite el orden estricto por año con el anterior: es de 1999 y es una campaña independiente."
         },
         {
           "position": 3,
           "gameId": 1479,
-          "recommendedVersionId": 3040,
-          "reason": "Adapta la serie original."
+          "reason": "Duelos clásicos de la era original."
         },
         {
           "position": 4,
           "gameId": 1578,
-          "recommendedVersionId": 3174,
-          "reason": "Historia original con personajes de la serie."
+          "reason": "Campaña de aventura en Ciudad Batallas."
         },
         {
           "position": 5,
           "gameId": 2112,
-          "recommendedVersionId": 4038,
-          "reason": "Adapta el arco de Reshef."
+          "reason": "Secuela directa de The Sacred Cards."
         },
         {
           "position": 6,
           "gameId": 2317,
-          "recommendedVersionId": 4257,
-          "reason": "Adapta Yu-Gi-Oh! GX."
+          "reason": "Comienza la era GX."
         },
         {
           "position": 7,
-          "gameId": 33460,
-          "recommendedVersionId": 83167,
-          "reason": "Tag Force GX."
+          "gameId": 3077,
+          "reason": "Vuelve a la era Duel Monsters; va aquí por lanzamiento."
         },
         {
           "position": 8,
-          "gameId": 17175,
-          "recommendedVersionId": 45158,
-          "reason": "Adapta 5D's."
+          "gameId": 3597,
+          "reason": "Continúa la etapa GX."
         },
         {
           "position": 9,
-          "gameId": 40657,
-          "recommendedVersionId": 97231,
-          "reason": "Duelos de varias eras."
+          "gameId": 33460,
+          "reason": "Inicio de la línea Tag Force, ambientada en GX."
         },
         {
           "position": 10,
-          "gameId": 12168,
-          "recommendedVersionId": 29647,
-          "reason": "Recorre duelos de la serie original, GX y 5D's."
+          "gameId": 35295,
+          "reason": "Segunda entrega de Tag Force."
         },
         {
           "position": 11,
-          "gameId": 43767,
-          "recommendedVersionId": 103476,
-          "reason": "Recorre varias series."
+          "gameId": 35514,
+          "reason": "Cierra la etapa GX de Tag Force."
         },
         {
           "position": 12,
-          "gameId": 21258,
-          "recommendedVersionId": 52248,
-          "reason": "Sin historia relevante."
+          "gameId": 3829,
+          "reason": "Comienza la era 5D's en DS."
+        },
+        {
+          "position": 13,
+          "gameId": 35532,
+          "reason": "Tag Force en la era 5D's."
+        },
+        {
+          "position": 14,
+          "gameId": 17175,
+          "reason": "Sigue la línea World Championship de 5D's."
+        },
+        {
+          "position": 15,
+          "gameId": 35583,
+          "reason": "Continúa Tag Force 5D's."
+        },
+        {
+          "position": 16,
+          "gameId": 17279,
+          "reason": "Última entrega World Championship de 5D's."
+        },
+        {
+          "position": 17,
+          "gameId": 35638,
+          "reason": "Cierra Tag Force 5D's."
+        },
+        {
+          "position": 18,
+          "gameId": 4602,
+          "reason": "Era Zexal."
+        },
+        {
+          "position": 19,
+          "gameId": 35690,
+          "reason": "Era ARC-V."
+        },
+        {
+          "position": 20,
+          "gameId": 21111,
+          "reason": "Era Rush Duel."
+        },
+        {
+          "position": 21,
+          "gameId": 23549,
+          "reason": "Continuación de Rush Duel, era Go Rush."
         }
       ]
     },
     {
-      "id": 150,
+      "id": 4132,
       "kind": "community",
-      "rationale": "Para empezar hoy se suele recomendar jugar en línea con Master Duel o Duel Links. Legacy of the Duelist sirve para repasar la historia y Forbidden Memories como curiosidad retro. Sin fuentes verificadas.",
-      "sources": "[]",
+      "rationale": "Primero Link Evolution para aprender recorriendo las eras, luego clásicos bien valorados y al final Master Duel para el juego actual. Se omiten muchos títulos menores.",
+      "sources": "[{\"title\":\"ResetEra: What is the best Yu-Gi-Oh game\",\"url\":\"https://www.resetera.com/threads/what-is-the-best-yu-gi-oh-game.1549261/\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
-          "gameId": 21258,
-          "recommendedVersionId": 52248,
-          "reason": "Es gratis y tiene las reglas y cartas actuales; PC es la versión más cómoda."
+          "gameId": 12168,
+          "recommendedVersionId": 31109,
+          "reason": "Es la introducción más recomendada. La versión de PC elegida parece ser Link Evolution; conviene confirmarlo."
         },
         {
           "position": 2,
-          "gameId": 43767,
-          "recommendedVersionId": 103476,
-          "reason": "Alternativa más ligera, con duelos rápidos y personajes de las series."
+          "gameId": 1479,
+          "reason": "Recomendado por sus duelos clásicos y rápidos."
         },
         {
           "position": 3,
-          "gameId": 12168,
-          "recommendedVersionId": 29647,
-          "reason": "Recoge los duelos de las series, pensado para fans."
+          "gameId": 3077,
+          "reason": "Otra opción clásica y ágil de la era original."
         },
         {
           "position": 4,
-          "gameId": 23946,
-          "recommendedVersionId": 60565,
-          "reason": "Joya retro: reglas distintas a las actuales."
+          "gameId": 35514,
+          "reason": "La entrega de Tag Force más mencionada."
+        },
+        {
+          "position": 5,
+          "gameId": 16985,
+          "reason": "Favorito de DS con sabor clásico."
+        },
+        {
+          "position": 6,
+          "gameId": 17279,
+          "reason": "Elogiado por su contenido para un jugador."
+        },
+        {
+          "position": 7,
+          "gameId": 21258,
+          "recommendedVersionId": 52248,
+          "reason": "Para pasar al juego moderno; es gratuito. PC da igual frente a consola."
         }
       ]
     }

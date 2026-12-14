@@ -19,7 +19,7 @@
       "originalName": "Path of Exile",
       "year": 2013,
       "igdbId": 1911,
-      "popularity": 499,
+      "popularity": 500,
       "iconic": true,
       "fields": [
         {
@@ -188,10 +188,10 @@
       "id": 43467,
       "nameEs": "Path of Exile 2",
       "originalName": "Path of Exile 2",
-      "year": 2024,
+      "year": 2026,
       "igdbId": 125642,
-      "popularity": 222,
-      "iconic": true,
+      "popularity": 237,
+      "iconic": false,
       "fields": [
         {
           "field": "best_version",
@@ -225,7 +225,7 @@
         },
         {
           "field": "year",
-          "value": "2024",
+          "value": "2026",
           "source": "igdb",
           "manual": false
         }
@@ -258,15 +258,69 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/579b8ed826a6b614ac5654924627477d.jpg",
+        "cover": "https://cdn2.steamgriddb.com/grid/c8af2d26763be5249b56746726c19269.jpg",
         "hero": "https://cdn2.steamgriddb.com/hero/0496f9b544243ec5dff64344d1477858.png",
         "logo": "https://cdn2.steamgriddb.com/logo/a24f26d8f3b52333c019fae80ccac40d.png"
+      }
+    },
+    {
+      "id": 49253,
+      "nameEs": "Path of Exile: War for the Atlas Bundle",
+      "originalName": "Path of Exile: War for the Atlas Bundle",
+      "year": 2017,
+      "igdbId": 83765,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "name_es",
+          "value": "Path of Exile: War for the Atlas Bundle",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Path of Exile: War for the Atlas Bundle",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "The ultimate starter pack to begin your journey through Wraeclast.\nThe Seeker Supporter Pack contains an Armour Set, a Cloak, two Weapon Effects and 550 Points.\n\nEarn devastating skills and valuable items as you fight your way through the dark continent of Wraeclast. With unrivaled character customization, Path of Exile is an award-winning online Action RPG created by hardcore gamers, for hardcore gamers.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "El paquete inicial definitivo para comenzar tu viaje por Wraeclast.\nEl Paquete de apoyo del buscador contiene un conjunto de armadura, una capa, dos efectos de arma y 550 puntos.\n\nObtén habilidades devastadoras y objetos valiosos mientras te abres paso por el oscuro continente de Wraeclast. Con una personalización de personaje sin rival, Path of Exile es un RPG de acción en línea galardonado, creado por jugadores hardcore para jugadores hardcore.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2017",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 116091,
+          "platform": "xone",
+          "kind": "original",
+          "year": 2017,
+          "igdbId": 83765,
+          "criteria": []
+        }
+      ],
+      "images": {
+        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co27xj.jpg"
       }
     }
   ],
   "routes": [
     {
-      "id": 3385,
+      "id": 4054,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -279,50 +333,51 @@
         },
         {
           "position": 2,
+          "gameId": 49253,
+          "reason": "2017"
+        },
+        {
+          "position": 3,
           "gameId": 43467,
-          "reason": "2024"
+          "reason": "2026"
         }
       ]
     },
     {
-      "id": 4001,
+      "id": 4195,
       "kind": "story",
-      "rationale": "No hay una historia continua entre ambos: Path of Exile 2 es un juego nuevo con campaña propia, ambientado unos 20 años después del primero. Se repite el orden de lanzamiento.",
-      "sources": "[]",
+      "rationale": "Path of Exile 2 ocurre unos 20 años después del primero. Se omite el paquete War for the Atlas porque es contenido de expansión del primer juego, no una entrega aparte.",
+      "sources": "[{\"title\":\"PoE2 Campaign Story Overview (Maxroll)\",\"url\":\"https://maxroll.gg/poe2/resources/path-of-exile-2-campaign-overview\"},{\"title\":\"Path of Exile 2 (Wikipedia)\",\"url\":\"https://en.wikipedia.org/wiki/Path_of_Exile_2\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 41568,
-          "recommendedVersionId": 98895,
-          "reason": "Primero en la cronología. PC es la versión de referencia: recibe antes las actualizaciones de temporada y tiene el mayor número de jugadores."
+          "reason": "Inicia la historia en Wraeclast y lleva hasta la derrota de Kitava. Cualquier plataforma sirve."
         },
         {
           "position": 2,
           "gameId": 43467,
-          "recommendedVersionId": 103028,
-          "reason": "Continúa después en el tiempo. PC es la versión principal y la que primero recibe parches."
+          "reason": "Continúa unos 20 años después de la caída de Kitava. Cualquier plataforma sirve."
         }
       ]
     },
     {
-      "id": 4002,
+      "id": 4196,
       "kind": "community",
-      "rationale": "Suele recomendarse empezar por el que más apetezca: Path of Exile 2 es más moderno, con combate más pausado y campaña nueva, y Path of Exile 1 tiene mucho más contenido y es más complejo. Esta ruta es una estimación sin verificar con fuentes.",
-      "sources": "[]",
+      "rationale": "Para empezar hoy, lo habitual es ir directo a Path of Exile 2, que tiene campaña propia y no exige haber jugado al primero; este queda como opcional. Es una tendencia, no un consenso: las opiniones de Steam son sobre todo del acceso anticipado.",
+      "sources": "[{\"title\":\"Path of Exile 2 Beginner Guide (1.0) (Guides Factory)\",\"url\":\"https://guides-factory.com/guides/poe2-beginner-guide\"},{\"title\":\"Discusi\\u00F3n en Steam sobre Path of Exile 2 para jugadores nuevos\",\"url\":\"https://steamcommunity.com/app/2694490/discussions/0/598513360098646366\"},{\"title\":\"PoE2 Campaign Story Overview (Maxroll)\",\"url\":\"https://maxroll.gg/poe2/resources/path-of-exile-2-campaign-overview\"}]",
       "approved": true,
       "steps": [
         {
           "position": 1,
           "gameId": 43467,
-          "recommendedVersionId": 103028,
-          "reason": "Es más accesible para quien empieza hoy, con mejor presentación y una campaña nueva. PC suele recibir los parches antes. Sigue en acceso anticipado, así que puede cambiar."
+          "reason": "Punto de entrada más actual, con la versión 1.0 recién lanzada. Da igual la plataforma; para empezar se sugiere la liga actual en softcore."
         },
         {
           "position": 2,
           "gameId": 41568,
-          "recommendedVersionId": 98895,
-          "reason": "Para después, cuando se quiera más profundidad y contenido de endgame. Es gratis y funciona bien en PC."
+          "reason": "Opcional, si te gusta el género y quieres más contenido o conocer los hechos anteriores. Es más complejo para quien empieza."
         }
       ]
     }

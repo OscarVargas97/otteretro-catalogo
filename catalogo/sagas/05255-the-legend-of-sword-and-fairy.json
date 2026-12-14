@@ -95,7 +95,7 @@
           "kind": "original",
           "year": 2015,
           "igdbId": 57034,
-          "steamAppId": 696360,
+          "steamAppId": 681810,
           "criteria": [
             {
               "criterion": "content",
@@ -150,7 +150,7 @@
         }
       ],
       "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/84b8ce940476fed64563a139a430ecfb.png",
+        "cover": "https://cdn2.steamgriddb.com/grid/428412187c14a062fb1f627001a38790.png",
         "logo": "https://cdn2.steamgriddb.com/logo/bc0cd1f949816958fc696e350b5746de.png"
       }
     },
@@ -160,7 +160,7 @@
       "originalName": "The Legend of Sword and Fairy 7",
       "year": 2021,
       "igdbId": 122105,
-      "popularity": 8,
+      "popularity": 9,
       "iconic": false,
       "fields": [
         {
@@ -248,11 +248,119 @@
         "hero": "https://cdn2.steamgriddb.com/hero/dee904a0128ad303a80048841f17ffd2.jpg",
         "logo": "https://cdn2.steamgriddb.com/logo/1dcbf9a665e02c7684332bb5aa0f0e84.png"
       }
+    },
+    {
+      "id": 50821,
+      "nameEs": "Sword & Fairy: The Twin Blades",
+      "originalName": "Sword & Fairy: The Twin Blades",
+      "year": 2027,
+      "igdbId": 434484,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "120202",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Sword & Fairy: The Twin Blades",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Sword & Fairy: The Twin Blades",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Sword & Fairy: The Twin Blades is an expansive story-rich, turn-based RPG that follows four young travelers as they venture into a beautiful world steeped in Chinese mythology, ancient traditions, and the pursuit of immortality. Explore a world of hidden wonders, forge bonds, and uncover secrets.",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "Sword & Fairy: The Twin Blades es un RPG por turnos extenso y rico en historia, que sigue a cuatro jóvenes viajeros mientras se adentran en un hermoso mundo impregnado de mitología china, antiguas tradiciones y la búsqueda de la inmortalidad. Explora un mundo de maravillas ocultas, forja lazos y descubre secretos.",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2027",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 120202,
+          "platform": "pc",
+          "kind": "remake",
+          "year": 2027,
+          "igdbId": 434484,
+          "steamAppId": 4454130,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No se han confirmado diferencias de contenido con PS5."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "No se han confirmado diferencias de jugabilidad con PS5."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Es un remake desde cero del juego de 2007, con la misma fidelidad que en PS5."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Se espera más margen en resolución y fluidez según el equipo, aunque no hay análisis todavía."
+            }
+          ]
+        },
+        {
+          "id": 120203,
+          "platform": "ps5",
+          "kind": "remake",
+          "year": 2027,
+          "igdbId": 434484,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "No se han confirmado diferencias de contenido con PC."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "No se han confirmado diferencias de jugabilidad con PC."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Es un remake desde cero del juego de 2007, con la misma fidelidad que en PC."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Ofrece un equipo fijo, pero su rendimiento aún no se ha analizado."
+            }
+          ]
+        }
+      ]
     }
   ],
   "routes": [
     {
-      "id": 3410,
+      "id": 4098,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -267,6 +375,11 @@
           "position": 2,
           "gameId": 44053,
           "reason": "2021"
+        },
+        {
+          "position": 3,
+          "gameId": 50821,
+          "reason": "2027"
         }
       ]
     }

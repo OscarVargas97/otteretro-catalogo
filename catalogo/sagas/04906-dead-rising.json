@@ -3,7 +3,7 @@
   "name": "Dead Rising",
   "igdbKind": "collection",
   "igdbId": 579,
-  "iconic": false,
+  "iconic": true,
   "fields": [
     {
       "field": "name",
@@ -20,7 +20,7 @@
       "year": 2010,
       "igdbId": 496,
       "popularity": 239,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "best_version",
@@ -366,7 +366,7 @@
       "year": 2006,
       "igdbId": 4797,
       "popularity": 220,
-      "iconic": false,
+      "iconic": true,
       "fields": [
         {
           "field": "best_version",
@@ -870,7 +870,7 @@
       "originalName": "Dead Rising 4",
       "year": 2016,
       "igdbId": 19521,
-      "popularity": 82,
+      "popularity": 83,
       "iconic": false,
       "fields": [
         {
@@ -934,11 +934,93 @@
         "hero": "https://cdn2.steamgriddb.com/hero/fe7ee8fc1959cc7214fa21c4840dff0a.jpg",
         "logo": "https://cdn2.steamgriddb.com/logo/45d77b8a40a2dcc87d0b55ea78dfa4f8.png"
       }
+    },
+    {
+      "id": 50831,
+      "nameEs": "Dead Rising Wreckoning",
+      "originalName": "Dead Rising Wreckoning",
+      "year": 2028,
+      "igdbId": 434460,
+      "popularity": 0,
+      "iconic": false,
+      "fields": [
+        {
+          "field": "best_version",
+          "value": "120236",
+          "source": "script",
+          "manual": false
+        },
+        {
+          "field": "name_es",
+          "value": "Dead Rising Wreckoning",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "original_name",
+          "value": "Dead Rising Wreckoning",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary",
+          "value": "Zombie Paradise Returns! Enter the world's most maniacal movie studio",
+          "source": "igdb",
+          "manual": false
+        },
+        {
+          "field": "summary_es",
+          "value": "¡Vuelve el paraíso zombi! Adéntrate en el estudio de cine más demencial del mundo",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "year",
+          "value": "2028",
+          "source": "igdb",
+          "manual": false
+        }
+      ],
+      "versions": [
+        {
+          "id": 120234,
+          "platform": "xseries",
+          "kind": "original",
+          "year": 2028,
+          "igdbId": 434460,
+          "criteria": []
+        },
+        {
+          "id": 120235,
+          "platform": "switch2",
+          "kind": "original",
+          "year": 2028,
+          "igdbId": 434460,
+          "criteria": []
+        },
+        {
+          "id": 120236,
+          "platform": "pc",
+          "kind": "original",
+          "year": 2028,
+          "igdbId": 434460,
+          "steamAppId": 4270810,
+          "criteria": []
+        },
+        {
+          "id": 120237,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2028,
+          "igdbId": 434460,
+          "criteria": []
+        }
+      ]
     }
   ],
   "routes": [
     {
-      "id": 832,
+      "id": 4069,
       "kind": "release",
       "rationale": "Orden de lanzamiento, por año.",
       "sources": "[]",
@@ -973,6 +1055,11 @@
           "position": 6,
           "gameId": 49107,
           "reason": "2016"
+        },
+        {
+          "position": 7,
+          "gameId": 50831,
+          "reason": "2028"
         }
       ]
     }

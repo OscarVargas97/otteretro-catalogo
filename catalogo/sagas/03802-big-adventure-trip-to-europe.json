@@ -648,6 +648,12 @@
         {
           "field": "best_version",
           "value": "80012",
+          "source": "claude",
+          "manual": false
+        },
+        {
+          "field": "best_version",
+          "value": "80012",
           "source": "script",
           "manual": false
         },
@@ -690,7 +696,28 @@
           "year": 2024,
           "igdbId": 338235,
           "steamAppId": 3311550,
-          "criteria": []
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Edición de coleccionista con sus extras; no encontré diferencias frente a las consolas."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "El ratón permite señalar objetos pequeños con rapidez y precisión."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es el lanzamiento original de 2024."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Juego 2D ligero que en PC debería verse nítido, aunque depende del equipo (sin análisis comparativo)."
+            }
+          ]
         },
         {
           "id": 80013,
@@ -698,9 +725,59 @@
           "kind": "original",
           "year": 2025,
           "igdbId": 338235,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "La descripción muestra los mismos minijuegos y rompecabezas adicionales."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Se puede jugar en portátil, pero la pantalla pequeña puede dificultar la búsqueda."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Adaptación posterior a consola del mismo juego."
+            },
+            {
+              "criterion": "technical",
+              "value": "4",
+              "text": "Se espera menor resolución en modo portátil; no hay mediciones publicadas que haya encontrado."
+            }
+          ],
           "codes": [
             "01008810246C2000"
+          ]
+        },
+        {
+          "id": 119250,
+          "platform": "ps5",
+          "kind": "original",
+          "year": 2026,
+          "igdbId": 338235,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Incluye las ubicaciones extra, minijuegos y rompecabezas de la edición de coleccionista."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Mover el cursor con el mando es más lento que usar ratón o pantalla táctil."
+            },
+            {
+              "criterion": "original",
+              "value": "4",
+              "text": "Adaptación posterior a consola del mismo juego."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Debería funcionar sin problemas en PS5, aunque no hay análisis técnico."
+            }
           ]
         }
       ],
@@ -777,7 +854,7 @@
         }
       ],
       "images": {
-        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvec.jpg"
+        "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coats6.jpg"
       }
     },
     {

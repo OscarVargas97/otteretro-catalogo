@@ -14,60 +14,6 @@
   ],
   "games": [
     {
-      "id": 16945,
-      "nameEs": "Gunpey DS",
-      "originalName": "Gunpey DS",
-      "year": 2006,
-      "igdbId": 47805,
-      "popularity": 0,
-      "iconic": false,
-      "fields": [
-        {
-          "field": "name_es",
-          "value": "Gunpey DS",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "original_name",
-          "value": "Gunpey DS",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary",
-          "value": "Gunpey (グンペイ?), often written as \"Gun Pey\" or \"GunPey\", is a series of handheld puzzle games released by Bandai. It was originally released for the WonderSwan, and has been ported to WonderSwan Color, Playstation, Nintendo DS and PlayStation Portable. The game was named as a tribute to the developer of the game, Gunpei Yokoi.[1] He is known for developing several handheld consoles such as Nintendo's Game Boy, Virtual Boy, and Bandai's Wonderswan system. In the series, players move line fragments vertically in a grid in order to make a single branching line connect horizontally from one end to the other. The objective of the game differs by what game mode players choose.",
-          "source": "igdb",
-          "manual": false
-        },
-        {
-          "field": "summary_es",
-          "value": "Gunpey (グンペイ), a menudo escrito como “Gun Pey” o “GunPey”, es una serie de videojuegos de puzle portátiles lanzada por Bandai. Se lanzó originalmente para WonderSwan y se ha portado a WonderSwan Color, PlayStation, Nintendo DS y PlayStation Portable. El juego recibe su nombre en homenaje al desarrollador del juego, Gunpei Yokoi. Es conocido por haber desarrollado varias consolas portátiles, como Game Boy y Virtual Boy de Nintendo, y WonderSwan de Bandai. En la serie, los jugadores mueven verticalmente fragmentos de línea en una cuadrícula para que una única línea ramificada conecte horizontalmente un extremo con el otro. El objetivo del juego varía según el modo de juego que elija el jugador.",
-          "source": "claude",
-          "manual": false
-        },
-        {
-          "field": "year",
-          "value": "2006",
-          "source": "igdb",
-          "manual": false
-        }
-      ],
-      "versions": [
-        {
-          "id": 44865,
-          "platform": "ds",
-          "kind": "original",
-          "year": 2006,
-          "igdbId": 47805,
-          "criteria": []
-        }
-      ],
-      "images": {
-        "cover": "https://cdn2.steamgriddb.com/grid/91eb6a30929f14e05140f0e74d42823e.png"
-      }
-    },
-    {
       "id": 35967,
       "nameEs": "Gunpey",
       "originalName": "Gunpey",
@@ -76,6 +22,12 @@
       "popularity": 0,
       "iconic": false,
       "fields": [
+        {
+          "field": "best_version",
+          "value": "44865",
+          "source": "claude",
+          "manual": false
+        },
         {
           "field": "name_es",
           "value": "Gunpey",
@@ -109,15 +61,97 @@
       ],
       "versions": [
         {
+          "id": 44865,
+          "platform": "ds",
+          "kind": "original",
+          "year": 2006,
+          "igdbId": 47805,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "5",
+              "text": "Suma personajes desbloqueables, edición de música y juego compartido con una sola copia."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "5",
+              "text": "El control táctil permite deslizar las líneas con rapidez."
+            },
+            {
+              "criterion": "original",
+              "value": "2",
+              "text": "Es una reinterpretación con estética caricaturesca, personajes y mecánicas añadidas."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Es vistosa, con gráficos y sonido más modestos que en PSP."
+            }
+          ]
+        },
+        {
           "id": 87019,
           "platform": "psp",
           "kind": "original",
           "year": 2006,
           "igdbId": 127045,
-          "criteria": [],
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "4",
+              "text": "Ofrece hasta 40 aspectos desbloqueables y mezcla de aspectos, aunque conseguirlos exige muchas horas."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "4",
+              "text": "Los botones funcionan bien y la experiencia de puzle es muy pura, pero no tiene control táctil."
+            },
+            {
+              "criterion": "original",
+              "value": "3",
+              "text": "Conserva un puzle más puro que la DS, pero lo envuelve en un estilo musical nuevo al modo de Lumines."
+            },
+            {
+              "criterion": "technical",
+              "value": "5",
+              "text": "Tiene la mejor presentación audiovisual, aunque la carga desde UMD no se pudo comparar."
+            }
+          ],
           "codes": [
             "ULES-00648",
             "ULUS-10182"
+          ]
+        },
+        {
+          "id": 119704,
+          "platform": "ps1",
+          "kind": "original",
+          "year": 1999,
+          "igdbId": 434267,
+          "criteria": [
+            {
+              "criterion": "content",
+              "value": "2",
+              "text": "Es un port ampliado del juego de WonderSwan, con más voces y un modo versus mejorado, pero ofrece menos que las versiones de 2006."
+            },
+            {
+              "criterion": "gameplay",
+              "value": "3",
+              "text": "Control clásico con botones, directo pero sin las comodidades de las versiones portátiles posteriores."
+            },
+            {
+              "criterion": "original",
+              "value": "5",
+              "text": "Es la versión más antigua de esta lista y la más cercana al juego original de WonderSwan."
+            },
+            {
+              "criterion": "technical",
+              "value": "3",
+              "text": "Presentación sencilla de PS1 y edición solo japonesa; no hay datos comparativos de rendimiento."
+            }
+          ],
+          "codes": [
+            "SLPS-02485"
           ]
         }
       ],
@@ -134,11 +168,6 @@
       "sources": "[]",
       "approved": true,
       "steps": [
-        {
-          "position": 1,
-          "gameId": 16945,
-          "reason": "2006"
-        },
         {
           "position": 2,
           "gameId": 35967,

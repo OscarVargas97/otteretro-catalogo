@@ -1,0 +1,23 @@
+{
+  "id": "dqix-enhanced",
+  "name": "dqix-enhanced",
+  "kind": "port",
+  "folder": "Nintendo DS",
+  "game": "Dragon Quest IX: Centinelas del firmamento",
+  "port": "https://github.com/sackchief/dqix-enhanced",
+  "detect": "dqix-enhanced.exe",
+  "experimental": true,
+  "updates": {
+    "source": "github",
+    "repo": "sackchief/dqix-enhanced"
+  },
+  "asset": "^DQIX-Enhanced-v[0-9.]+-Windows-x64\\.zip$",
+  "assetLinux": "^DQIX-Enhanced-v[0-9.]+-Linux-x64\\.zip$",
+  "gameFile": {
+    "deliver": "manual",
+    "formats": [
+      "nds",
+      "zip"
+    ]
+  }
+}
