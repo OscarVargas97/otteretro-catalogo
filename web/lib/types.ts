@@ -68,4 +68,3 @@ export type CatalogVersionsPage = Schemas["CatalogVersionsPage"];
 export type CatalogApplyResult = Schemas["CatalogApplyResult"];
 export type CatalogCatchUp = Schemas["CatalogCatchUp"];
 export type CatalogConflict = Schemas["CatalogConflict"];
-export type SteamLink = Schemas["SteamLink"];
