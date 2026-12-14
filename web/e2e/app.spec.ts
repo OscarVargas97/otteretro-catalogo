@@ -218,7 +218,7 @@ test("Ajustes tiene claves, consolas, tareas y general", async () => {
   // #77: cada tarea es una fila plegada; el interruptor aparece al expandirla (cuando las filas ya llegaron).
   await expect(group(es.settings.claude.groupClaude).getByText(es.settings.claude.task.routes.name, { exact: true })).toBeVisible();
   await page.locator("section.panel details").evaluateAll((all) => all.forEach((d) => d.setAttribute("open", "")));
-  await expect(group(es.settings.claude.groupClaude).getByRole("switch")).toHaveCount(7); // con los ports (#118)
+  await expect(group(es.settings.claude.groupClaude).getByRole("switch")).toHaveCount(8); // con los ports (#118)
   await expect(group(es.settings.claude.groupScript).getByRole("switch")).toHaveCount(4);
   // #83: todos los «Ejecutar» con el mismo estilo.
   await expect(page.locator("section.panel button.ot-btn-primary", { hasText: es.settings.claude.run })).toHaveCount(0);

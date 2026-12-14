@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using Otteretro.Api;
 
 namespace Otteretro.Catalog;
@@ -33,6 +34,56 @@ public static partial class Published
         return map;
     }
 
+    /// <summary>
+    /// #233: lo que toca publicar de Steam: `steam.json` y, de los juegos que nombra, solo lo que main todavía no tiene (el juego entero o
+    /// una versión). Reescribe en <paramref name="local"/> esos archivos como main más eso, para no arrastrar otros cambios sin publicar.
+    /// </summary>
+    public static HashSet<string> OnlySteam(string main, string local)
+    {
+        var paths = new HashSet<string>(StringComparer.Ordinal) { SteamFile };
+        var file = Path.Combine(local, SteamFile);
+        if (!File.Exists(file)) return paths;
+        var wanted = Load<List<PublishedSteamApp>>(file).Select(a => a.VersionId).ToHashSet();
+        var (mainGames, localGames) = (GameFiles(main), GameFiles(local));
+        JsonNode Read(string folder, string path) => JsonNode.Parse(File.ReadAllText(Path.Combine(folder, path)))!;
+        long Id(JsonNode? n) => n!["id"]!.GetValue<long>();
+        static void Insert(JsonArray list, JsonNode item)
+        {
+            var at = 0;
+            while (at < list.Count && list[at]!["id"]!.GetValue<long>() < item["id"]!.GetValue<long>()) at++;
+            list.Insert(at, item.DeepClone());
+        }
+
+        var changed = new Dictionary<string, JsonNode>(StringComparer.Ordinal);
+        foreach (var group in localGames.GroupBy(g => g.Value, g => g.Key))
+        {
+            var mine = Read(local, group.Key)["games"]!.AsArray();
+            foreach (var game in mine.Where(g => group.Contains(Id(g)) && g!["versions"]!.AsArray().Any(v => wanted.Contains(Id(v)))))
+            {
+                var path = mainGames.GetValueOrDefault(Id(game), group.Key);
+                // Un archivo que main no tiene (saga nueva) va entero: no hay nada ajeno que arrastrar fuera de él.
+                if (!File.Exists(Path.Combine(main, path))) { paths.Add(path); continue; }
+                var doc = changed.TryGetValue(path, out var d) ? d : Read(main, path);
+                var games = doc["games"]!.AsArray();
+                if (games.FirstOrDefault(g => Id(g) == Id(game)) is not { } there) Insert(games, game!);
+                else
+                {
+                    var missing = game!["versions"]!.AsArray().Where(v => wanted.Contains(Id(v)) && there["versions"]!.AsArray().All(x => Id(x) != Id(v))).ToList();
+                    if (missing.Count == 0) continue;
+                    foreach (var version in missing) Insert(there["versions"]!.AsArray(), version!);
+                }
+                changed[path] = doc;
+            }
+        }
+        foreach (var (path, doc) in changed)
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(Path.Combine(local, path))!);
+            Save(Path.Combine(local, path), doc);
+            paths.Add(path);
+        }
+        return paths;
+    }
+
     /// <summary>Qué cambia en un archivo publicado, para que la persona lo vea antes de abrir el PR. Códigos publish.change.* para el front.</summary>
     public static List<ApiError> Describe(string path, string? before, string? after)
     {
@@ -45,6 +96,7 @@ public static partial class Published
             if (added > 0) changes.Add(ApiError.Of("publish.change.replaced", ("count", added.ToString())));
             return changes;
         }
+        if (path == SteamFile) return changes;
         List<PublishedGame> gamesBefore, gamesAfter;
         if (path.StartsWith(SagasFolder + "/"))
         {

@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Suspense } from "react";
 import { TaskSettings } from "@/components/TaskSettings";
 import { CatalogVersion } from "@/components/CatalogVersion";
+import { SteamApps } from "@/components/SteamApps";
 import { ConsoleSettings } from "@/components/ConsoleSettings";
 import { CredentialsSettings } from "@/components/Credentials";
 import { ImagesFolder } from "@/components/ImagesFolder";
@@ -51,7 +52,7 @@ function Panel({ section }: { section: Section }) {
   switch (section) {
     case "credentials": return <CredentialsSettings />;
     case "consoles": return <ConsoleSettings />;
-    case "catalog": return <CatalogVersion />;
+    case "catalog": return <><CatalogVersion /><SteamApps /></>;
     case "tasks": return <TaskSettings />;
     case "general": return (
       <div className="settings-blocks">

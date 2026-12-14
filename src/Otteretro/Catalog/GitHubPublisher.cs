@@ -11,7 +11,7 @@ using Otteretro.Data;
 
 namespace Otteretro.Catalog;
 
-/// <param name="Kind">saga, game o all (todo lo que cambió respecto de main, #41; el id no se usa).</param>
+/// <param name="Kind">saga, game, all (todo lo que cambió respecto de main, #41) o steam (solo lo enlazado con Steam, #233); en los dos últimos el id no se usa.</param>
 public record PublishRequest(string Kind, long Id);
 /// <param name="Change">added, modified o deleted.</param>
 /// <param name="Details">Qué cambia, como códigos que traduce el front (publish.change.*).</param>
@@ -191,9 +191,10 @@ public sealed class GitHubPublisher(Database db, string token, HttpMessageHandle
 
     async Task<Plan> MakePlan(PublishRequest request, CancellationToken ct)
     {
-        if (request.Kind is not ("saga" or "game" or "all")) throw new TaskException(ApiError.Of("publish.kind"));
+        if (request.Kind is not ("saga" or "game" or "all" or "steam")) throw new TaskException(ApiError.Of("publish.kind"));
         using var c = db.Open();
         var title = request.Kind == "all" ? "todo lo cambiado"
+            : request.Kind == "steam" ? "juegos de Steam"
             : request.Kind == "saga"
             ? c.ExecuteScalar<string?>("SELECT name FROM saga WHERE id = @Id", request)
             : c.ExecuteScalar<string?>("SELECT name_es FROM game WHERE id = @Id", request)
@@ -265,7 +266,7 @@ public sealed class GitHubPublisher(Database db, string token, HttpMessageHandle
         }
         var errors = files.Count == 0 ? [] : Published.Validate(result);
 
-        var plan = new Plan(head, title, request.Kind == "all" ? "catalogo/todo" : $"catalogo/{request.Kind}-{request.Id}", files, errors, conflicts, baseSha is not null);
+        var plan = new Plan(head, title, request.Kind is "all" or "steam" ? $"catalogo/{(request.Kind == "all" ? "todo" : "steam")}" : $"catalogo/{request.Kind}-{request.Id}", files, errors, conflicts, baseSha is not null);
         Cache = (key, plan);
         return plan;
     }
@@ -335,6 +336,7 @@ public sealed class GitHubPublisher(Database db, string token, HttpMessageHandle
                     .Where(p => folder == local || !p.StartsWith(Published.RecipesFolder + "/", StringComparison.Ordinal)));
             return paths;
         }
+        if (request.Kind == "steam") return Published.OnlySteam(main, local);
         var (mainGames, localGames) = (Published.GameFiles(main), Published.GameFiles(local));
         var games = new HashSet<long>();
         if (request.Kind == "saga")

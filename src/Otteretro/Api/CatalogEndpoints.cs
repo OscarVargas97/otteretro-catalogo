@@ -226,6 +226,23 @@ public static class CatalogEndpoints
             return await Recipes.Save(db, id, request.Json, create, GitHubToken(db, s, box), ct) is { } error ? TypedResults.BadRequest(error) : TypedResults.Ok(Recipes.List(db));
         });
 
+        // Lo enlazado con Steam (#233): verlo, ponerle su .exe a cada juego de una colección, quitarlo y buscar ids nuevos.
+        api.MapGet("/steam", Results<Ok<List<SteamApps.SteamLink>>, Conflict<ApiError>> (AppSession s) =>
+            Db(s) is { } db ? TypedResults.Ok(SteamApps.List(db)) : NoData());
+        api.MapPost("/steam", Results<Ok<long>, Conflict<ApiError>> (SteamApps.Job request, AppSession s) =>
+            Db(s) is { } db ? TypedResults.Ok(SteamApps.Enqueue(db, request.Ids)) : NoData());
+        api.MapPut("/steam/{appId:long}/{versionId:long}", Results<NoContent, BadRequest<ApiError>, Conflict<ApiError>> (long appId, long versionId, SteamRun request, AppSession s) =>
+        {
+            if (Db(s) is not { } db) return NoData();
+            return SteamApps.SetRun(db, appId, versionId, request.Run) ? TypedResults.NoContent() : TypedResults.BadRequest(ApiError.Of("steam.badRun"));
+        });
+        api.MapDelete("/steam/{appId:long}/{versionId:long}", Results<NoContent, Conflict<ApiError>> (long appId, long versionId, AppSession s) =>
+        {
+            if (Db(s) is not { } db) return NoData();
+            SteamApps.Remove(db, appId, versionId);
+            return TypedResults.NoContent();
+        });
+
         // Publicar tu versión como un PR (#22). Solo propone: nada acá fusiona.
         api.MapPost("/publish/preview", async Task<Results<Ok<PublishPreview>, Conflict<ApiError>>> (PublishRequest request, AppSession s, SecretBox box, CancellationToken ct) =>
         {
@@ -323,3 +340,6 @@ public static class CatalogEndpoints
     static bool IsDate(string? value) =>
         value is null || DateOnly.TryParseExact(value, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _);
 }
+
+/// <summary>El .exe de un juego de una colección de Steam (#233).</summary>
+public record SteamRun(string? Run);
