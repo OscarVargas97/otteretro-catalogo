@@ -65,6 +65,15 @@ public static partial class Published
 
     static T Load<T>(string path) => JsonSerializer.Deserialize<T>(File.ReadAllText(path), Json)!;
 
+    /// <summary>#244: la base local no guarda las sagas unidas; sin esto, publicar las borraría de `reemplazados.json`.</summary>
+    internal static void KeepSagaReplacements(string main, string local)
+    {
+        var (published, file) = (Path.Combine(main, ReplacedFile), Path.Combine(local, ReplacedFile));
+        if (!File.Exists(published)) return;
+        var sagas = Load<List<PublishedReplacement>>(published).Where(r => r.Kind == "saga");
+        Save(file, Load<List<PublishedReplacement>>(file).Union(sagas).OrderBy(r => r.Kind, StringComparer.Ordinal).ThenBy(r => r.OldId).ToList());
+    }
+
     /// <summary>Escribe el catálogo como archivos. Mismo catálogo, mismos bytes: en un PR solo se ve lo que cambió.</summary>
     public static void Write(Database db, string folder)
     {

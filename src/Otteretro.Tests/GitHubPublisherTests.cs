@@ -254,6 +254,18 @@ public class GitHubPublisherTests
         Assert.Contains($"POST repos/{Repo}/pulls", github.Calls);
     }
 
+    [Fact]
+    public async Task PublishingKeepsTheMergedSagasOfMain()
+    {
+        var f = new Fixture();
+        await using var _ = f;
+        var github = new FakeGitHub(MainZip(f, folder => File.WriteAllText(Path.Combine(folder, "reemplazados.json"), "[\n  {\n    \"kind\": \"saga\",\n    \"oldId\": 5,\n    \"newId\": 6\n  }\n]\n")), canPush: true);
+        var publisher = new GitHubPublisher(f.Db, "secreto", github) { Work = f.Tmp["trabajo"] };
+
+        var preview = await publisher.Preview(new("all", 0));
+        Assert.DoesNotContain(preview.Files, x => x.Path == "reemplazados.json");
+    }
+
     /// <summary>#94: las recetas de main no salen de la base local; Publicar todo no las borra.</summary>
     [Fact]
     public async Task PublishingEverythingLeavesTheRecipesOfMainAlone()

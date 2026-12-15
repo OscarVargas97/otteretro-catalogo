@@ -213,6 +213,7 @@ public sealed class GitHubPublisher(Database db, string token, HttpMessageHandle
         var local = Path.Combine(Work, "local");
         if (Directory.Exists(local)) Directory.Delete(local, true);
         Published.Write(db, local);
+        Published.KeepSagaReplacements(main, local);
         // #96: las recetas de Otteretro que no están en la base ni en main se ofrecen como un cambio más; las de main ya están publicadas.
         foreach (var (id, text) in Recipes.Local(db, LocalRecipes).Where(r => !File.Exists(Path.Combine(main, Published.RecipesFolder, r.Key + ".json"))))
         {
