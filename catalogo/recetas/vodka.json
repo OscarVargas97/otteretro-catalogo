@@ -4,12 +4,13 @@
   "kind": "port",
   "folder": "Xbox Series X|S",
   "game": "Grand Theft Auto VI",
-  "port": "https://github.com/skuza-oss/vodka",
+  "port": "https://git.gtahub.st/github/git.vodka.build--skuza--vodka",
   "detect": "vodka.exe",
   "experimental": true,
   "updates": {
-    "source": "github",
-    "repo": "skuza-oss/vodka"
+    "source": "forgejo",
+    "repo": "github/git.vodka.build--skuza--vodka",
+    "host": "git.gtahub.st"
   },
   "asset": "^vodka-win64\\.zip$",
   "assetLinux": "^vodka-linux-x86_64\\.tar\\.gz$"
